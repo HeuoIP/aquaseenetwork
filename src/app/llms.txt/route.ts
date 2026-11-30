@@ -1,3 +1,4 @@
+import { slideGuide, slideAssets, slideRelease, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
 import { climbingGuide, climbingAssets, climbingRelease, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
 import { mistingGuide, isMistingGuidePublished } from '@/content/seo/misting-guide';
 import { productCategories } from '@/content/products';
@@ -29,6 +30,7 @@ export async function GET() {
     ...(isShadeGuidePublished() ? [`- [${shadeGuide.title}](${root}${shadeGuide.path}) — Pool shade site planning, support review and quotation checklist.`, ''] : []),
     ...(isMistingGuidePublished() ? [`- [${mistingGuide.title}](${root}${mistingGuide.path}) — Climate, shade, water and procurement responsibilities for outdoor play with optional mist.`, ''] : []),
     ...(isClimbingGuidePublished() ? [`- [${climbingGuide.title}](${root}${climbingGuide.path}) — Climbing system selection, shade timing, optional misting interfaces and quotation scope. R&D concept imagery is illustrative.`, ''] : []),
+    ...(isSlideGuidePublished() ? [`- [${slideGuide.title}](${root}${slideGuide.path}) — Land playground slide configuration, shade, optional misting, materials and quotation responsibilities. R&D illustrations do not verify materials or available models.`, ''] : []),
     '## Concept Collection',
     '',
     `- [Concept Collection](${root}/concept-collection) — AI-assisted visual studies. Not manufactured, engineering verified, approved for safety, confirmed for supply or available to order.`,

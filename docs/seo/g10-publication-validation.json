@@ -1,0 +1,115 @@
+{
+  "task": "AQ03-G10-20261130",
+  "version": "G10 V1",
+  "localWorker": {
+    "environment": "local OpenNext Worker",
+    "base": "http://127.0.0.1:8797",
+    "path": "/buying-guides/stainless-steel-playground-slides",
+    "checkedAt": "2026-11-30T01:01:36.891Z",
+    "sourceBlocks": 102,
+    "faqCount": 9,
+    "viewports": [
+      {
+        "width": 1440,
+        "overflow": 0,
+        "javascriptErrors": [],
+        "status": "PASS"
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "javascriptErrors": [],
+        "status": "PASS"
+      },
+      {
+        "width": 320,
+        "overflow": 0,
+        "javascriptErrors": [],
+        "status": "PASS"
+      }
+    ],
+    "assets": [
+      {
+        "path": "/images/guides/g10/g10-leo-bear-cover-v1.webp",
+        "status": 200,
+        "sha256": "dc34f76d37a61fd2aa72f6778a500aaa22b70651522a879ef0656e9ea7293ba3"
+      },
+      {
+        "path": "/images/guides/g10/g10-leo-two-settings-v1.webp",
+        "status": 200,
+        "sha256": "de8a8ef8922f253ecb669b3c54ad16293b11ce501fac0d209dc392e121f8d0a7"
+      },
+      {
+        "path": "/images/guides/g10/g10-three-checks-v1.webp",
+        "status": 200,
+        "sha256": "d281449c17cae71d6b7a168beba3cbc28ae94ce8f42ebe5eb2a85f9b007d3d54"
+      },
+      {
+        "path": "/images/guides/g10/g10-quote-documents-v1.webp",
+        "status": 200,
+        "sha256": "1adf9a6e7b834ec8d0d77a4e16bf99bedee4a902491c67b47e953535540a8c89"
+      }
+    ],
+    "routes": [
+      {
+        "path": "/buying-guides/choose-a-pool-slide",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/pool-shade-installation",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/misting-playground-planning",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/playground-climbing-nets",
+        "status": 200
+      },
+      {
+        "path": "/inquiry/business",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides",
+        "status": 200
+      },
+      {
+        "path": "/collections/compact-water-parks",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/pool-slide-total-cost",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/playground-climbing-nets",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/misting-playground-planning",
+        "status": 200
+      },
+      {
+        "path": "/sitemap.xml",
+        "status": 200
+      },
+      {
+        "path": "/llms.txt",
+        "status": 200
+      },
+      {
+        "path": "/llms-full.txt",
+        "status": 200
+      }
+    ],
+    "conversion": "CTA navigates to actual business form; no submission/email delivery tested",
+    "status": "PASS"
+  },
+  "build": "Complete OpenNext/TypeScript passed; 73 HTML pages,144 OG image tags on canonical host.",
+  "geo": "71 pages,four languages,20 sitemap entries passed.",
+  "sourceCoverage": "267 affected source/image/config files match; product/catalog approvals unchanged.",
+  "scope": "Approved body, metadata wording and selected WebP bytes unchanged; publication metadata/discovery added.",
+  "limits": "No actual inquiry submitted; no search-indexing or rich-result appearance claim."
+}

@@ -1,0 +1,37 @@
+{
+  "task": "AQ03-G10-20261130",
+  "version": "G10 V1",
+  "preparedAt": "2026-11-30T08:56:47+08:00",
+  "status": "Awaiting Victor concrete-version review",
+  "topicBasis": "Nora candidate under authorized daily-content workflow; user clarified new article webpage",
+  "publicationApproval": null,
+  "strategyVersion": "v2.1.2 / D-014",
+  "strategySha256": "aef996c75bb5dedfe405ec9d26e54336054a38ccdd16c8c938bc14476327da81",
+  "productionBaseline": "1ad49ad04fff4cb165fa02400f3e6114326f9a84",
+  "preview": "http://127.0.0.1:8797/buying-guides/stainless-steel-playground-slides",
+  "files": {
+    "article.en.md": "0c2948a9c94cfb62d21ad905099c3cc4e870e4d3ffa1e94ad4566a69e27ec004",
+    "assets.json": "8732d1982375d16758d6fda5e3b95d5a3a07475b9df735cba635843c7b09db47",
+    "metadata.json": "fd6119e4258651a0bce64086e2844dd0fa580ce2ff3c108ea44ff17778232523",
+    "outline.md": "4a650ed453ab30d7f12757cb18ace6fedc8f41980fc3e047a3571b3fdcfde188",
+    "research-and-intent-map.md": "2fd5805bdb7004e3cbf7be22d326d83097a95d0a08b945a449a76f14d460aecd",
+    "semantic-check.json": "e60cff1bf09a61781530a12cf655d95814b898e0c16b7ee660a93b81b023f06c",
+    "visual-brief.md": "3a429b9154aab60291baa135ba97adf93a6474cd9cd06ba31cc6d480ba15a97c",
+    "visual-acceptance.md": "726415ca42714782e31b23860331d926c746a3313d7fafd6d9381fda5acdb866",
+    "source-selection.json": "f97aad7dbe2c3c89b227ede72601154ec2d1ee91248e6a44fe7e38c58a1d8b5d",
+    "quality-review.md": "198c3c445f57088a914f7525aae5f756ae19b3b699d6b1ca7c85a5e801e8e2f0"
+  },
+  "applicationFiles": {
+    "src/content/seo/stainless-slide-guide.ts": "313d874e73e2ec26ee72048aef8c66190073ca2954396953cd9b66a7ff297774",
+    "src/app/[locale]/buying-guides/stainless-steel-playground-slides/page.tsx": "8f3c46eaa68ff9f237d786e61b9d97971532a692ad00add2e9c29d0bdd9f22dc",
+    "src/lib/metadata.ts": "f4bf6682114ad0726e259cff1692b994d410bd7eb1c9be60aca93c5d38ebd3fb",
+    "src/components/seo/GuideMarkdown.tsx": "6a140aef17821c8509550c88d027f8557ab88dd34c9f989d51af2d06335f4a07",
+    "src/lib/guide-markdown.ts": "f24eb001a19e8bd537df9371bd91c85093a4bde54de3f3fd12fc1caf431d8c74"
+  },
+  "visuals": "2 owner-attributed Leo R&D concepts + 2 original Aria diagrams",
+  "sourceBlocks": 102,
+  "faqCount": 9,
+  "selfScore": 90,
+  "workerCheckSha256": "bcf134a424c9170ae39b96d917a105a32169223ba2f23c3990ab3f3c432daf94",
+  "packageDigest": "d40ebf9a331e8d0eb9e517d0c7047eb249b93563394ef239c6a7f8457c4bf2ee"
+}

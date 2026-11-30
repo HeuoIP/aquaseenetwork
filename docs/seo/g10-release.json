@@ -1,0 +1,14 @@
+{
+  "task": "AQ03-G10-20261130",
+  "version": "G10 V1",
+  "sourceSha256": "0c2948a9c94cfb62d21ad905099c3cc4e870e4d3ffa1e94ad4566a69e27ec004",
+  "assetsSha256": "8732d1982375d16758d6fda5e3b95d5a3a07475b9df735cba635843c7b09db47",
+  "reviewPackageDigest": "d40ebf9a331e8d0eb9e517d0c7047eb249b93563394ef239c6a7f8457c4bf2ee",
+  "approvedBy": "Victor, AQUASEE site owner",
+  "authorizationText": "上线",
+  "approvalRecordedAt": "2026-11-30T09:00:43+08:00",
+  "decisionRef": "docs/seo/g10-release-decision.md",
+  "publishedAt": "2026-11-30T09:00:43+08:00",
+  "previousCommit": "1ad49ad04fff4cb165fa02400f3e6114326f9a84",
+  "previousWorkerVersion": "cee6f49f-eeb6-499f-8919-930b0bd68029"
+}

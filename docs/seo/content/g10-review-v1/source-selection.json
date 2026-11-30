@@ -1,0 +1,40 @@
+{
+  "task": "AQ03-G10-20261130",
+  "recordedAt": "2026-11-30T08:56:47+08:00",
+  "ownerSourceStatement": "E:\\01_公司共享资源与知识库\\AI产出\\小红书图 他的图在这里",
+  "ownerPreference": "产品图片可以多拿研发岗Leo研发出来的新品",
+  "basis": "Existing owner-provided attribution and requested editorial reuse; not independent material/engineering/exclusive-rights certification",
+  "generationToolModel": "not recorded; not inferred",
+  "selected": [
+    {
+      "source": "E:\\01_公司共享资源与知识库\\AI产出\\小红书图\\雾气熊形木质游乐场.png",
+      "source_sha256": "ad152ba56d864ebcdb847a46c256fd2f13d3ac73417aa43ad03199aee7adc628",
+      "source_bytes": 3044450,
+      "output": "g10-leo-bear-cover-v1.webp",
+      "output_sha256": "dc34f76d37a61fd2aa72f6778a500aaa22b70651522a879ef0656e9ea7293ba3",
+      "output_bytes": 492750,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "decode": "pass",
+      "original_unchanged": true,
+      "aspect_preserved": true
+    },
+    {
+      "source": "E:\\01_公司共享资源与知识库\\AI产出\\小红书图\\双场景现代森林主题游乐场-2.png",
+      "source_sha256": "3265f683c22c5271831dddc9adbb78a7b027964664f1e25871713179da81bc1f",
+      "source_bytes": 3383297,
+      "output": "g10-leo-two-settings-v1.webp",
+      "output_sha256": "de8a8ef8922f253ecb669b3c54ad16293b11ce501fac0d209dc392e121f8d0a7",
+      "output_bytes": 597590,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "decode": "pass",
+      "original_unchanged": true,
+      "aspect_preserved": true
+    }
+  ]
+}
