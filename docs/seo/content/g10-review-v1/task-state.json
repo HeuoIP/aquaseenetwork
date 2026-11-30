@@ -1,0 +1,25 @@
+{
+  "task": "AQ03-G10-20261130",
+  "version": "G10 V1",
+  "status": "Awaiting Victor review",
+  "updatedAt": "2026-11-30T08:56:47+08:00",
+  "preview": "http://127.0.0.1:8797/buying-guides/stainless-steel-playground-slides",
+  "worktree": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g10",
+  "approval": null,
+  "publicationDate": null,
+  "productionChanged": false,
+  "sourceSha256": "0c2948a9c94cfb62d21ad905099c3cc4e870e4d3ffa1e94ad4566a69e27ec004",
+  "visuals": "2 owner-attributed Leo R&D concepts + 2 original Aria diagrams",
+  "selfScore": 90,
+  "reviewPackageDigest": "d40ebf9a331e8d0eb9e517d0c7047eb249b93563394ef239c6a7f8457c4bf2ee",
+  "nextOwner": "Victor reviews complete G10 V1; Nora revises or releases under same-version authorization",
+  "notionPage": "https://app.notion.com/p/428e618fcec281f0aa09e82238642488",
+  "notionReadback": {
+    "matches": 1,
+    "status": "Awaiting Approval",
+    "gateState": "Awaiting User Approval",
+    "approvalStatus": "Pending",
+    "publishedUrl": null,
+    "publicationDate": null
+  }
+}

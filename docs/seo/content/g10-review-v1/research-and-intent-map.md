@@ -1,0 +1,52 @@
+# G10 research and intent map V1
+
+Task AQ03-G10-20261130. Nora. 30 November 2026, Asia/Shanghai. User clarified daily new article webpage, not homepage redesign. Topic selected by Nora within authorized daily workflow, pending review as part of complete page. Strategy shared copy v2.1.2/D-014: Cool Playgrounds is fourth direction; first three unchanged. No website-wide taxonomy or CP research rollout in this task.
+
+## Inventory and evidence levels
+
+Notion Content Pipeline queried by External ID/title/primary keyword/published URL/date: six non-test records, all Published, has_more=false. No November 30 or stainless-steel-land-slide article. Current remote main fetched: 1ad49ad04fff4cb165fa02400f3e6114326f9a84 (published G9). A fresh actual-browser sitemap/hub/guide inventory accompanies the worktree evidence. Web open could not reach the first-party site, so browser verification is used instead; no inaccessible page is represented as checked by web search.
+
+Query samples used the available web engine, English, region/device not locked: stainless steel playground slides shade hot sun supplier commercial playground; outdoor playground slides stainless steel buying guide materials misting shade; CPSC playground metal slides shade hot surfaces public playground safety handbook 2025; stainless steel playground slides manufacturer embankment freestanding tunnel slides Richter Spielgeräte; site:kompan.com slides stainless steel heat shade maintenance stainless steel; site:lappset.com stainless steel slides maintenance shade. Observed supplier/product results included Richter, KOMPAN, Natural Structures, Wiegand, Steel Line, IJslander and Lappset maintenance. Official CPSC handbook and burns guidance also surfaced. No rank positions, locked-country Google top-ten, PAA, ad inventory or AI citation count claimed.
+
+F = primary page opened; S = relevant supplier/search result observed; C = editorial semantic combination/question, exact-query demand unverified. All volume/KD/CPC/ranking/AI-citation metrics are **not obtained**, not zero. International English is the editorial language; sampled source markets (U.S., Canada, UK, Germany/international) are source contexts, not proof of query demand in those countries. General terms and Cool Playgrounds brand classification remain separate.
+
+## Intent map and priorities
+
+| Intent | Buyer question | Keyword / natural variation | Buyer | Evidence | Primary page/type | Priority and reason |
+|---|---|---|---|---|---|---|
+| Commercial | Which land slide arrangement is being quoted? | stainless steel playground slides | Resort/school/park procurement | S/F KOMPAN, Richter, Natural Structures | G10 buyer guide | P1: direct product-selection and quote scope, evidence ready |
+| Commercial | What does a complete outdoor slide offer include? | commercial playground slides / outdoor playground slides | Parks buyer / landscape architect | S/F KOMPAN | G10, supporting query | P1: same selection task; one page avoids duplication |
+| Informational | Is a tunnel a different installed assembly? | stainless steel tunnel slides | Designer / school project manager | S/F Richter and named Natural Structures model | G10 configuration subsection | P1 within main article, no thin standalone page |
+| Commercial | What must the site provide for a hillside slide? | stainless steel embankment slides | Resort/site designer | S KOMPAN/Wiegand; F KOMPAN | G10 configuration/site subsection | P1 within main article; not a universal slope specification |
+| Informational | How does sun exposure affect selection? | stainless steel playground slides shade / metal playground slides sun exposure | Operator/procurement | F CPSC, Natural Structures; exact combined phrase C | G10 shade subsection | P1: decision-critical source evidence, unmeasured demand |
+| Informational | Does misting make a dry slide suitable for wet use? | stainless steel playground slides misting / playground slide cooling | Designer/operator | C coordination question; F CDC supports water-management boundary only | G10 misting subsection, link G8 | P1 contextual support; no fixed-cooling or wet-use claim |
+| Informational | Does a metal-looking rendering establish the material? | stainless steel playground slide material specification | Procurement/designer | F named Natural Structures sheet; C natural question | G10 material subsection/FAQ | P1: prevents specification ambiguity |
+| Commercial | What maintenance and warranty terms should be requested? | stainless steel playground slide maintenance | Buyer/operator | F Lappset (maker-specific); C slide-specific wording | G10 maintenance subsection | P1 within main scope; no generic interval claim |
+| Transactional | What should a supplier receive to quote the site? | stainless steel playground slide supplier quotation | B2B project buyer | C editorial brief derived from document gaps, not measured conversion data | G10 quote checklist → existing business inquiry | P1 conversion path after buyer resolves scope |
+| Transactional | Can an existing slide be replaced? | replacement stainless steel playground slide | Owner/operator | C compatibility question; F current assembly documentation principle | G10 FAQ → existing inquiry | P2: project-specific evidence/condition needed; no service promise |
+| Informational | Which misting system and climate conditions fit the site? | misting playground planning | Whole-site project buyer | Existing published G8 | G8, not a new competing page | Retain ownership; link from G10 |
+| Commercial | How should ropes/climbers be purchased with shade and misting? | playground climbing nets / rope climbing playground | Whole-site buyer | Existing G9 | G9, not G10's primary intent | Retain ownership; contextual link |
+
+Commercial value and P1/P2 are qualitative editorial judgments from proximity to a real procurement decision and source readiness; they are not measured revenue or keyword difficulty. Do not infer a traffic forecast. CP-03/CP-04 seed use in this article does not complete the independent 26-group country/intent/KD/GEO research.
+
+## Primary evidence register and fact treatment
+
+| ID | Primary source | Market/version/observation | Adopted scope | Excluded or unresolved |
+|---|---|---|---|---|
+| E1 | https://www.kompan.com/en/us/products/play/freestanding/slides | U.S. manufacturer page, opened Nov30 | Distinct slide materials/formats; supplier range context | Page's blanket safety/durability, price/quality and “CPSC-certified” marketing wording NOT repeated. A handbook reference is not certification. No AQUASEE specification transferred. |
+| E2a | https://www.richter-spielgeraete.de/en/stainless-steel-slide-p3215/ | German manufacturer English product page, opened Nov30 | Named attachment-slide example, current assembly instructions principle | No dimensions, age, finish or certification transferred; later refetch timeout noted, initial page open succeeded. |
+| E2b | https://www.richter-spielgeraete.de/en/tunnel-slide-p3307/ | German manufacturer English product page, opened Nov30 | Separate named tunnel configuration | No third-party photos copied, no AQUASEE offer inferred. |
+| E3 | https://www.naturalstructures.com/stainless/SS-P104T_StainlessSteel_Tunnel_Playground_Slide_3D.pdf | U.S. named-model sheet, July 2021, opened Nov30; page text returned | Separate component material/hardware/finish/mounting fields; stairs/platform and surfacing by others; direct-sun heating note | Old sheet is example only, current confirmation required. No grade, gauge, dimensions, price or warranty used as general rules. Later refetch timeout does not convert old document to current approval. |
+| E4 | https://www.cpsc.gov/Playground-Handbook and linked July2025 PDF | U.S. Publication325, July2025; official page/PDF opened Nov30 | Sun exposure and materials, shading, layout/surfacing and slides; §§2.1,2.4,2.5.3,5.3.6 | No international certification, universal clearance, exposure time or temperature threshold. Numeric values deliberately omitted. |
+| E5 | https://www.kompan.com/en/ca/planning/playground-shading-solutions | Canadian supplier resource, opened Nov30 | Built-in versus separate shade; maintenance/planning scope | No particular support or cross-manufacturer mounting approval inferred. |
+| E6 | https://www.cdc.gov/control-legionella/php/toolkit/other-devices-module.html | U.S., updated Feb18 2026; opened Nov30 | Water-management relevance for recreational misters | Not evidence of slide cooling, wet-use approval or treatment recipe. Later find timeout noted. |
+| E7 | https://www.lappset.com/en-GB/maintenance-and-spare-parts | Manufacturer-specific English/GB resource, opened Nov30 | Maintenance instructions and own warranty relationship | No universal inspection/replacement interval, no transferred AQUASEE warranty. |
+| E8 | https://developers.google.com/search/docs/appearance/structured-data/article | Google Search Central, opened Nov30 | Article markup matches page; dates/authors only if accurate | No FAQPage/Product/Offer/Rating added. No rich-result/indexing guarantee. |
+
+The article's tables, questions and requests are original editorial procurement tools. They are not copied requirements, validated installation instructions, customer interviews, source quotations or AI-search measurements. No supplier imagery adopted. Nora's AI-assisted role is visible; no fictional engineer, reviewer, qualification or case.
+
+## Cannibalization and internal links
+
+G1 /buying-guides/choose-a-pool-slide owns residential pool discharge/selection; G2 /buying-guides/pool-slide-total-cost owns pool-slide cost. G10 explicitly concerns land playground equipment and uses no pool landing dimensions/prices. G4 /buying-guides/pool-shade-installation owns poolside shade installation; link as related site-information resource with scope stated. G8 /buying-guides/misting-playground-planning owns whole-site misting/climate/water. G9 /buying-guides/playground-climbing-nets owns net/component/climber purchase. G10 proposed /buying-guides/stainless-steel-playground-slides owns land slide assembly/material/document/quotation decisions, English only. Existing /inquiry/business is the transaction destination; no duplicate quote page.
+
+Current page creation is an isolated draft. Preview noindex; no production navigation, sitemap, released article, taxonomy or deployment change. Publication/discovery integration waits for Victor's concrete-version decision.

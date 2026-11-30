@@ -1,3 +1,4 @@
+import { slideGuide, slideAssets, slideRelease, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
 import { climbingGuide, climbingAssets, climbingRelease, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
 import { mistingGuide, mistingRelease, isMistingGuidePublished } from '@/content/seo/misting-guide';
 import type { MetadataRoute } from 'next';
@@ -76,6 +77,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (isCostGuidePublished()) entries.push({
         url: `${base}${costGuide.path}`, lastModified: new Date(costGuidePublishedAt()!), changeFrequency: 'monthly', priority: 0.8,
         alternates: { languages: toAbsolute(await languageAlternates(costGuide.path)) },
+      });
+      if (isSlideGuidePublished()) entries.push({
+        url: `${base}${slideGuide.path}`, lastModified: new Date(slideRelease.publishedAt), changeFrequency: 'monthly', priority: 0.8,
+        alternates: { languages: toAbsolute(await languageAlternates(slideGuide.path)) },
       });
       if (isClimbingGuidePublished()) entries.push({
         url: `${base}${climbingGuide.path}`, lastModified: new Date(climbingRelease.publishedAt), changeFrequency: 'monthly', priority: 0.8,

@@ -1,0 +1,31 @@
+{
+  "task": "AQ03-G10-20261130",
+  "checkedAt": "2026-11-30T08:51:04+08:00",
+  "sourceSha256": "0c2948a9c94cfb62d21ad905099c3cc4e870e4d3ffa1e94ad4566a69e27ec004",
+  "words": 2451,
+  "h2": [
+    "Which stainless steel playground slide configuration are you buying?",
+    "How should shade be planned for the slide and its approach?",
+    "Can misting be used to cool a stainless steel slide?",
+    "What should the material and assembly documents identify?",
+    "How do access, exit and surfacing change the quotation?",
+    "Who will inspect and maintain the slide, shade and misting?",
+    "What must a comparable supplier quotation include?",
+    "What additional questions should a buyer resolve?",
+    "Which sources support these procurement checks?"
+  ],
+  "faq": [
+    "Does a metallic-looking slide in a concept prove it is stainless steel?",
+    "Should we specify 304 or 316 for every site?",
+    "Can an existing playground slide be replaced without changing the structure?",
+    "Does a tunnel enclosure remove the sun-exposure question?",
+    "Can the shade canopy be attached to the slide platform?",
+    "Is an existing slope enough to specify an embankment slide?",
+    "Does the slide warranty cover the whole themed playground?",
+    "If misting is switched off, can the slide remain open?",
+    "Can a concept rendering be used as the tender specification?"
+  ],
+  "shadeMentions": 37,
+  "mistingMentions": 33,
+  "metricsNote": "Counts describe copy only; no target density or ranking claim. Combined keywords are editorial associations, not measured high-volume queries."
+}

@@ -1,0 +1,1 @@
+Archived text may be normalized to repository LF. Original delivery checksums refer to the unchanged shared Aria handoff; selected WebP bytes, approved body and asset manifest remain exact. See source-selection.json and visual-acceptance.md for source paths and verification scope.
