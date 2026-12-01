@@ -1,0 +1,116 @@
+{
+  "task": "AQ03-HOME-WATER-V41-20261201",
+  "version": "V4.1",
+  "approval": {
+    "task": "AQ03-HOME-WATER-V41-20261201",
+    "version": "V4.1",
+    "instruction": "就这样吧，上线。",
+    "approvedBy": "Victor",
+    "recordedAt": "2026-12-01T10:38:39+08:00",
+    "scope": "Homepage sunny visual and interactive V4.1 water, 200% simulated pressure; retain website copy/navigation/inquiry and article releases.",
+    "baselineCommit": "0c7a86f80fff69c208e6ecf10f2599178a1d38e4",
+    "baselineWorker": "9cc86661-02f1-4221-9eb0-9f3124c934b2",
+    "approvedPrototype": {
+      "main.js": "ae29a058bec1ef9c9a1bb40557903e9c6d58f0d0121c1f3adf8c0189f0d97e0e",
+      "index.html": "10609166b3c32c5025583a315d70974591209a4aac840ff9ade5ed63278f4ec2",
+      "style.css": "0fd7140d0ca27dbf08d10eb8c136288e2c100aadf1914a9ed7832168336d982d",
+      "assets/sunny-water-off-v1.png": "01a129c190dce94b515de873a8e6f11b7df6f1983d7e9a31dd181e99ef6277f3"
+    }
+  },
+  "implementation": "Homepage-only HTML controls plus isolated self-hosted Three.js renderer. Retains existing content, canonical, navigation and inquiry. No sitewide taxonomy or article changes.",
+  "art": "Approved sunny AI concept plate compressed to WebP; not a completed installation.",
+  "desktopControls": "Two main-bowl outlets; rear outlet hidden under desktop copy to prevent text obstruction. Mobile separate art band exposes all three.",
+  "parameters": "Pressure multiplier2, speed sqrt(2), 1500–5500 primary drops/s, short translucent jet cores, impact spray and ripples match V4.1. These are visual parameters, not equipment performance.",
+  "fallback": "Sunny HTML image remains without JavaScript or runtime. No automatic water, rendering idles without particles and stops when hidden; no new package dependencies.",
+  "localChecks": {
+    "base": "http://127.0.0.1:8799",
+    "checkedAt": "2026-12-01T02:47:31.421Z",
+    "checks": [
+      "Real homepage press/release reaches V4.1 200% simulated pressure and drains",
+      "Keyboard controls work in real homepage HTML",
+      "Existing homepage CTA and back navigation remain usable; controls reinitialize",
+      "390px real touch press and release, no overflow",
+      "320px real touch press and release, no overflow",
+      "Reduced-motion preference has no autoplay water",
+      "No-JavaScript homepage retains heading and sunny static image",
+      "Blocked runtime falls back to static image without broken controls"
+    ],
+    "errors": [],
+    "routes": [
+      {
+        "route": "/zh",
+        "status": 200,
+        "controls": 2
+      },
+      {
+        "route": "/ar",
+        "status": 200,
+        "controls": 2
+      },
+      {
+        "route": "/ru",
+        "status": 200,
+        "controls": 2
+      },
+      {
+        "route": "/buying-guides",
+        "status": 200
+      },
+      {
+        "route": "/buying-guides/playground-shade-planning",
+        "status": 200
+      },
+      {
+        "route": "/buying-guides/stainless-steel-playground-slides",
+        "status": 200
+      },
+      {
+        "route": "/buying-guides/playground-climbing-nets",
+        "status": 200
+      },
+      {
+        "route": "/buying-guides/misting-playground-planning",
+        "status": 200
+      },
+      {
+        "route": "/inquiry/business",
+        "status": 200
+      },
+      {
+        "route": "/sitemap.xml",
+        "status": 200
+      },
+      {
+        "route": "/robots.txt",
+        "status": 200
+      }
+    ],
+    "assets": [
+      "public/interactive/home-water-v41/engine.js",
+      "public/interactive/home-water-v41/index.html",
+      "public/interactive/home-water-v41/sunny-water-off-v41.webp",
+      "public/interactive/home-water-v41/vendor/THREE-LICENSE.txt",
+      "public/interactive/home-water-v41/vendor/three.core.js",
+      "public/interactive/home-water-v41/vendor/three.module.js"
+    ],
+    "title": "AQUASEE — Design-led water products for pools and leisure spaces",
+    "h1": "Water products\nwith a point of view.",
+    "fullPressure": {
+      "ready": true,
+      "pressure": 1,
+      "pressureGain": 2,
+      "held": 3.483399999999999,
+      "active": 0,
+      "particles": 10363,
+      "spawned": 13451,
+      "splashes": 119,
+      "time": 3.5699999999999994,
+      "maxApex": 0.12493243243243246,
+      "maxRange": 0.538114045926342,
+      "frames": 211
+    },
+    "status": "PASS"
+  },
+  "build": "Full OpenNext/TypeScript passed; source coverage279; GEO72pages/4languages/21sitemap entries; product gates passed.",
+  "limits": "No physical mobile GPU or field fluid/thermal simulation validation. Sunlight is in the approved background rather than a dynamic sun solver. No actual inquiry sent or indexing result claimed."
+}

@@ -2,6 +2,8 @@
 
 import Image from 'next/image';
 import { useEffect, useRef, type ReactNode } from 'react';
+import { HeroWater } from '@/components/home/HeroWater';
+import type { Locale } from '@/lib/locale';
 import { Contours } from '@/components/art/Contours';
 import { ImageDisclosure } from '@/components/ui/ImageDisclosure';
 
@@ -15,6 +17,7 @@ type HeroShellProps = {
   mobilePosition?: string;
   priority?: boolean;
   children: ReactNode;
+  waterLocale?: Locale;
 };
 
 /**
@@ -37,6 +40,7 @@ export function HeroShell({
   mobilePosition = '68%',
   priority = false,
   children,
+  waterLocale,
 }: HeroShellProps) {
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -44,7 +48,7 @@ export function HeroShell({
   // React never re-renders on pointer movement.
   useEffect(() => {
     const root = rootRef.current;
-    if (!root) return;
+    if (!root || waterLocale) return;
 
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
     const coarse = window.matchMedia('(hover: none)');
@@ -75,11 +79,12 @@ export function HeroShell({
         else window.clearTimeout(frame);
       }
     };
-  }, []);
+  }, [waterLocale]);
 
   return (
     <section
       ref={rootRef}
+      data-home-water={waterLocale ? 'v4.1' : undefined}
       className="relative isolate flex flex-col overflow-hidden bg-ink text-paper lg:grid lg:min-h-[100svh] lg:grid-cols-12 lg:content-center lg:gap-x-0 lg:gap-y-10 lg:px-[clamp(1.25rem,4vw,3.5rem)] lg:pb-[3rem] lg:pt-[5.5rem]"
     >
       {/* ---- Key art -------------------------------------------------------
@@ -98,9 +103,11 @@ export function HeroShell({
             fill
             priority={priority}
             sizes="100vw"
-            className="hero-art object-cover object-[var(--hero-pos)] lg:object-center"
+            className={waterLocale ? 'water-fallback object-cover' : 'hero-art object-cover object-[var(--hero-pos)] lg:object-center'}
             style={{ '--hero-pos': `${mobilePosition} center` } as React.CSSProperties}
           />
+
+          {waterLocale && <HeroWater locale={waterLocale} />}
 
           {/* Scrim: vertical on mobile (art in a band below the copy),
               horizontal from lg (art behind the right half).
@@ -123,7 +130,7 @@ export function HeroShell({
       </div>
 
       {/* ---- Layer B: aqua contour trajectories ---------------------------- */}
-      <Contours />
+      {!waterLocale && <Contours />}
 
 
       {children}
