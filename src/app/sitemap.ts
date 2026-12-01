@@ -1,3 +1,4 @@
+import { playgroundShadeGuide, playgroundShadeAssets, playgroundShadeRelease, isPlaygroundShadeGuidePublished } from '@/content/seo/playground-shade-guide';
 import { slideGuide, slideAssets, slideRelease, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
 import { climbingGuide, climbingAssets, climbingRelease, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
 import { mistingGuide, mistingRelease, isMistingGuidePublished } from '@/content/seo/misting-guide';
@@ -77,6 +78,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (isCostGuidePublished()) entries.push({
         url: `${base}${costGuide.path}`, lastModified: new Date(costGuidePublishedAt()!), changeFrequency: 'monthly', priority: 0.8,
         alternates: { languages: toAbsolute(await languageAlternates(costGuide.path)) },
+      });
+      if (isPlaygroundShadeGuidePublished()) entries.push({
+        url: `${base}${playgroundShadeGuide.path}`, lastModified: new Date(playgroundShadeRelease.publishedAt), changeFrequency: 'monthly', priority: 0.8,
+        alternates: { languages: toAbsolute(await languageAlternates(playgroundShadeGuide.path)) },
       });
       if (isSlideGuidePublished()) entries.push({
         url: `${base}${slideGuide.path}`, lastModified: new Date(slideRelease.publishedAt), changeFrequency: 'monthly', priority: 0.8,

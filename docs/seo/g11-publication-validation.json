@@ -1,0 +1,115 @@
+{
+  "task": "AQ03-G11-20261201",
+  "version": "G11 V1",
+  "localWorker": {
+    "environment": "local OpenNext Worker",
+    "base": "http://127.0.0.1:8798",
+    "path": "/buying-guides/playground-shade-planning",
+    "checkedAt": "2026-12-01T01:13:17.940Z",
+    "sourceBlocks": 109,
+    "faqCount": 9,
+    "viewports": [
+      {
+        "width": 1440,
+        "overflow": 0,
+        "javascriptErrors": [],
+        "status": "PASS"
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "javascriptErrors": [],
+        "status": "PASS"
+      },
+      {
+        "width": 320,
+        "overflow": 0,
+        "javascriptErrors": [],
+        "status": "PASS"
+      }
+    ],
+    "assets": [
+      {
+        "path": "/images/guides/g11/g11-shade-cover-v1.webp",
+        "status": 200,
+        "sha256": "094b4695276125184644f6ad06f3841f237694a1213f14bbeb6021df6e725581"
+      },
+      {
+        "path": "/images/guides/g11/g11-coverage-v1.webp",
+        "status": 200,
+        "sha256": "69ec596b87e3a1cdf59580b1ea342448663fb11f850f0031868f85a5f0b80cb2"
+      },
+      {
+        "path": "/images/guides/g11/g11-scope-v1.webp",
+        "status": 200,
+        "sha256": "7277ffc9ed5f1e1fe304447994ae0b312a6b9045a447133009d93e59bc478b5b"
+      }
+    ],
+    "routes": [
+      {
+        "path": "/buying-guides/pool-shade-installation",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/playground-climbing-nets",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/stainless-steel-playground-slides",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/misting-playground-planning",
+        "status": 200
+      },
+      {
+        "path": "/inquiry/business",
+        "status": 200
+      },
+      {
+        "path": "/collections/pool-shade",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides",
+        "status": 200
+      },
+      {
+        "path": "/collections/pool-shade",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/pool-slide-total-cost",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/playground-climbing-nets",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/misting-playground-planning",
+        "status": 200
+      },
+      {
+        "path": "/sitemap.xml",
+        "status": 200
+      },
+      {
+        "path": "/llms.txt",
+        "status": 200
+      },
+      {
+        "path": "/llms-full.txt",
+        "status": 200
+      }
+    ],
+    "conversion": "CTA navigates to actual business form; no submission/email delivery tested",
+    "status": "PASS"
+  },
+  "build": "OpenNext and TypeScript passed; 74 HTML pages; 146 OG image tags on canonical host.",
+  "geo": "72 pages, four languages, 21 sitemap entries passed.",
+  "sourceCoverage": "272 source/image/config files match; product/catalog approvals unchanged.",
+  "scope": "Approved body, metadata wording, three WebP bytes and captions unchanged. Formal publication date and guide discovery added.",
+  "archiveTransport": "Two frozen CRLF JSON manifests retain approved bytes via path-specific Git attributes; whitespace errors remain checked, CR-at-EOL accepted only for those two files.",
+  "limits": "No actual inquiry submitted; no search-indexing, ranking or AI citation claim."
+}
