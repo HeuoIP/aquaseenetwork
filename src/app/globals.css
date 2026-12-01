@@ -288,3 +288,22 @@ html[lang="ar"] {
 [dir='rtl'] .eyebrow {
   letter-spacing: normal !important;
 }
+
+/* Homepage V4.1: renderer is decorative; pointer/keyboard controls stay in HTML. */
+.water-visual{position:absolute;inset:0;pointer-events:none}
+.water-visual iframe{width:100%;height:100%;border:0;pointer-events:none}
+.water-controls{position:absolute;z-index:20;pointer-events:none;direction:ltr}
+.water-nozzle{position:absolute;transform:translate(-50%,-50%);width:46px;height:46px;border:1px solid #d2fff1b3;border-radius:50%;background:#143e3880;color:#effff8;box-shadow:0 0 0 6px #cbffe818;pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+.water-nozzle>span:first-child{display:block;font:26px/1 Arial,sans-serif}
+.water-nozzle-label{position:absolute;top:53px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#0a2826cc;border-radius:20px;padding:5px 8px;font-size:10px;line-height:1.4}
+.water-nozzle.is-active{background:#c4ffe8dd;color:#123f35;box-shadow:0 0 0 9px #baffdf30}
+.water-nozzle:focus-visible{outline:2px solid #fff;outline-offset:5px}
+[data-home-water] .water-fallback{transform:none;object-position:center}
+[data-home-water] .hero-atmosphere{display:none}
+[data-home-water] .water-visual+div{pointer-events:none;background:linear-gradient(180deg,#0c101320,transparent 45%)}
+@media(min-width:1024px){[data-home-water] .water-visual+div{background:linear-gradient(90deg,#0c1915ed 0%,#0c1915c9 31%,#0c191538 56%,transparent 78%)}[dir=rtl] [data-home-water] .water-visual+div{background:linear-gradient(270deg,#0c1915ed 0%,#0c1915c9 31%,#0c191538 56%,transparent 78%)}}
+@media(max-width:699px){.water-nozzle{width:44px;height:44px}.water-nozzle-label{font-size:9px;top:48px;max-width:135px;white-space:normal;text-align:center;min-width:65px}}
+
+/* The rear nozzle sits under desktop copy; expose it where mobile art is separate. */
+@media(min-width:1024px){.water-controls [data-water-nozzle="2"]{display:none}}
+body:has([data-home-water]) header.bg-transparent{background:rgba(7,28,25,.82);backdrop-filter:blur(12px)}

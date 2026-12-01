@@ -15,7 +15,8 @@ import type { Locale } from '@/lib/locale';
 export function Hero({ copy, ui, locale }: { copy: HomeContent['hero']; ui: UiStrings; locale: Locale }) {
   return (
     <HeroShell
-      art={locale === 'en' ? '/images/concepts/home-water-play-banner-v3.webp' : '/images/aquasee-hero-arrival-v1.webp'}
+      art="/interactive/home-water-v41/sunny-water-off-v41.webp"
+      waterLocale={locale}
       artAlt={copy.artAlt}
       caption={locale === 'en' ? 'AI-assisted concept visualisation — not a built project or product' : ui.home.heroCaption}
       mobilePosition="70%"

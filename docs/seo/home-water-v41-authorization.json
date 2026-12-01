@@ -1,0 +1,16 @@
+{
+  "task": "AQ03-HOME-WATER-V41-20261201",
+  "version": "V4.1",
+  "instruction": "就这样吧，上线。",
+  "approvedBy": "Victor",
+  "recordedAt": "2026-12-01T10:38:39+08:00",
+  "scope": "Homepage sunny visual and interactive V4.1 water, 200% simulated pressure; retain website copy/navigation/inquiry and article releases.",
+  "baselineCommit": "0c7a86f80fff69c208e6ecf10f2599178a1d38e4",
+  "baselineWorker": "9cc86661-02f1-4221-9eb0-9f3124c934b2",
+  "approvedPrototype": {
+    "main.js": "ae29a058bec1ef9c9a1bb40557903e9c6d58f0d0121c1f3adf8c0189f0d97e0e",
+    "index.html": "10609166b3c32c5025583a315d70974591209a4aac840ff9ade5ed63278f4ec2",
+    "style.css": "0fd7140d0ca27dbf08d10eb8c136288e2c100aadf1914a9ed7832168336d982d",
+    "assets/sunny-water-off-v1.png": "01a129c190dce94b515de873a8e6f11b7df6f1983d7e9a31dd181e99ef6277f3"
+  }
+}
