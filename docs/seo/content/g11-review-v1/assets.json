@@ -1,0 +1,32 @@
+{
+  "cover": {
+    "src": "/images/guides/g11/g11-shade-cover-v1.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "Original vector concept of a large playground shade sail on independent posts, with seating and a small climbing and slide outline for context.",
+    "caption": "Concept illustration of a playground shade sail with seating and a small play structure. Coverage and support positions are illustrative; confirm them in a site-specific design.",
+    "textEquivalent": "An unoccupied outdoor playground concept places a large tensioned fabric sail in the foreground. Independent posts, nearby seating, a small play silhouette and a route are shown. The ground shape only suggests shade: it is not a sun study or evidence of an approved layout, UV protection, safe clearances or acceptable surface temperatures. No mist is depicted; an optional system would need a separate assessment.",
+    "disclosure": "Original editorial concept — not a completed project",
+    "sha256": "094b4695276125184644f6ad06f3841f237694a1213f14bbeb6021df6e725581"
+  },
+  "coverage": {
+    "src": "/images/guides/g11/g11-coverage-v1.webp",
+    "width": 1600,
+    "height": 1000,
+    "alt": "Same schematic play, waiting and circulation area at illustrative times A and B, with a fixed dashed fabric outline and differently positioned ground shadows.",
+    "caption": "The fabric outline stays fixed while the ground shadow shifts. These are illustrative positions, not a prediction for a particular site.",
+    "textEquivalent": "Both panels show the same play area, waiting area and circulation route. Dashed lines represent the fabric outline; filled teal shapes represent the shadow at two illustrative times. Compare the shadow against occupied zones, then request a study for your actual orientation and operating hours.",
+    "disclosure": "Original editorial diagram — not to scale",
+    "sha256": "69ec596b87e3a1cdf59580b1ea342448663fb11f850f0031868f85a5f0b80cb2"
+  },
+  "scope": {
+    "src": "/images/guides/g11/g11-scope-v1.webp",
+    "width": 1600,
+    "height": 1000,
+    "alt": "Editorial quote checklist separating shade, optional mist, and local works and lifecycle responsibilities.",
+    "caption": "Compare shade, optional misting and local works as separate scope lines. Ask bidders to identify inclusions, exclusions, unknowns and the responsible party.",
+    "textEquivalent": "Shade: coverage, materials, supports and lifecycle records. Optional misting: system type, water and drainage interfaces, operation and maintenance. Local works: surveys, reviews, delivery, installation and long-term ownership. A future-service allowance is not a commissioned misting system.",
+    "disclosure": "Original editorial diagram — not to scale",
+    "sha256": "7277ffc9ed5f1e1fe304447994ae0b312a6b9045a447133009d93e59bc478b5b"
+  }
+}

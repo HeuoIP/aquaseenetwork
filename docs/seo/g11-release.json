@@ -1,0 +1,14 @@
+{
+  "task": "AQ03-G11-20261201",
+  "version": "G11 V1",
+  "sourceSha256": "1d91a22074d2b385368265748cab71e323c5fc1953bc6806776392f52cac89d0",
+  "assetsSha256": "e3d0362d47d078fb73039b5057385cbe538659fad5e1410c85d6ffd76b708319",
+  "reviewPackageDigest": "d786d39eafb53df9168c3346d5295f65f770503fe2710b8c6e500f70f9d71c64",
+  "approvedBy": "Victor, AQUASEE site owner",
+  "authorizationText": "发布吧",
+  "approvalRecordedAt": "2026-12-01T09:12:19+08:00",
+  "decisionRef": "docs/seo/g11-release-decision.md",
+  "publishedAt": "2026-12-01T09:12:19+08:00",
+  "previousCommit": "41c161afd015255bf8fe78585a7c97eb571a064a",
+  "previousWorkerVersion": "6c90fbd6-d792-4569-9d0b-9fc44e5952f7"
+}

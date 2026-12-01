@@ -1,0 +1,55 @@
+{
+  "task": "AQ03-G11-20261201",
+  "version": "G11 V1",
+  "preparedAt": "2026-12-01T09:06:58.894982+08:00",
+  "status": "Awaiting Victor concrete-page content and release review",
+  "publicationApproval": null,
+  "productionBaseline": "41c161afd015255bf8fe78585a7c97eb571a064a",
+  "keywordSource": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\OPERATIONS\\keyword-research\\AQUASEE_Seed_Keyword_Master_V1.xlsx",
+  "keywordSourceSHA256": "9b41fd797fe64f747eb3148521e5e92b7b3526f5bc686aaa382ea285a5ef02fc",
+  "primaryKeyword": "playground shade structures / SK-0118",
+  "preview": "http://127.0.0.1:8798/buying-guides/playground-shade-planning",
+  "files": {
+    "article.en.md": "1d91a22074d2b385368265748cab71e323c5fc1953bc6806776392f52cac89d0",
+    "outline.md": "2279cb79dc39f30b52ced52f8388ca325dcecbd2482841b6def4cd168bd8cbc9",
+    "assets.json": "e3d0362d47d078fb73039b5057385cbe538659fad5e1410c85d6ffd76b708319",
+    "metadata.json": "7e578831d91107655bf89c15270a0b32169cb078ebd84e9c9b2d5fd2b16c1ef8",
+    "research-and-intent-map.md": "82c3b80e2a0ecb9f89e355553b4dd2ed8675f2a8e24f9fe65c74c12ee9938c1f",
+    "claims-and-source-review.md": "7cb8c25b962abba8e82cf7bc4f28e8cf772804a54d7ccc824dab58282658a2ea",
+    "quality-review.md": "ba0e2a6fe5820ca332836aeb74fa24f267e76a8fa622883d5efebd99e8b5336e",
+    "visual-brief.md": "f3c44a8921051aeac00cc7e5a41932e153b07ffcab171aab986bd184fd9ede2f",
+    "visual-acceptance.md": "4835ee9feb85233df57a5eaff3558b6640c31d393943a8942cab7fa0c6223724",
+    "semantic-check.json": "3a9d7df3e54ed894801afc47ab1d341b15afa0bfc899c5c0081758165c1e99ac",
+    "source-selection.json": "14035fa0b810b9f3b162bbb0ca8747816218764a6ad0a8183d865c78eaa65b2e"
+  },
+  "applicationFiles": {
+    "src/content/seo/playground-shade-guide.ts": "44d50e490b69756a08bf54e61cab9b554195d94b01585cb22303c7e8ca0922af",
+    "src/app/[locale]/buying-guides/playground-shade-planning/page.tsx": "898fd26deab39aeae64ddb16137cca18bb6f3be37ce56392f6218dff260de6ff",
+    "src/lib/metadata.ts": "1d349cb2a32dca55046b06173fe955713eb41d1a3689932ba92b88e9b6d17aa7",
+    "src/content/catalog-source-digests.ts": "9a8a9c6af6de5c02ecc677265f97c43874543b60e5bd5c76ccdeeedd3f569d60",
+    "scripts/seo/check-playground-shade-guide-preview.mjs": "5383e05bdcad4b04af11ff6fef921030e7a86581208d10c3b523bc614d5fff5d"
+  },
+  "images": [
+    {
+      "path": "/images/guides/g11/g11-shade-cover-v1.webp",
+      "status": 200,
+      "sha256": "094b4695276125184644f6ad06f3841f237694a1213f14bbeb6021df6e725581"
+    },
+    {
+      "path": "/images/guides/g11/g11-coverage-v1.webp",
+      "status": 200,
+      "sha256": "69ec596b87e3a1cdf59580b1ea342448663fb11f850f0031868f85a5f0b80cb2"
+    },
+    {
+      "path": "/images/guides/g11/g11-scope-v1.webp",
+      "status": 200,
+      "sha256": "7277ffc9ed5f1e1fe304447994ae0b312a6b9045a447133009d93e59bc478b5b"
+    }
+  ],
+  "sourceBlocks": 109,
+  "faqCount": 9,
+  "selfScore": 90,
+  "browserCheckSHA256": "627b29f14463dbe80360b209198a9bf8b059ff6b6f0ab227365b22f3c25864c1",
+  "limits": "Quantitative keyword metrics, actual inquiry delivery, search indexing, engineering and supply validation not established; no production action taken.",
+  "packageDigest": "d786d39eafb53df9168c3346d5295f65f770503fe2710b8c6e500f70f9d71c64"
+}
