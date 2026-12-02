@@ -8,7 +8,7 @@
     "build": "next build && node scripts/seo/check-built-og.mjs",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
-    "build:opennext": "opennextjs-cloudflare build",
+    "build:opennext": "opennextjs-cloudflare build && opennextjs-cloudflare populateCache local",
     "preview:cloudflare": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "setup:mail": "node scripts/set-mail-secrets.mjs",
     "deploy:cloudflare": "opennextjs-cloudflare build && wrangler deploy",
