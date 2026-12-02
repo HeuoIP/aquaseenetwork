@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps<'/[locale]/buying-g
     authors: [], keywords: [],
     alternates: { canonical: url, languages: isMistingGuidePublished() ? { en: url, 'x-default': url } : {} },
     robots: { index: isMistingGuidePublished(), follow: true },
-    openGraph: { type: 'article', publishedTime: mistingRelease.publishedAt, url, title: guide.seoTitle, description: guide.metaDescription,
+    openGraph: { type: 'article', publishedTime: mistingRelease.publishedAt, modifiedTime: mistingRelease.modifiedAt, url, title: guide.seoTitle, description: guide.metaDescription,
       images: [{ url: `${SITE_ORIGIN}${assets.cover.src}`, width: assets.cover.width, height: assets.cover.height, alt: assets.cover.alt }] },
     twitter: { card: 'summary_large_image', title: guide.seoTitle, description: guide.metaDescription, images: [`${SITE_ORIGIN}${assets.cover.src}`] },
   };
@@ -34,7 +34,7 @@ export default async function MistingGuidePage({ params }: PageProps<'/[locale]/
   const parts = sections.split(/(?=^## )/m).filter(Boolean);
   const graph = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: guide.title, description: guide.metaDescription, inLanguage: 'en', breadcrumb: { '@id': `${url}#breadcrumb` }, mainEntity: { '@id': `${url}#article` } },
-    { '@type': 'Article', '@id': `${url}#article`, headline: guide.title, description: guide.metaDescription, mainEntityOfPage: { '@id': `${url}#webpage` }, inLanguage: 'en', image: `${SITE_ORIGIN}${assets.cover.src}`, publisher: { '@type': 'Organization', name: 'AQUASEE', url: SITE_ORIGIN }, citation: guide.citations, datePublished: mistingRelease.publishedAt, dateModified: mistingRelease.publishedAt },
+    { '@type': 'Article', '@id': `${url}#article`, headline: guide.title, description: guide.metaDescription, mainEntityOfPage: { '@id': `${url}#webpage` }, inLanguage: 'en', image: `${SITE_ORIGIN}${assets.cover.src}`, publisher: { '@type': 'Organization', name: 'AQUASEE', url: SITE_ORIGIN }, citation: guide.citations, datePublished: mistingRelease.publishedAt, dateModified: mistingRelease.modifiedAt },
     { ...breadcrumbLd([{ name: 'Home', url: SITE_ORIGIN }, { name: 'Buying Guides', url: `${SITE_ORIGIN}/buying-guides` }, { name: guide.title, url }]), '@id': `${url}#breadcrumb` },
   ] };
   return <>
@@ -43,7 +43,7 @@ export default async function MistingGuidePage({ params }: PageProps<'/[locale]/
       <p className="mt-12 font-mono text-xs uppercase tracking-[0.2em] text-aqua">Outdoor Play / Procurement Guide</p>
       <h1 className="mt-5 max-w-5xl font-display text-[clamp(2.7rem,5.5vw,5rem)] leading-[1.05] text-on-dark-strong">{guide.title}</h1>
       <div className="mt-8 max-w-3xl [&_p]:mb-5 [&_p]:text-lg [&_p]:leading-[1.75] [&_p]:text-on-dark"><GuideMarkdown markdown={introduction} /></div>
-      <p className="mt-6 font-mono text-xs uppercase tracking-[0.12em] text-aqua"><time dateTime={mistingRelease.publishedAt}>Published {new Date(mistingRelease.publishedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Shanghai' })}</time></p>
+      <p className="mt-6 font-mono text-xs uppercase tracking-[0.12em] text-aqua"><time dateTime={mistingRelease.publishedAt}>Published {new Date(mistingRelease.publishedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Shanghai' })}</time><span className="mx-3" aria-hidden="true">·</span><time dateTime={mistingRelease.modifiedAt}>Updated {new Date(mistingRelease.modifiedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Shanghai' })}</time></p>
     </div></section>
     <GuideFigure asset={assets.cover} cover />
     <section className="bg-paper py-12 sm:py-16 lg:py-20"><div className="shell grid gap-12 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-16">
