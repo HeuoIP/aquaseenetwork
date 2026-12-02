@@ -3,7 +3,7 @@ export const catalogSourceDigests: Readonly<Record<string, string>> = {
   ".gitattributes": "b448298a4776f929018fda5d2ca87e7dfff4ead40a9ddf753042618efaaf0d45",
   ".github/workflows/deploy.yml": "3b8ca174a6d987e24011fcea83d40edb4b23b0de75b51a8c894901617956e617",
   "next.config.ts": "fb7539b6ec0e989b4ed2a3d77c8f05ecb10ca5395d253f8f289e09c5d3f0ca8a",
-  "open-next.config.ts": "0301e384dd6cb086bc534b36031a9fb8980bf6cb401740bc583aea29958d1ffe",
+  "open-next.config.ts": "d51eb72b77fc516c3f8feb6f8ce759c5164f96fbf8310a2c3925fe0c8022548a",
   "package-lock.json": "a9b126517c570ba85d943ca95372a5ff6f359537043409b2ecda00de50906023",
   "package.json": "352ebd294fa87be1bf87648cb8f8fde9a5575396292c6baf0cfabb5af677abbc",
   "postcss.config.mjs": "9ca55411b62b2c9cc5631a3e6c631d80c8b8171c7b9ea1e19f83400f4100e910",
