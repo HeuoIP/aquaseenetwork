@@ -1,0 +1,113 @@
+{
+  "task": "AQ03-SEO-BUILD-20261202",
+  "status": "Local release checks passed",
+  "release": {
+    "task": "AQ03-SEO-BUILD-20261202",
+    "version": "G8 V2 / SEO Build V1",
+    "sourceSha256": "af7b650eb1dd243e84ba180b87649dd5b0891cbbca738d0d768790b41f69557e",
+    "assetsSha256": "58d7db722cbc8889168445254ac8b3cc92f58d04767c4d7d6ff723644016a72f",
+    "reviewPackageDigest": "7ddf295f02e9f6c5a74399d0b6bc91eaebfad4b5af5ca92449ef6c86d85d81ce",
+    "approvedBy": "Victor, AQUASEE site owner",
+    "authorizationText": "上线",
+    "approvalRecordedAt": "2026-12-02T09:25:23+08:00",
+    "decisionRef": "docs/seo/g8-v2-release-decision.md",
+    "archivePath": "docs/seo/content/g8-review-v2",
+    "publishedAt": "2026-11-27T20:00:11+08:00",
+    "modifiedAt": "2026-12-02T09:25:23+08:00",
+    "previousCommit": "97efc69c82d483c2045191870e1c27d825a1cc00",
+    "previousWorkerVersion": "c2de06a0-6e41-4d14-b810-61736285e2ec",
+    "previousReleaseVersion": "G8 V1",
+    "scope": [
+      "Buying guide hub decision pathways, Metadata and CollectionPage/ItemList",
+      "G8 approved complete revised body and internal links at the existing canonical URL"
+    ]
+  },
+  "browser": {
+    "base": "http://127.0.0.1:8812",
+    "checkedAt": "2026-12-02T01:28:52.776Z",
+    "hub": [
+      {
+        "width": 1440,
+        "pathways": 4,
+        "listedGuides": 8,
+        "overflow": 0,
+        "status": "PASS"
+      },
+      {
+        "width": 390,
+        "pathways": 4,
+        "listedGuides": 8,
+        "overflow": 0,
+        "status": "PASS"
+      },
+      {
+        "width": 320,
+        "pathways": 4,
+        "listedGuides": 8,
+        "overflow": 0,
+        "status": "PASS"
+      }
+    ],
+    "article": [
+      {
+        "width": 1440,
+        "overflow": 0,
+        "status": "PASS"
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "status": "PASS"
+      },
+      {
+        "width": 320,
+        "overflow": 0,
+        "status": "PASS"
+      }
+    ],
+    "links": [
+      {
+        "path": "/buying-guides/splash-pad-features-small-resorts",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/misting-playground-planning",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/playground-shade-planning",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/pool-shade-installation",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/playground-climbing-nets",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/stainless-steel-playground-slides",
+        "status": 200
+      },
+      {
+        "path": "/buying-guides/pool-slide-total-cost",
+        "status": 200
+      },
+      {
+        "path": "/inquiry/business",
+        "status": 200
+      }
+    ],
+    "errors": [],
+    "sourceBlocks": 120,
+    "faqCount": 9,
+    "originalG8": "G8 V2 serves the approved revision at its original canonical; original publication date retained",
+    "sitemap": "Local review route removed; hub and G8 canonical retained",
+    "status": "PASS"
+  },
+  "build": "OpenNext/TypeScript and all approval/source/product gates passed",
+  "geo": "72 pages, four languages, 21 sitemap entries passed",
+  "scope": "Approved hub and G8 body/images unchanged; dates/indexing/discovery integrated; old G8 V1 preserved",
+  "limits": "No actual inquiry submitted or search indexing/AI citation claimed"
+}

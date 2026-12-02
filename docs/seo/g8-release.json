@@ -1,17 +1,21 @@
 {
-  "task": "AQ03-G8-20261125",
-  "version": "G8 V1",
-  "sourceSha256": "17d399cf14a10b5c065541111a3d24fa8ce99036ab70ff05fba4283a761e6aa2",
-  "assetsSha256": "bf254d081d7f91fc7b4334becc63a6ff823002d4647d5169d4db491a81081268",
-  "reviewPackageDigest": "4589024229e270d523b4bd1efb288fc6867dbb1ff1c9748d66fb5808c40d3fac",
+  "task": "AQ03-SEO-BUILD-20261202",
+  "version": "G8 V2 / SEO Build V1",
+  "sourceSha256": "af7b650eb1dd243e84ba180b87649dd5b0891cbbca738d0d768790b41f69557e",
+  "assetsSha256": "58d7db722cbc8889168445254ac8b3cc92f58d04767c4d7d6ff723644016a72f",
+  "reviewPackageDigest": "7ddf295f02e9f6c5a74399d0b6bc91eaebfad4b5af5ca92449ef6c86d85d81ce",
   "approvedBy": "Victor, AQUASEE site owner",
-  "authorizationText": "上线吧",
-  "authorizationContinuation": "继续",
-  "approvalRecordedAt": "2026-11-26T09:13:41+08:00",
-  "decisionRef": "docs/seo/g8-release-decision.md",
+  "authorizationText": "上线",
+  "approvalRecordedAt": "2026-12-02T09:25:23+08:00",
+  "decisionRef": "docs/seo/g8-v2-release-decision.md",
+  "archivePath": "docs/seo/content/g8-review-v2",
   "publishedAt": "2026-11-27T20:00:11+08:00",
-  "previousCommit": "1a5e00593c3765c4460c40d94359dccd8c308438",
-  "previousWorkerVersion": "da7caddf-93b3-49cf-9086-20dde66c5df2",
-  "reviewAssetsSha256": "94b50ff7a7a9ab14f4318abbd36c13a2c66ac21f8ffc8af58ba28c68b20ebd8b",
-  "normalizationNote": "Reviewed metadata JSON and editable SVG sources normalized to repository LF. Approved article and selected WebP image bytes unchanged; original review package hashes preserved in Nora workspace."
+  "modifiedAt": "2026-12-02T09:25:23+08:00",
+  "previousCommit": "97efc69c82d483c2045191870e1c27d825a1cc00",
+  "previousWorkerVersion": "c2de06a0-6e41-4d14-b810-61736285e2ec",
+  "previousReleaseVersion": "G8 V1",
+  "scope": [
+    "Buying guide hub decision pathways, Metadata and CollectionPage/ItemList",
+    "G8 approved complete revised body and internal links at the existing canonical URL"
+  ]
 }

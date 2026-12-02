@@ -12,7 +12,7 @@ const base=process.env.PREVIEW_ORIGIN??'http://127.0.0.1:8795';
 const published=process.env.G8_RELEASE==='1';
 const release=published?JSON.parse(readFileSync('docs/seo/g8-release.json','utf8')):null;
 const out=process.env.PREVIEW_SCREENSHOT_DIR??'docs/previews/g8-worker';
-const archive='docs/seo/content/g8-review-v1';
+const archive=published ? (release.archivePath??'docs/seo/content/g8-review-v1') : 'docs/seo/content/g8-review-v1';
 const source=readFileSync(`${archive}/article.en.md`,'utf8');
 const metadata=JSON.parse(readFileSync(`${archive}/metadata.json`,'utf8'));
 const assets=JSON.parse(readFileSync(`${archive}/assets.json`,'utf8'));
@@ -50,7 +50,7 @@ try {
   assert.equal(article.headline,headings[0].text);
   assert.deepEqual(article.citation,metadata.citations);
   assert.equal(article.author,undefined);
-  if(published) {assert.equal(article.datePublished,release.publishedAt);assert.equal(article.dateModified,release.publishedAt);assert.ok(!text.includes('Publication pending'));}
+  if(published) {assert.equal(article.datePublished,release.publishedAt);assert.equal(article.dateModified,release.modifiedAt??release.publishedAt);assert.ok(!text.includes('Publication pending'));}
   else {assert.equal(article.datePublished,undefined);assert.equal(article.dateModified,undefined);}
   assert.ok(schema.some(n=>n['@type']==='BreadcrumbList'));
   assert.ok(schema.some(n=>n['@type']==='WebPage'));

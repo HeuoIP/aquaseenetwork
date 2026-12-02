@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createHash} from 'node:crypto';
+const hash=b=>createHash('sha256').update(b).digest('hex'),read=p=>readFileSync(p),source=read('src/content/seo/misting-guide.ts').toString();
+const extract=n=>JSON.parse(source.match(new RegExp(`export const ${n} = (\\{[\\s\\S]*?\\}) as const;`))[1]);
+const guide=extract('mistingGuide'),assets=extract('mistingAssets'),embedded=extract('mistingRelease'),release=JSON.parse(read('docs/seo/g8-release.json'));
+assert.deepEqual(embedded,release);assert.deepEqual(release,JSON.parse(read('docs/seo/seo-build-20261202-release.json')));
+assert.equal(release.authorizationText,'上线');assert.equal(release.reviewPackageDigest,'7ddf295f02e9f6c5a74399d0b6bc91eaebfad4b5af5ca92449ef6c86d85d81ce');
+const archive=release.archivePath,review=JSON.parse(read(`${archive}/review-manifest.json`)),metadata=JSON.parse(read(`${archive}/metadata.json`));
+const reviewedHub=read('docs/seo/content/seo-build-review-v1/buying-guides.page.tsx.txt').toString();
+assert.equal(hash(Buffer.from(reviewedHub)),review.files['src/app/[locale]/buying-guides/page.tsx']);
+const releaseHub=reviewedHub.replace("const reviewMode = process.env.AQUASEE_SEO_REVIEW === '1';\n",'').replaceAll('published && !reviewMode','published').replace(/    \{reviewMode && <p[^\n]+\n/,'');
+assert.equal(read('src/app/[locale]/buying-guides/page.tsx').toString(),releaseHub,'Approved hub content must only receive the declared release-state changes');
+assert.equal(review.packageDigest,release.reviewPackageDigest);assert.equal(review.bodySha256,release.sourceSha256);assert.equal(hash(read(`${archive}/article.en.md`)),release.sourceSha256);assert.equal(guide.bodyMarkdown,read(`${archive}/article.en.md`).toString());assert.equal(guide.sourceSha256,release.sourceSha256);
+assert.equal(hash(read(`${archive}/assets.json`)),release.assetsSha256);assert.deepEqual(assets,JSON.parse(read(`${archive}/assets.json`)));for(const asset of Object.values(assets))assert.equal(hash(read(`public${asset.src}`)),asset.sha256);
+assert.equal(guide.seoTitle,metadata.title);assert.equal(guide.metaDescription,metadata.description);assert.equal(guide.path,metadata.path);assert.deepEqual(guide.citations,metadata.citations);
+const previous=JSON.parse(read('docs/seo/g8-release-v1.json'));assert.equal(release.publishedAt,previous.publishedAt);assert.ok(Date.parse(release.modifiedAt)>Date.parse(release.publishedAt));assert.ok(read(release.decisionRef).toString().includes(release.reviewPackageDigest));
+console.log('SEO Build V1 / G8 V2: approved body, metadata, three image bytes, original publication time and new release receipt match.');

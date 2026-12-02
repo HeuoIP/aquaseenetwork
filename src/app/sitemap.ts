@@ -68,7 +68,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     const publishedGuides = buyingGuides.filter(isBuyingGuidePublished);
     if (publishedGuides.length || isCostGuidePublished() || isSplashGuidePublished() || isShadeGuidePublished()) {
-      const newest = [...publishedGuides.map((article) => guidePublishedAt(article)!), ...(isCostGuidePublished() ? [costGuidePublishedAt()!] : []), ...(isSplashGuidePublished() ? [splashGuideRelease.publishedAt] : []), ...(isShadeGuidePublished() ? [shadeGuideRelease.publishedAt] : []), ...(isMistingGuidePublished() ? [mistingRelease.publishedAt] : [])].sort().at(-1)!;
+      const newest = [...publishedGuides.map((article) => guidePublishedAt(article)!), ...(isCostGuidePublished() ? [costGuidePublishedAt()!] : []), ...(isSplashGuidePublished() ? [splashGuideRelease.publishedAt] : []), ...(isShadeGuidePublished() ? [shadeGuideRelease.publishedAt] : []), ...(isMistingGuidePublished() ? [mistingRelease.modifiedAt] : [])].sort().at(-1)!;
       entries.push({ url: `${base}/buying-guides`, lastModified: new Date(newest), changeFrequency: 'monthly', priority: 0.7,
         alternates: { languages: toAbsolute(await languageAlternates('/buying-guides')) } });
       for (const article of publishedGuides) entries.push({
@@ -92,7 +92,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         alternates: { languages: toAbsolute(await languageAlternates(climbingGuide.path)) },
       });
       if (isMistingGuidePublished()) entries.push({
-        url: `${base}${mistingGuide.path}`, lastModified: new Date(mistingRelease.publishedAt), changeFrequency: 'monthly', priority: 0.8,
+        url: `${base}${mistingGuide.path}`, lastModified: new Date(mistingRelease.modifiedAt), changeFrequency: 'monthly', priority: 0.8,
         alternates: { languages: toAbsolute(await languageAlternates(mistingGuide.path)) },
       });
       if (isShadeGuidePublished()) entries.push({

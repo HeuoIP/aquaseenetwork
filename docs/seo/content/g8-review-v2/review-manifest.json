@@ -1,0 +1,44 @@
+{
+  "task": "AQ03-SEO-BUILD-20261202",
+  "version": "SEO Build V1 / G8 V2 candidate",
+  "preparedAt": "2026-12-02T09:19:40+08:00",
+  "baseline": "97efc69c82d483c2045191870e1c27d825a1cc00",
+  "status": "Awaiting concrete-page review",
+  "approval": null,
+  "pages": [
+    "http://127.0.0.1:8811/buying-guides",
+    "http://127.0.0.1:8811/review/misting-guide-v2"
+  ],
+  "files": {
+    "src/app/[locale]/buying-guides/page.tsx": "6f2316dd75a8614cd0843fffe72b6a45b857e02168f8e84ac73c54da261b3751",
+    "src/app/[locale]/review/misting-guide-v2/page.tsx": "936a7bb4fd6a83cc5e8ccef70bceb88516b6cf5b9086ac52f019ff02f0c0fd1c",
+    "src/content/seo/misting-review-20261202.ts": "38595f0863d6fdccfb268901f0bd17b98ddcc7516f1a19fa0c396fb81e187c42",
+    "src/lib/metadata.ts": "863041baa675a511b85a2ac31b769df1be47af3176bb8a396754ba2ef8ee458a",
+    "src/app/sitemap.ts": "105daeebab5d9ee44053fa334a6ff3e48721b9fd1df765a45a38c7d889bc2367",
+    "src/content/catalog-source-digests.ts": "fe34c6eb3d08a695d9958943066f8c95da0a8a14b6f8b087d5b745f7b072bd69",
+    "scripts/seo/check-seo-build-preview.mjs": "7122035ebd5836d3ce1cbde56bd9b42171368f9950c60913e2df6e0559511f85"
+  },
+  "bodySha256": "af7b650eb1dd243e84ba180b87649dd5b0891cbbca738d0d768790b41f69557e",
+  "qualitySha256": "d0cb516254a65ee552e2c578637acc496a7ebaeb96229abfeabd9949468927c1",
+  "checkSha256": "471100aa7c88dafd9bb7a610b434b0ca1d8bcbdf585719a7710eafd2ccd79330",
+  "approvedImages": [
+    {
+      "path": "/images/guides/g8/g8-concept-cover-v1.webp",
+      "sha256": "0295e4e8005a363faa6dcd786f26c4c0ceb5e5cd4dc1e66e7d991ecdd03c8669",
+      "status": "Unchanged approved production asset"
+    },
+    {
+      "path": "/images/guides/g8/g8-zoning-v1.webp",
+      "sha256": "2c1394be7135ad7ab4f63ea6f0638732f7f49ae25dbe7ab5184648b01ebc652c",
+      "status": "Unchanged approved production asset"
+    },
+    {
+      "path": "/images/guides/g8/g8-responsibilities-v1.webp",
+      "sha256": "023630a56d6bf75342413a54d294c766365f6ddfbadeccf63434f996da82b5ef",
+      "status": "Unchanged approved production asset"
+    }
+  ],
+  "originalG8ModuleUnchanged": true,
+  "selfScore": 88,
+  "packageDigest": "7ddf295f02e9f6c5a74399d0b6bc91eaebfad4b5af5ca92449ef6c86d85d81ce"
+}

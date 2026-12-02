@@ -1,3 +1,4 @@
+import { JsonLd } from '@/components/site/JsonLd';
 import { playgroundShadeGuide, playgroundShadeAssets, playgroundShadeRelease, isPlaygroundShadeGuidePublished } from '@/content/seo/playground-shade-guide';
 import { slideGuide, slideAssets, slideRelease, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
 import { climbingGuide, climbingAssets, climbingRelease, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
@@ -26,10 +27,10 @@ export async function generateMetadata({ params }: PageProps<'/[locale]/buying-g
   return {
     metadataBase: new URL(SITE_ORIGIN),
     title: { absolute: 'Buying Guides | AQUASEE' },
-    description: 'Practical AQUASEE buying guides for pool slides, sail-shaped pool shade and compact water-play planning.',
+    description: 'Compare water play, playground misting, shade coverage, climbing and slide decisions. Use buyer questions to prepare a clear project brief.',
     alternates: { canonical: url, languages: published ? { en: url, 'x-default': url } : {} },
     robots: { index: published, follow: true },
-    openGraph: { type: 'website', url, title: 'Buying Guides | AQUASEE', description: 'Practical guides for design-led pool and water-play decisions.', images: [{ url: `${SITE_ORIGIN}${buyingGuides[0].cover.src}`, width: 1672, height: 941, alt: buyingGuides[0].cover.alt }] },
+    openGraph: { type: 'website', url, title: 'Buying Guides | AQUASEE', description: 'Buyer questions for water play, misting, shade, climbing and slides.', images: [{ url: `${SITE_ORIGIN}${buyingGuides[0].cover.src}`, width: 1672, height: 941, alt: buyingGuides[0].cover.alt }] },
   };
 }
 
@@ -48,11 +49,44 @@ export default async function BuyingGuidesPage({ params }: PageProps<'/[locale]/
     ...(isMistingGuidePublished() ? [{ id: 'misting-guide', topic: 'Cool Playgrounds', kind: 'Procurement Guide', guide: mistingGuide, cover: mistingAssets.cover }] as const : []),
   ];
   const topics = [...new Set(visibleGuides.map((article) => article.topic))];
+  const pathways = [
+    { id: 'water-and-mist', question: 'Do you need direct water play or a misting system?', answer: 'Define the intended activity first. Direct splash play and optional misting need separate water, site and operating briefs.', links: [
+      { label: 'Choose splash-pad features', href: splashGuide.path, ready: isSplashGuidePublished() },
+      { label: 'Plan a misting playground', href: mistingGuide.path, ready: isMistingGuidePublished() },
+    ] },
+    { id: 'shade-coverage', question: 'Which occupied areas need shade?', answer: 'Check coverage at actual operating times, including play, waiting and rest areas. Assess optional misting as a separate part of the brief.', links: [
+      { label: 'Plan playground shade coverage', href: playgroundShadeGuide.path, ready: isPlaygroundShadeGuidePublished() },
+      { label: 'Review pool-shade installation inputs', href: shadeGuide.path, ready: isShadeGuidePublished() },
+    ] },
+    { id: 'play-equipment', question: 'What should your climbing or slide specification cover?', answer: 'Identify the complete play assembly and its site interfaces. Compare documented components, intended use and maintenance responsibilities.', links: [
+      { label: 'Specify climbing and rope play', href: climbingGuide.path, ready: isClimbingGuidePublished() },
+      { label: 'Compare land playground slide options', href: slideGuide.path, ready: isSlideGuidePublished() },
+    ] },
+    { id: 'quotation-scope', question: 'What belongs in a comparable project quotation?', answer: 'Separate equipment, site works and long-term ownership. Start with the relevant guide, then share your site information for a scoped discussion.', links: [
+      { label: 'Understand pool-slide cost scope', href: costGuide.path, ready: isCostGuidePublished() },
+      { label: 'Discuss your project brief', href: '/inquiry/business', ready: true },
+    ] },
+  ].map(p => ({ ...p, links: p.links.filter(link => link.ready) })).filter(p => p.links.length > 0);
+  const graph = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: 'AQUASEE Buying Guides', description: 'Buyer questions and published guides for water play, misting, shade, climbing and slides.', inLanguage: 'en', mainEntity: { '@id': `${url}#guides` } },
+    { '@type': 'ItemList', '@id': `${url}#guides`, name: 'Published AQUASEE buying guides', numberOfItems: visibleGuides.length, itemListElement: visibleGuides.map((article, i) => ({ '@type': 'ListItem', position: i + 1, name: article.guide.title, url: `${SITE_ORIGIN}${article.guide.path}` })) },
+  ] };
+
   return <>
     <section className="bg-ink pt-[4.5rem] text-paper"><div className="shell py-16 sm:py-20 lg:py-24">
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-aqua">Insights / Buying Guides</p>
       <h1 className="mt-6 max-w-4xl font-display text-[clamp(3rem,6vw,5.5rem)] leading-[1.02] text-on-dark-strong">Better questions before you choose.</h1>
-      <p className="mt-6 max-w-2xl text-lg leading-relaxed text-on-dark">Explore evidence-led buying guides for pools and water-play spaces. Each guide separates design ideas from the model and site documents needed for a decision.</p>
+      <p className="mt-6 max-w-2xl text-lg leading-relaxed text-on-dark">Start with the decision you need to make: water play, misting, shade coverage, climbing, slides or quotation scope. These guides distinguish concept ideas from the equipment and site documents needed for a procurement decision.</p>
+    </div></section>
+    <section aria-labelledby="planning-pathways" className="border-b border-line bg-sand py-14 sm:py-20"><div className="shell">
+      <p className="eyebrow text-accent">Plan your next decision</p>
+      <h2 id="planning-pathways" className="mt-4 max-w-3xl text-title">Which question should your project answer first?</h2>
+      <p className="mt-5 max-w-3xl text-body">Use the pathways below to find the relevant guide. Shade, water systems and play equipment should be coordinated while retaining their own scope and acceptance questions.</p>
+      <div className="mt-9 grid gap-5 md:grid-cols-2">{pathways.map(p => <article key={p.id} id={p.id} className="border border-line bg-paper p-6 sm:p-8">
+        <h3 className="font-display text-2xl leading-tight text-ink">{p.question}</h3>
+        <p className="mt-4 text-body">{p.answer}</p>
+        <ul className="mt-6 space-y-3">{p.links.map(link => <li key={link.href}><Link href={link.href} className="text-sm font-medium text-accent underline underline-offset-4">{link.label} →</Link></li>)}</ul>
+      </article>)}</div>
     </div></section>
     <section className="bg-paper py-16 sm:py-20 lg:py-24"><div className="shell space-y-16">
       {topics.map((topic) => <div key={topic}>
@@ -79,5 +113,6 @@ export default async function BuyingGuidesPage({ params }: PageProps<'/[locale]/
       </div>
       </div>)}
     </div></section>
+    <JsonLd data={graph} />
   </>;
 }
