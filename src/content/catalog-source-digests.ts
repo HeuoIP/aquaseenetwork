@@ -253,7 +253,7 @@ export const catalogSourceDigests: Readonly<Record<string, string>> = {
   "src/content/seo/cost-guide-image-manifest.generated.ts": "3a430c025a0446eb45dc309462445fdf66c0d4cadb77bb7e406e58b065aacc11",
   "src/content/seo/cost-guide.ts": "14e21bb9162ac518bf7489eadb7a16fef8f492c5f34bdd7549f89098f7d102ca",
   "src/content/seo/guide-image-manifest.generated.ts": "b652235aaf450a5944c0b2f895dea72f4e1e9ed666313f5013dc18fdeb3923e3",
-  "src/content/seo/hotel-resort-guide.ts": "f35efc3f2c9ca7198db83938b2351111f14ce162b6454c169095f0ce73d4ec16",
+  "src/content/seo/hotel-resort-guide.ts": "bfa377cb24a629c714ea790288a9e52854cc3e5d644b14adf1febb63f0602482",
   "src/content/seo/misting-guide.ts": "e01e53547e46909cea0f4815b461e1d2c716ef47978c54c5b46699cb73d674d6",
   "src/content/seo/playground-shade-guide.ts": "21c5c2b09b8d4d623e0a0344126a379a8b27a3250312add2654698fc69b7b080",
   "src/content/seo/shade-guide.ts": "e4d3021be9730793b700a156856dcacb27f2cb6d4bf0d0440d2a464038929826",
