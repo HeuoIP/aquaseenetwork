@@ -1,0 +1,82 @@
+{
+  "task": "AQ03-G12-20261203",
+  "version": "G12 V1 / Leo photo concepts V1.2",
+  "preparedAt": "2026-12-03T18:13:50+08:00",
+  "status": "Awaiting Victor concrete-page review",
+  "preview": "http://127.0.0.1:8820/buying-guides/hotel-resort-playground-planning",
+  "candidateCanonical": "https://www.aquasee.art/buying-guides/hotel-resort-playground-planning",
+  "baseline": "8c613a5cb6386582ba7324e44bdc90b63ab19352",
+  "worktree": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g12-hotel-resort",
+  "seedId": "SK-0189",
+  "seed": "hotel and resort playgrounds",
+  "cpGroup": "CP-19",
+  "bodySHA256": "901f64a67f25b2dc23af89ee174015c021d1c30340ec75e74b5151e29fadad0a",
+  "packageDigest": "aed79f6b0a71cefa414b909443540b2e989ee91041cdc0fb5a071860b0b9b6eb",
+  "files": {
+    "src/app/[locale]/buying-guides/hotel-resort-playground-planning/page.tsx": "ff0f366d4b6a66eced8e1ec0f79cdf17d48e90da0a93c760c0ac7e4fd37fac55",
+    "src/content/seo/hotel-resort-guide.ts": "78cfdea9490919d95d86840a29067240ffa0849911396ddbf63bec9f8ad0a177",
+    "scripts/seo/check-hotel-guide-preview.mjs": "ecb433983755095c12318363b6d2cfbf697e9b572c85989516159fb880596d72",
+    "next.config.ts": "b89c8f8d7e343deadd82e775ae140601cf73b3a4345a5f7e6c7599a5b4a3599b",
+    "src/content/catalog-source-digests.ts": "91561cceb0123624a468475cea9427dd6c978edc5cc7f28415f4552747a74db0",
+    "open-next.config.ts": "d51eb72b77fc516c3f8feb6f8ce759c5164f96fbf8310a2c3925fe0c8022548a",
+    "public/images/guides/g12/g12-leo-garden-cover-v1.1.webp": "b26c615a4b714f5381c99bd5a197158cce4360a4f5d4fcebce003873064c2637",
+    "public/images/guides/g12/g12-leo-wave-scene-v1.2.webp": "24edf68b3d74e48e4dd6240600e042f0501c4fde76e43b968bbae0ab9e98f69b",
+    "public/images/guides/g12/g12-site-interfaces-v1.webp": "36f23d6cffa7f7e5252742ded5a59bdce2c334a44bfc166b2407724d12ed84e3",
+    "article.en.md": "901f64a67f25b2dc23af89ee174015c021d1c30340ec75e74b5151e29fadad0a",
+    "metadata.json": "5781b85172bf67227eae2e334c5c8acfd0bf1ed49e2161ef6e156d6bfb3bef91",
+    "assets.json": "38753c9c336124c5d45ebabf23056be53071bcab891c460d308c7f486a0737e1",
+    "quality-review.md": "5450651317b50e2d66994079370b30636103717e3422efcd4c6cea7c5f655389",
+    "claim-ledger.json": "c9c5b2ad8da941c98d18af5088cc3c0f6084cb93585ef4f4e6f06db06a5ef4d7",
+    "intake-and-intent.json": "d799ae12f00b0a33ed3e481f92fb28ff8c2dd3806925987726bcb1bdb320737f",
+    "evidence-register.json": "3d34aaa5c72992f3e3b49ec614cb3abbb54ef0ae5479a7c18561f56fe809d91c",
+    "captures-verified/checks.json": "ae282d8e9cc476f283d4996b1640ad3712154d5a4c2fcbe1bf941bc3cfe98e15"
+  },
+  "images": {
+    "cover": {
+      "src": "/images/guides/g12/g12-leo-garden-cover-v1.1.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Leo R&D concept of a green themed playground with climbing, slides and large shade sails, with people and mist shown illustratively.",
+      "caption": "Leaf-themed climbing, slides and shade illustrate one outdoor-play concept for a hotel project brief. The mist, layout and equipment remain subject to project assessment.",
+      "disclosure": "Leo R&D concept · not a completed project.",
+      "textEquivalent": "A leaf-themed climbing and slide concept sits beneath large green and cream sails. People and mist are illustrated nearby. The setting is an experience concept that may inform a hotel project brief; it does not depict a verified hotel installation, supplied model, safe wet-use arrangement, actual shade study or cooling result. Mist drift, slide surfaces, access, supervision and water-system responsibilities require assessment.",
+      "sha256": "b26c615a4b714f5381c99bd5a197158cce4360a4f5d4fcebce003873064c2637"
+    },
+    "scene": {
+      "src": "/images/guides/g12/g12-leo-wave-scene-v1.2.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Leo R&D concept of a wave-themed water-play setting with climbing, slides, shade sails and visible spray.",
+      "caption": "An alternative wave-themed concept combines play, shade and visible water effects. It is not a verified hotel installation or evidence of dry mist, safe wet use or a cooling result.",
+      "disclosure": "Leo R&D concept · illustrative water-play experience.",
+      "textEquivalent": "Wave-shaped structures, climbing, slides and shade sails are shown with people and visible spray in an illustrative water-play setting. This is a concept to discuss, not evidence of a dry-play mist zone, confirmed water-system classification, cooling effect, safe wet use, supplied model or installed hotel project. The guide separately assesses cooling mist, interactive mist and direct water play; the pictured spray does not make these interchangeable.",
+      "sha256": "24edf68b3d74e48e4dd6240600e042f0501c4fde76e43b968bbae0ab9e98f69b"
+    },
+    "zoning": {
+      "src": "/images/guides/g12/g12-site-interfaces-v1.webp",
+      "width": 1400,
+      "height": 1000,
+      "alt": "Conceptual hotel playground interface diagram with a dry-play objective, shaded caregiver rest, optional mist, continuous circulation and a separate service approach to assess.",
+      "caption": "Plan dry play, shaded rest, optional mist and circulation together. The service connection marked “?” remains a question for the project team.",
+      "disclosure": "Conceptual interface diagram · not to scale.",
+      "textEquivalent": "Dry play, shaded caregiver rest and optional mist have different purposes. Coordinate sightlines, routes, wetting and drift, drainage and mist-off operation. The circulation loop illustrates a planning objective, not an approved accessible route. A separate service approach still needs its connection resolved. Direct splash play requires a separate water-system assessment; it is not represented by the optional-mist zone.",
+      "sha256": "36f23d6cffa7f7e5252742ded5a59bdce2c334a44bfc166b2407724d12ed84e3"
+    }
+  },
+  "qa": {
+    "type": "Nora self-review",
+    "score": 88,
+    "runtime": "PASS: actual 1440/390/320; 113 source blocks;9 questions;3 image hashes;7 targets;noindex;no false dates;draft excluded from sitemap21"
+  },
+  "authorization": null,
+  "publicationDate": null,
+  "productionChanged": false,
+  "notionStatus": "Awaiting Approval",
+  "limits": [
+    "No Semrush volume/KD",
+    "No engineering/cooling performance or real resort case claimed",
+    "No enquiry submitted",
+    "Current preview only; publication/discovery links require specific approval",
+    "Earlier default-viewport evidence retained as diagnostic only; use captures-verified"
+  ]
+}

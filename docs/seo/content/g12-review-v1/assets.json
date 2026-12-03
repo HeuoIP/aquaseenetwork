@@ -1,0 +1,32 @@
+{
+  "cover": {
+    "src": "/images/guides/g12/g12-leo-garden-cover-v1.1.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "Leo R&D concept of a green themed playground with climbing, slides and large shade sails, with people and mist shown illustratively.",
+    "caption": "Leaf-themed climbing, slides and shade illustrate one outdoor-play concept for a hotel project brief. The mist, layout and equipment remain subject to project assessment.",
+    "disclosure": "Leo R&D concept · not a completed project.",
+    "textEquivalent": "A leaf-themed climbing and slide concept sits beneath large green and cream sails. People and mist are illustrated nearby. The setting is an experience concept that may inform a hotel project brief; it does not depict a verified hotel installation, supplied model, safe wet-use arrangement, actual shade study or cooling result. Mist drift, slide surfaces, access, supervision and water-system responsibilities require assessment.",
+    "sha256": "b26c615a4b714f5381c99bd5a197158cce4360a4f5d4fcebce003873064c2637"
+  },
+  "scene": {
+    "src": "/images/guides/g12/g12-leo-wave-scene-v1.2.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "Leo R&D concept of a wave-themed water-play setting with climbing, slides, shade sails and visible spray.",
+    "caption": "An alternative wave-themed concept combines play, shade and visible water effects. It is not a verified hotel installation or evidence of dry mist, safe wet use or a cooling result.",
+    "disclosure": "Leo R&D concept · illustrative water-play experience.",
+    "textEquivalent": "Wave-shaped structures, climbing, slides and shade sails are shown with people and visible spray in an illustrative water-play setting. This is a concept to discuss, not evidence of a dry-play mist zone, confirmed water-system classification, cooling effect, safe wet use, supplied model or installed hotel project. The guide separately assesses cooling mist, interactive mist and direct water play; the pictured spray does not make these interchangeable.",
+    "sha256": "24edf68b3d74e48e4dd6240600e042f0501c4fde76e43b968bbae0ab9e98f69b"
+  },
+  "zoning": {
+    "src": "/images/guides/g12/g12-site-interfaces-v1.webp",
+    "width": 1400,
+    "height": 1000,
+    "alt": "Conceptual hotel playground interface diagram with a dry-play objective, shaded caregiver rest, optional mist, continuous circulation and a separate service approach to assess.",
+    "caption": "Plan dry play, shaded rest, optional mist and circulation together. The service connection marked “?” remains a question for the project team.",
+    "disclosure": "Conceptual interface diagram · not to scale.",
+    "textEquivalent": "Dry play, shaded caregiver rest and optional mist have different purposes. Coordinate sightlines, routes, wetting and drift, drainage and mist-off operation. The circulation loop illustrates a planning objective, not an approved accessible route. A separate service approach still needs its connection resolved. Direct splash play requires a separate water-system assessment; it is not represented by the optional-mist zone.",
+    "sha256": "36f23d6cffa7f7e5252742ded5a59bdce2c334a44bfc166b2407724d12ed84e3"
+  }
+}

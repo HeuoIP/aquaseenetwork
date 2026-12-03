@@ -1,0 +1,17 @@
+{
+  "task": "AQ03-G12-20261203",
+  "version": "G12 V1 / Leo photo concepts V1.2",
+  "sourceSha256": "901f64a67f25b2dc23af89ee174015c021d1c30340ec75e74b5151e29fadad0a",
+  "assetsSha256": "38753c9c336124c5d45ebabf23056be53071bcab891c460d308c7f486a0737e1",
+  "reviewPackageDigest": "aed79f6b0a71cefa414b909443540b2e989ee91041cdc0fb5a071860b0b9b6eb",
+  "approvedBy": "Victor, AQUASEE site owner",
+  "authorizationText": "发布吧",
+  "approvalRecordedAt": "2026-12-03T18:24:42+08:00",
+  "publishedAt": "2026-12-03T18:24:42+08:00",
+  "decisionRef": "docs/seo/g12-release-decision.md",
+  "archivePath": "docs/seo/content/g12-review-v1",
+  "previousCommit": "8c613a5cb6386582ba7324e44bdc90b63ab19352",
+  "previousWorkerVersion": "66d4ef4c-c657-4f88-a08b-aa7e81d2ba35",
+  "reviewPageSha256": "ff0f366d4b6a66eced8e1ec0f79cdf17d48e90da0a93c760c0ac7e4fd37fac55",
+  "previousHubSha256": "c663b5f68cb18bbbda86efd4e844794c960ab8d85cdd57df8033c3e0821026c3"
+}

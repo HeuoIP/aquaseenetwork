@@ -1,3 +1,4 @@
+import { hotelGuide, isHotelGuidePublished } from '@/content/seo/hotel-resort-guide';
 import { playgroundShadeGuide, playgroundShadeAssets, playgroundShadeRelease, isPlaygroundShadeGuidePublished } from '@/content/seo/playground-shade-guide';
 import { slideGuide, slideAssets, slideRelease, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
 import { climbingGuide, climbingAssets, climbingRelease, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
@@ -33,6 +34,7 @@ export async function GET() {
     ...(isClimbingGuidePublished() ? [`- [${climbingGuide.title}](${root}${climbingGuide.path}) — Climbing system selection, shade timing, optional misting interfaces and quotation scope. R&D concept imagery is illustrative.`, ''] : []),
     ...(isSlideGuidePublished() ? [`- [${slideGuide.title}](${root}${slideGuide.path}) — Land playground slide configuration, shade, optional misting, materials and quotation responsibilities. R&D illustrations do not verify materials or available models.`, ''] : []),
     ...(isPlaygroundShadeGuidePublished() ? [`- [${playgroundShadeGuide.title}](${root}${playgroundShadeGuide.path}) — Playground shade coverage, structure comparisons, optional misting and quotation scope. Original editorial concepts are not site-specific engineering or completed projects.`, ''] : []),
+    ...(isHotelGuidePublished() ? [`- [${hotelGuide.title}](${root}${hotelGuide.path}) — A hotel/resort outdoor-play brief coordinating activities, shade, optional mist, access, operations and quotation responsibilities. Leo R&D concepts are illustrative.`, ''] : []),
     '## Concept Collection',
     '',
     `- [Concept Collection](${root}/concept-collection) — AI-assisted visual studies. Not manufactured, engineering verified, approved for safety, confirmed for supply or available to order.`,

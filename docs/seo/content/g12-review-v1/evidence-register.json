@@ -1,0 +1,76 @@
+{
+  "task": "AQ03-G12-20261203",
+  "sources": [
+    {
+      "id": "E1",
+      "publisher": "CPSC",
+      "url": "https://www.cpsc.gov/Playground-Handbook",
+      "version": "July 2025 / publication325",
+      "supports": "Sun exposure, age separation, sightlines, supervision and surfacing as planning considerations.",
+      "boundary": "U.S. handbook, not global law or product certification.",
+      "accessedDate": "2026-12-03"
+    },
+    {
+      "id": "E2",
+      "publisher": "US Access Board",
+      "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+      "version": "Guide January2007, checked current host",
+      "supports": "Access and play-component connections; integrate routes in the plan.",
+      "boundary": "Use with currently applicable scoping/standards, not an isolated numeric design rule.",
+      "accessedDate": "2026-12-03"
+    },
+    {
+      "id": "E3",
+      "publisher": "US Access Board",
+      "url": "https://www.access-board.gov/ada/chapter/ch10/#1008-play-areas",
+      "version": "Current ADA chapter10",
+      "supports": "Play-area accessibility provisions.",
+      "boundary": "U.S. applicability must be established by project designer.",
+      "accessedDate": "2026-12-03"
+    },
+    {
+      "id": "E4",
+      "publisher": "PNNL / Building America Solution Center",
+      "url": "https://basc.pnnl.gov/resource-guides/evaporative-cooling-systems",
+      "supports": "Evaporative cooling depends on climate; dry conditions favour evaporation.",
+      "boundary": "Building cooler context; no outdoor playground cooling figures inferred.",
+      "accessedDate": "2026-12-03"
+    },
+    {
+      "id": "E5",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/control-legionella/php/toolkit/other-devices-module.html",
+      "version": "February18,2026",
+      "supports": "Recreational misters: stagnation and reservoir cleaning.",
+      "boundary": "Only relevant device guidance; no universal dose/frequency or health-safety guarantee.",
+      "accessedDate": "2026-12-03"
+    },
+    {
+      "id": "E6",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/healthy-swimming/toolkit/operating-public-pools-hot-tubs-and-splash-pads.html",
+      "version": "January10,2025",
+      "supports": "Splash-pad operation/documentation; decorative fountains differ from public-entry water play.",
+      "boundary": "No pool chemical values transferred to mist systems; local requirements separately confirmed.",
+      "accessedDate": "2026-12-03"
+    },
+    {
+      "id": "S1",
+      "publisher": "Playworx",
+      "url": "https://www.playworx.com/our-services/playground-equipment/hotels-and-resorts/",
+      "supports": "Primary supplier offers a dedicated hotel/resort procurement page, equipment selection and shade/site amenities.",
+      "boundary": "Search-demand qualitative evidence only; its services, certifications, age ranges and marketing numbers are not AQUASEE facts.",
+      "accessedDate": "2026-12-03"
+    }
+  ],
+  "policySources": [
+    "https://developers.google.com/search/docs/appearance/structured-data/article",
+    "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+  ],
+  "policyNote": "Use visible Article/WebPage/Breadcrumb. No Product/Offer/FAQPage/rating. FAQ docs redirect to current Search documentation updates; do not assert outdated FAQ eligibility.",
+  "noFabricatedClaims": [
+    "No volume/KD/CPC/ranking/AI citation data",
+    "No installed AQUASEE hotel case, SKU, certification, cooling result or local installation promise",
+    "No invented author credential or buyer interview"
+  ]
+}
