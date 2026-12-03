@@ -1,0 +1,30 @@
+{
+  "title": "Hotel & Resort Playground Planning | AQUASEE",
+  "h1": "Hotel & Resort Playground Planning: Play, Shade and Mist",
+  "description": "Plan an outdoor hotel or resort playground with a clear brief for play, shade, optional mist, access, operating responsibilities and comparable quotations.",
+  "path": "/buying-guides/hotel-resort-playground-planning",
+  "canonical": "https://www.aquasee.art/buying-guides/hotel-resort-playground-planning",
+  "language": "en",
+  "status": "Draft for concrete-page review",
+  "robots": "noindex, follow",
+  "publicationDate": null,
+  "editorialResearchDate": "2026-12-03",
+  "author": {
+    "name": "AQUASEE",
+    "type": "Organization"
+  },
+  "visibleByline": "Prepared by Nora, AQUASEE website and SEO/GEO role, with AI assistance.",
+  "schema": [
+    "Article",
+    "WebPage",
+    "BreadcrumbList"
+  ],
+  "citations": [
+    "https://www.cpsc.gov/Playground-Handbook",
+    "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "https://www.access-board.gov/ada/chapter/ch10/#1008-play-areas",
+    "https://basc.pnnl.gov/resource-guides/evaporative-cooling-systems",
+    "https://www.cdc.gov/control-legionella/php/toolkit/other-devices-module.html",
+    "https://www.cdc.gov/healthy-swimming/toolkit/operating-public-pools-hot-tubs-and-splash-pads.html"
+  ]
+}

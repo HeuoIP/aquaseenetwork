@@ -1,0 +1,95 @@
+{
+  "base": "http://127.0.0.1:8820",
+  "checkedAt": "2026-12-03T10:28:26.859Z",
+  "sourceBlocks": 113,
+  "viewports": [
+    {
+      "width": 1440,
+      "actualViewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "overflow": 0,
+      "faq": 9,
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "actualViewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "overflow": 0,
+      "faq": 9,
+      "status": "PASS"
+    },
+    {
+      "width": 320,
+      "actualViewport": {
+        "width": 320,
+        "height": 1000
+      },
+      "overflow": 0,
+      "faq": 9,
+      "status": "PASS"
+    }
+  ],
+  "links": [
+    {
+      "path": "/buying-guides/playground-climbing-nets",
+      "status": 200
+    },
+    {
+      "path": "/buying-guides/stainless-steel-playground-slides",
+      "status": 200
+    },
+    {
+      "path": "/buying-guides/splash-pad-features-small-resorts",
+      "status": 200
+    },
+    {
+      "path": "/buying-guides/playground-shade-planning",
+      "status": 200
+    },
+    {
+      "path": "/buying-guides/misting-playground-planning",
+      "status": 200
+    },
+    {
+      "path": "/inquiry/business",
+      "status": 200
+    },
+    {
+      "path": "/buying-guides",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "src": "/images/guides/g12/g12-leo-garden-cover-v1.1.webp",
+      "sha256": "b26c615a4b714f5381c99bd5a197158cce4360a4f5d4fcebce003873064c2637",
+      "status": 200
+    },
+    {
+      "src": "/images/guides/g12/g12-leo-wave-scene-v1.2.webp",
+      "sha256": "24edf68b3d74e48e4dd6240600e042f0501c4fde76e43b968bbae0ab9e98f69b",
+      "status": 200
+    },
+    {
+      "src": "/images/guides/g12/g12-site-interfaces-v1.webp",
+      "sha256": "36f23d6cffa7f7e5252742ded5a59bdce2c334a44bfc166b2407724d12ed84e3",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "badResponses": [],
+  "speculationRefusals": [],
+  "sitemap": "22 URLs, approved G12 included",
+  "hub": {
+    "guides": 9,
+    "listed": 9,
+    "link": 200
+  },
+  "homeWater": "Existing V4.1 interaction PASS",
+  "status": "PASS"
+}

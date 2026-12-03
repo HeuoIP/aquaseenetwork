@@ -1,3 +1,4 @@
+import { hotelGuide, isHotelGuidePublished } from '@/content/seo/hotel-resort-guide';
 import { playgroundShadeGuide, isPlaygroundShadeGuidePublished } from '@/content/seo/playground-shade-guide';
 import { slideGuide, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
 import { climbingGuide, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
@@ -30,6 +31,7 @@ export const SITE_ORIGIN = 'https://www.aquasee.art';
  */
 export function pathExistsIn(dict: Dictionary, path: string): boolean {
   if (path === '/buying-guides') return dict.locale === 'en' && (buyingGuides.some(isBuyingGuidePublished) || isCostGuidePublished() || isSplashGuidePublished() || isShadeGuidePublished());
+  if (path === hotelGuide.path) return dict.locale === 'en' && isHotelGuidePublished();
   if (path === playgroundShadeGuide.path) return dict.locale === 'en' && isPlaygroundShadeGuidePublished();
   if (path === slideGuide.path) return dict.locale === 'en' && isSlideGuidePublished();
   if (path === climbingGuide.path) return dict.locale === 'en' && isClimbingGuidePublished();
@@ -97,6 +99,7 @@ export async function localeAvailability(): Promise<Record<string, string[]>> {
   out[climbingGuide.path] = ['en'];
   out[slideGuide.path] = ['en'];
   out[playgroundShadeGuide.path] = ['en'];
+  out[hotelGuide.path] = ['en'];
   for (const locale of PUBLISHED_LOCALES) {
     const dict = await getDictionary(locale);
     if (!dict.products || !catalogUi(locale)) continue;
@@ -129,6 +132,7 @@ export async function localeAvailability(): Promise<Record<string, string[]>> {
  */
 export async function languageAlternates(path: string): Promise<Record<string, string>> {
   if (path === '/buying-guides' || path.startsWith('/buying-guides/')) {
+    if (path === hotelGuide.path) return isHotelGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === playgroundShadeGuide.path) return isPlaygroundShadeGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === slideGuide.path) return isSlideGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === climbingGuide.path) return isClimbingGuidePublished() ? { en: path, 'x-default': path } : {};
