@@ -1,0 +1,17 @@
+{
+  "task": "AQ03-G13-20261204",
+  "version": "G13 V2 / specified-library unique visuals",
+  "approvedBy": "Victor",
+  "authorizationText": "上线吧",
+  "approvalRecordedAt": "2026-12-04T11:31:27+08:00",
+  "publishedAt": "2026-12-04T11:31:27+08:00",
+  "sourceSha256": "5f149ba83ca218097d443bee4d2cd84d1eec9e9d1693dc9936baee9480e08296",
+  "assetsSha256": "7aafdbc9cc9048c49437e93681fcc3ecb1af8d9ea0f7324532226fb5a395b6ac",
+  "reviewPackageDigest": "02c051a13aae5550b9addcda01af678e725d6a1fb683043fc3b2b4a8ba58e8a4",
+  "reviewPageSha256": "aa9eb2abc789861fd5013f22809573bd83aa41c4ac1761c7490032481de00c8b",
+  "previousHubSha256": "472f7b1087c497e2397faa08ff0b76a49dbdc55261f4112123eee491d5c01660",
+  "archivePath": "docs/seo/content/g13-review-v2",
+  "decisionRef": "docs/seo/g13-release-decision.md",
+  "previousCommit": "5d05544454176a2b1228ca0aaa5bf12d216c2c48",
+  "previousWorkerVersion": "f1375b3a-16ee-45f0-9a3e-19fdad151ac5"
+}

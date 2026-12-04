@@ -1,0 +1,78 @@
+{
+  "task": "AQ03-G13-20261204",
+  "createdAt": "2026-12-04T09:53:57+08:00",
+  "owner": "Nora",
+  "authorization": "Victor requested today’s work and a daily09:00 schedule starting tomorrow; unseen new page not authorized for publication.",
+  "seed": {
+    "Review Order": 39,
+    "Keyword ID": "SK-0190",
+    "English Keyword": "school playground design",
+    "Source Category": "Water Parks & Integrated Solutions",
+    "Source Business Direction": "Splash Play / Cool Playgrounds",
+    "Original Source Row": "Seed Keywords!A191:R191",
+    "Tier": "Strategic 39",
+    "Page Key": "CP-SCHOOL",
+    "Page Candidate": "/applications/school-playgrounds",
+    "Page Role (planning only)": "Application candidate",
+    "Action": "学校整体场景与G11遮阳子问题分工；目标国/采购责任待证",
+    "Notes": "",
+    "Country Database": "",
+    "Search Volume": null,
+    "Keyword Difficulty": null,
+    "Search Intent": "Pending Research",
+    "Semrush Status": "Not queried; connected authenticated browser unavailable",
+    "Mapping Evidence": "Approved Core45 V2 + prior CP26 research + live-page inventory; planning recommendation, not validated keyword demand"
+  },
+  "seedSource": "OPERATIONS/keyword-research/PHASE2-CORE45-V2/core45.json",
+  "seedSourceSHA256": "4e21a7c9362dca0dc60d5b1e81cc3fafe126f1a08a65188954e8afeb47aa9814",
+  "cpGroup": "CP-20",
+  "chosenPage": "/buying-guides/school-playground-design",
+  "pageType": "School project procurement/planning guide",
+  "intents": [
+    {
+      "type": "Informational",
+      "question": "How should a school write a playground design brief?",
+      "buyer": "School leadership/designer",
+      "keywords": [
+        "school playground design"
+      ],
+      "page": "New guide, brief and age/access sections"
+    },
+    {
+      "type": "Commercial",
+      "question": "How do baseline and shade/mist options compare?",
+      "buyer": "School facilities/procurement",
+      "keywords": [
+        "school playground design"
+      ],
+      "page": "Same guide, baseline/options matrix"
+    },
+    {
+      "type": "Transactional",
+      "question": "What should a school submit for a scoped proposal?",
+      "buyer": "School buyer ready to enquire",
+      "keywords": [
+        "school playground design"
+      ],
+      "page": "Same guide, existing business enquiry",
+      "qualification": "Editorial journey inference, not a validated transactional tool metric"
+    }
+  ],
+  "priority": "High business fit and uncovered school-specific brief; not a quantitative search opportunity score.",
+  "overlap": {
+    "G11": "Detailed shade-system decisions",
+    "G8": "Misting-system brief",
+    "G9/G10": "Equipment packages",
+    "G12": "Hotel operating model; not school timetable/procurement/holiday acceptance"
+  },
+  "mappingChange": "Earlier application candidate remains historical; this first school planning guide owns the brief intent. Future application page must have distinct purpose.",
+  "baseline": "5d05544454176a2b1228ca0aaa5bf12d216c2c48",
+  "bodySHA256": "5f149ba83ca218097d443bee4d2cd84d1eec9e9d1693dc9936baee9480e08296",
+  "quantitativeData": {
+    "Country Database": null,
+    "Volume": null,
+    "KD": null,
+    "SemrushQueries": 0
+  },
+  "independentEngineeringReview": false
+}

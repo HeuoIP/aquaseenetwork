@@ -1,0 +1,165 @@
+{
+  "task": "AQ03-G13-20261204",
+  "version": "G13 V2 / specified-library unique visuals",
+  "preparedAt": "2026-12-04T11:25:40+08:00",
+  "status": "Awaiting Victor concrete-page review",
+  "preview": "http://127.0.0.1:8821/buying-guides/school-playground-design",
+  "candidateCanonical": "https://www.aquasee.art/buying-guides/school-playground-design",
+  "baseline": "5d05544454176a2b1228ca0aaa5bf12d216c2c48",
+  "worktree": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g13-school",
+  "branch": "nora/g13-school-20261204",
+  "seedId": "SK-0190",
+  "seed": "school playground design",
+  "cpGroup": "CP-20",
+  "bodySHA256": "5f149ba83ca218097d443bee4d2cd84d1eec9e9d1693dc9936baee9480e08296",
+  "packageDigest": "02c051a13aae5550b9addcda01af678e725d6a1fb683043fc3b2b4a8ba58e8a4",
+  "files": {
+    "src/app/[locale]/buying-guides/school-playground-design/page.tsx": "aa9eb2abc789861fd5013f22809573bd83aa41c4ac1761c7490032481de00c8b",
+    "src/content/seo/school-guide.ts": "725ed5b97dc3c85bd9c366bc6a8193a87141bec80b376dd8e2c0a5055a49c689",
+    "src/lib/metadata.ts": "58bec4f1a3e8b51bf61e9ca259875476a8be97e1ccc91b9063f75d0e4df1f944",
+    "scripts/seo/check-school-guide-review.mjs": "b899a6633ef1e3658660c3f8c03108010055fb7fd33eaa11d4a5e7c6415fa36c",
+    "next.config.ts": "7e07ebc3f41d159c26b07341f30a0b3b20ffe5ab38e3924c69a335b7a290c9f6",
+    "src/content/catalog-source-digests.ts": "e17b15a3be418945592fa863e04600012189fe42b93897ce2637326415650efa",
+    "open-next.config.ts": "d51eb72b77fc516c3f8feb6f8ce759c5164f96fbf8310a2c3925fe0c8022548a",
+    "article.en.md": "5f149ba83ca218097d443bee4d2cd84d1eec9e9d1693dc9936baee9480e08296",
+    "metadata.json": "c69b665301b37fbf3cffa1cdeac64815fe0b2fbc3bd88ad5e6c14d15a6a3ad9c",
+    "assets.json": "7aafdbc9cc9048c49437e93681fcc3ecb1af8d9ea0f7324532226fb5a395b6ac",
+    "quality-review.md": "4720c70dd96c0facc929803e50c59d85e7240eb22cda31d0a69f81a3da5bb2f6",
+    "claim-ledger.json": "45141a6558e9d43e56d46cb2aea4ab8097c936729a9d7c3c86c88bfef9ac7997",
+    "intake-and-intent.json": "7117c6bbf07dfef1ab8522c763df0190dea400e5b4bf1830bc3c16318684be29",
+    "evidence-register.json": "e7c8e7e69837961e0b677a6bb5fcee9acac04dba7b3a33bf76681ed42243c80a",
+    "visual-acceptance.json": "f37792b419f6b930276bff9303ae3ca337650b6eb5c9937f9686a102eb5c5473",
+    "public/images/guides/g13/g13-lantern-loom-cover-v2.webp": "c3e242a5c3abfda45c3809f7f99060f002041f01c2ebad65927bb534186372a6",
+    "public/images/guides/g13/g13-canyon-camp-mist-v2.webp": "e1c1f167e5bebe4d22e5823a83e832d4bf24c26afd38e90fe610a1f0e1b280b9",
+    "visual-revision-v2/selected-source-register.json": "b4404725b6b4de4394c989a69d6b8702ceb677b1d89648144d0249140ca1401e",
+    "visual-revision-v2/image-usage-ledger-snapshot.json": "2c555cebb7791bbc6c82c4c7500e6f064527dd8f15ff9fd1fbc456cb5911f99c",
+    "visual-revision-v2/captures/checks.json": "2a06f56ae59897dbcdee40d6361a02b36d7b2f4617219bde5ff3e62158fab7de"
+  },
+  "images": {
+    "cover": {
+      "src": "/images/guides/g13/g13-lantern-loom-cover-v2.webp",
+      "width": 1080,
+      "height": 1440,
+      "alt": "AQUASEE AI concept poster showing timber climbing and slide structures, a slatted overhead shade and a separate mist frame.",
+      "caption": "Lantern Loom combines climbing, sliding, shade and a mist experience as a concept direction for a school brief. The image is not a completed school project or an approved layout.",
+      "disclosure": "AQUASEE AI concept · not a completed school project.",
+      "textEquivalent": "Timber play towers and a climbing net sit below slatted shade, with a mist frame shown beside seating. Users, routes, shade coverage and any water option need project-specific assessment.",
+      "sha256": "c3e242a5c3abfda45c3809f7f99060f002041f01c2ebad65927bb534186372a6"
+    },
+    "scene": {
+      "src": "/images/guides/g13/g13-canyon-camp-mist-v2.webp",
+      "width": 1080,
+      "height": 1440,
+      "alt": "AQUASEE AI concept poster showing geometric climbing and slide forms, a shaded rest area and visible mist beside a family.",
+      "caption": "Canyon Camp illustrates a possible relationship between active play, shaded rest and visible mist. It does not demonstrate school suitability, safe wet use or cooling performance.",
+      "disclosure": "AQUASEE AI concept · not a completed school project.",
+      "textEquivalent": "A geometric climbing and slide concept is paired with sheltered seating and a mist feature. Keep the dry-play baseline and assess mist operation, drift and water management separately.",
+      "sha256": "e1c1f167e5bebe4d22e5823a83e832d4bf24c26afd38e90fe610a1f0e1b280b9"
+    }
+  },
+  "qa": {
+    "type": "Nora author self-review; visual reuse defect in V1 corrected and recorded",
+    "score": 88,
+    "runtime": {
+      "base": "http://127.0.0.1:8821",
+      "checkedAt": "2026-12-04T03:22:30.111Z",
+      "sourceBlocks": 112,
+      "viewports": [
+        {
+          "width": 1440,
+          "actualViewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        },
+        {
+          "width": 390,
+          "actualViewport": {
+            "width": 390,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        },
+        {
+          "width": 320,
+          "actualViewport": {
+            "width": 320,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        }
+      ],
+      "links": [
+        {
+          "path": "/buying-guides/playground-climbing-nets",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/stainless-steel-playground-slides",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/playground-shade-planning",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/misting-playground-planning",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/splash-pad-features-small-resorts",
+          "status": 200
+        },
+        {
+          "path": "/inquiry/business",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides",
+          "status": 200
+        }
+      ],
+      "assets": [
+        {
+          "src": "/images/guides/g13/g13-lantern-loom-cover-v2.webp",
+          "sha256": "c3e242a5c3abfda45c3809f7f99060f002041f01c2ebad65927bb534186372a6",
+          "status": 200
+        },
+        {
+          "src": "/images/guides/g13/g13-canyon-camp-mist-v2.webp",
+          "sha256": "e1c1f167e5bebe4d22e5823a83e832d4bf24c26afd38e90fe610a1f0e1b280b9",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "badResponses": [],
+      "sitemap": "22 existing URLs; G13 draft excluded",
+      "hub": "Existing guide hub has no G13 draft link (language-availability data is not a link)",
+      "status": "PASS"
+    }
+  },
+  "authorization": null,
+  "publicationDate": null,
+  "productionChanged": false,
+  "limits": [
+    "No Semrush Volume/KD or country-locked Google SERP",
+    "No school case, supplied model, cooling performance or engineering approval claimed",
+    "No enquiry submitted",
+    "Draft only; approved release still requires reviewed discovery integration and new release gate"
+  ],
+  "nextOwner": "Victor concrete-page review; Nora applies feedback or releases the same approved version.",
+  "supersedes": {
+    "version": "G13 V1 / Aria photo concepts V1",
+    "packageDigest": "483db48305650c7f4e0cc97cc16ff3365419e97e75ad0e25837cca21a461f992",
+    "reason": "Victor identified duplicate fox cover; confirmed prior G9 use. Both large images replaced."
+  },
+  "usageLedger": "OPERATIONS/visuals/image-usage-ledger.json",
+  "visualEvidence": "visual-revision-v2/captures/checks.json"
+}
