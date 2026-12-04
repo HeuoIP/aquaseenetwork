@@ -1,0 +1,102 @@
+{
+  "task": "AQ03-HOME-WATER-AUTO-20261204",
+  "version": "V5.1 higher-volume continuous water and mist preview",
+  "status": "Ready for Victor visual review",
+  "preparedAt": "2026-12-04T12:13:47+08:00",
+  "preview": "http://127.0.0.1:8823/",
+  "directScene": "http://127.0.0.1:8823/interactive/home-water-v5/index.html",
+  "worktree": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\home-water-auto-20261204",
+  "branch": "nora/home-water-auto-20261204",
+  "baselineCommit": "515be73760dc9440f716a75e2defab75cf78265e",
+  "baselineWorker": "bc6de91f-e168-4899-9621-b8a87b56a04b",
+  "request": "首页持续水雾；Victor进一步要求喷水量更大",
+  "revision": "V5.1: desktop particle emission 2100→4800 per outlet/s; mobile1200→2600; wider near-outlet ribbons, larger drops and more mist; artistic values, not real equipment flow. Prior V5 preserved in history-v5.",
+  "files": {
+    "src/components/home/HeroWater.tsx": "15752e76389d1ec403f7eb11391909071296ae5bb273ce0b96d257f40e05a9ac",
+    "src/components/site/HeroShell.tsx": "7b324965707168996a04cb2e33d9658d30116462886b311665d357db0e2ab96e",
+    "src/app/globals.css": "f8b04b5764c35f37137cb3c40d24ff455715ef6f4608d3e733b9ec970b218320",
+    "src/content/catalog-source-digests.ts": "89b69b28ad56a40b9865056258341a20bd5ae44e3df670f563376d6d1a30c621",
+    "public/interactive/home-water-v5/index.html": "4d0b3b269bf6c6d83f490690d9328dffa16bdd40b36ccc6ee952d21826dcfe54",
+    "public/interactive/home-water-v5/engine.js": "ae962f8ca9dc75b5729bed1fbfe1abaa1968590897e23baf12cc89e89da63b2b",
+    "open-next.config.ts": "d51eb72b77fc516c3f8feb6f8ce759c5164f96fbf8310a2c3925fe0c8022548a",
+    "public/interactive/home-water-v41/sunny-water-off-v41.webp": "179b7a36b837d64b81190408eef6f0d6d73b9fd04608bfb084757d609e9c00a1"
+  },
+  "qa": {
+    "base": "http://127.0.0.1:8823",
+    "checkedAt": "2026-12-04T04:12:08.628Z",
+    "viewports": [
+      {
+        "actualViewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "emitterCount": 2,
+        "waterParticles": 10088,
+        "mistParticles": 84,
+        "autoplayWithoutInput": "PASS",
+        "pauseAndKeyboardResume": "PASS",
+        "offscreenPauseAndResume": "PASS",
+        "overflow": 0
+      },
+      {
+        "actualViewport": {
+          "width": 390,
+          "height": 900
+        },
+        "emitterCount": 3,
+        "waterParticles": 8916,
+        "mistParticles": 84,
+        "autoplayWithoutInput": "PASS",
+        "pauseAndKeyboardResume": "PASS",
+        "offscreenPauseAndResume": "PASS",
+        "overflow": 0
+      },
+      {
+        "actualViewport": {
+          "width": 320,
+          "height": 900
+        },
+        "emitterCount": 3,
+        "waterParticles": 8982,
+        "mistParticles": 84,
+        "autoplayWithoutInput": "PASS",
+        "pauseAndKeyboardResume": "PASS",
+        "offscreenPauseAndResume": "PASS",
+        "overflow": 0
+      }
+    ],
+    "accessibility": [
+      "Reduced motion starts static with zero emitted particles; explicit Play opts in",
+      "/zh: localized control and no overflow",
+      "/ar: localized control and no overflow",
+      "/ru: localized control and no overflow"
+    ],
+    "fallback": [
+      "WebGL denied: poster decodes, canvas hidden, no unusable playback control",
+      "JavaScript disabled: server-rendered headline, links and static art remain"
+    ],
+    "errors": [],
+    "consoleErrors": [],
+    "badResponses": [],
+    "regression": "Published school/hotel guides and enquiry GET200; sitemap23 unchanged",
+    "status": "PASS"
+  },
+  "gif": {
+    "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\HOME-WATER-AUTO-20261204\\continuous-water-and-mist-v51.gif",
+    "sha256": "fde4659958fe4c6358530243b6a88f01530b084ecbc5bd0c6f0ca888788442e1",
+    "sampleFrames": 40,
+    "encodedFrames": 40,
+    "durationMs": 11410,
+    "method": "Actual 1100x740 Worker browser screenshots with recorded capture intervals. No press/click during capture; GIF encoding only."
+  },
+  "publicationAuthorization": null,
+  "productionChanged": false,
+  "limits": [
+    "2.5D animated water/mist over the existing concept background, not a full reconstructed 3D environment",
+    "Emulated Chrome mobile widths, not a physical phone performance benchmark",
+    "Particle timing and appearance are artistic, not equipment pressure/flow/cooling performance",
+    "Actual operating-system background-tab behavior not separately measured; document-visibility handler implemented, offscreen pause directly tested",
+    "Initial Next dev HMR was blocked for127.0.0.1; final evidence is the built Worker with zero console/page errors, not that dev view"
+  ],
+  "packageDigest": "8698fe59456c6e5644a7f79970d7d837577ba96425cfcaef749dbdaa25af1a34"
+}

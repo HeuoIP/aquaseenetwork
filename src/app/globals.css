@@ -293,6 +293,9 @@ html[lang="ar"] {
 .water-visual{position:absolute;inset:0;pointer-events:none}
 .water-visual iframe{width:100%;height:100%;border:0;pointer-events:none}
 .water-controls{position:absolute;z-index:20;pointer-events:none;direction:ltr}
+.water-playback{position:absolute;right:20px;top:92px;display:flex;align-items:center;gap:8px;min-height:44px;padding:10px 15px;border:1px solid #ddfff75c;border-radius:999px;background:#0c2929c9;color:#effff8;font-size:12px;line-height:1.4;pointer-events:auto;cursor:pointer;backdrop-filter:blur(8px)}
+.water-playback:hover{background:#14514be6}.water-playback:focus-visible{outline:2px solid #c7fff0;outline-offset:4px}
+@media(max-width:1023px){.water-playback{top:16px;right:16px}}
 .water-nozzle{position:absolute;transform:translate(-50%,-50%);width:46px;height:46px;border:1px solid #d2fff1b3;border-radius:50%;background:#143e3880;color:#effff8;box-shadow:0 0 0 6px #cbffe818;pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
 .water-nozzle>span:first-child{display:block;font:26px/1 Arial,sans-serif}
 .water-nozzle-label{position:absolute;top:53px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#0a2826cc;border-radius:20px;padding:5px 8px;font-size:10px;line-height:1.4}

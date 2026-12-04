@@ -84,7 +84,7 @@ export function HeroShell({
   return (
     <section
       ref={rootRef}
-      data-home-water={waterLocale ? 'v4.1' : undefined}
+      data-home-water={waterLocale ? 'v5.1' : undefined}
       className="relative isolate flex flex-col overflow-hidden bg-ink text-paper lg:grid lg:min-h-[100svh] lg:grid-cols-12 lg:content-center lg:gap-x-0 lg:gap-y-10 lg:px-[clamp(1.25rem,4vw,3.5rem)] lg:pb-[3rem] lg:pt-[5.5rem]"
     >
       {/* ---- Key art -------------------------------------------------------
