@@ -1,0 +1,13 @@
+{
+  "task": "AQ03-HOME-WATER-AUTO-20261204",
+  "version": "V5.1",
+  "approvedBy": "Victor",
+  "instruction": "就这样吧，上线。",
+  "recordedAt": "2026-12-04T13:30:41+08:00",
+  "reviewPackageDigest": "8698fe59456c6e5644a7f79970d7d837577ba96425cfcaef749dbdaa25af1a34",
+  "archivePath": "docs/seo/home-water-v51-review",
+  "baselineCommit": "515be73760dc9440f716a75e2defab75cf78265e",
+  "baselineWorker": "bc6de91f-e168-4899-9621-b8a87b56a04b",
+  "scope": "Homepage continuous larger-volume water and mist, pause/play, reduced-motion and static fallbacks; current copy, imagery, navigation, enquiries, guides and cache configuration retained.",
+  "releaseTransform": "HeroShell data-home-water marker v5-preview -> v5.1 only; particle engine, client component and CSS are byte-identical to reviewed V5.1."
+}

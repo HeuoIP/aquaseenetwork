@@ -1,0 +1,60 @@
+{
+  "base": "http://127.0.0.1:8823",
+  "checkedAt": "2026-12-04T04:12:08.628Z",
+  "viewports": [
+    {
+      "actualViewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "emitterCount": 2,
+      "waterParticles": 10088,
+      "mistParticles": 84,
+      "autoplayWithoutInput": "PASS",
+      "pauseAndKeyboardResume": "PASS",
+      "offscreenPauseAndResume": "PASS",
+      "overflow": 0
+    },
+    {
+      "actualViewport": {
+        "width": 390,
+        "height": 900
+      },
+      "emitterCount": 3,
+      "waterParticles": 8916,
+      "mistParticles": 84,
+      "autoplayWithoutInput": "PASS",
+      "pauseAndKeyboardResume": "PASS",
+      "offscreenPauseAndResume": "PASS",
+      "overflow": 0
+    },
+    {
+      "actualViewport": {
+        "width": 320,
+        "height": 900
+      },
+      "emitterCount": 3,
+      "waterParticles": 8982,
+      "mistParticles": 84,
+      "autoplayWithoutInput": "PASS",
+      "pauseAndKeyboardResume": "PASS",
+      "offscreenPauseAndResume": "PASS",
+      "overflow": 0
+    }
+  ],
+  "accessibility": [
+    "Reduced motion starts static with zero emitted particles; explicit Play opts in",
+    "/zh: localized control and no overflow",
+    "/ar: localized control and no overflow",
+    "/ru: localized control and no overflow"
+  ],
+  "fallback": [
+    "WebGL denied: poster decodes, canvas hidden, no unusable playback control",
+    "JavaScript disabled: server-rendered headline, links and static art remain"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "badResponses": [],
+  "regression": "Published school/hotel guides and enquiry GET200; sitemap23 unchanged",
+  "status": "PASS"
+}
