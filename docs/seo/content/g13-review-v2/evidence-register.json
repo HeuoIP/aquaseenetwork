@@ -1,0 +1,88 @@
+{
+  "task": "AQ03-G13-20261204",
+  "sources": [
+    {
+      "id": "E1",
+      "url": "https://www.gov.uk/guidance/buying-procedures-and-procurement-law-for-schools/writing-a-specification",
+      "publisher": "DfE England",
+      "supports": "Written specification, requirements/function/quality/timing, essentials versus options",
+      "limits": "England example; no universal procurement rules or thresholds inferred",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "E2",
+      "url": "https://www.cpsc.gov/Playground-Handbook",
+      "publisher": "US CPSC",
+      "version": "July2025 Handbook325",
+      "supports": "Age separation, sightlines/supervision, sun exposure and protective surfacing",
+      "limits": "US guidance, no site approval or dimensional specification",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "E3",
+      "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+      "publisher": "US Access Board",
+      "supports": "Play-component routes and connections; integration",
+      "limits": "Use with applicable current scoping; no global compliance inference",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "E4",
+      "url": "https://www.access-board.gov/ada/chapter/ch10/#1008-play-areas",
+      "publisher": "US Access Board",
+      "supports": "Applicable ADA recreation/play provisions",
+      "limits": "Project applicability established separately",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "E5",
+      "url": "https://www.schoolbuildings.vic.gov.au/building-quality-standards-handbook/technical-specifications",
+      "publisher": "Victoria School Building Authority",
+      "supports": "Inclusive equipment selection and relevant specialist input; school landscape context",
+      "limits": "Victorian school example, not global law",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "E6",
+      "url": "https://www2.education.vic.gov.au/pal/shade-sails/policy",
+      "publisher": "Victoria Department of Education",
+      "supports": "Shade construction/management/maintenance responsibilities",
+      "limits": "No permit exception or inspection interval transferred to another jurisdiction",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "E7",
+      "url": "https://basc.pnnl.gov/resource-guides/evaporative-cooling-systems",
+      "publisher": "PNNL",
+      "supports": "Evaporative-cooling climate principle",
+      "limits": "Building-system source, no outdoor cooling performance inferred",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "E8",
+      "url": "https://www.cdc.gov/control-legionella/php/toolkit/other-devices-module.html",
+      "publisher": "CDC",
+      "version": "February2026",
+      "supports": "Recreational-mister stagnation/reservoir care and water management",
+      "limits": "No chemical doses, universal shutdown recipe or safety guarantee",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "S1",
+      "url": "https://www.kompan.com/en/us/planning",
+      "publisher": "KOMPAN",
+      "supports": "Primary supplier planning resources explicitly link school playground design ideas, surfacing, shade and inspections",
+      "limits": "Qualitative demand/format evidence only; no supplier capability or learning-outcome claim transferred to AQUASEE",
+      "accessedDate": "2026-12-04"
+    }
+  ],
+  "sampling": "Public web search; US/English intended reference market, not country-locked US Google SERP or Semrush",
+  "dataUnknown": [
+    "Volume",
+    "KD",
+    "CPC",
+    "rankings",
+    "AI citations"
+  ],
+  "claimsBoundary": "Original brief/options/readiness tools; nine procurement questions are editorial synthesis, not customer interviews. No model, age certification, school case, engineering, local installation or fixed cooling claim."
+}

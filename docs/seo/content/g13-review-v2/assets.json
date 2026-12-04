@@ -1,0 +1,22 @@
+{
+  "cover": {
+    "src": "/images/guides/g13/g13-lantern-loom-cover-v2.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "AQUASEE AI concept poster showing timber climbing and slide structures, a slatted overhead shade and a separate mist frame.",
+    "caption": "Lantern Loom combines climbing, sliding, shade and a mist experience as a concept direction for a school brief. The image is not a completed school project or an approved layout.",
+    "disclosure": "AQUASEE AI concept · not a completed school project.",
+    "textEquivalent": "Timber play towers and a climbing net sit below slatted shade, with a mist frame shown beside seating. Users, routes, shade coverage and any water option need project-specific assessment.",
+    "sha256": "c3e242a5c3abfda45c3809f7f99060f002041f01c2ebad65927bb534186372a6"
+  },
+  "scene": {
+    "src": "/images/guides/g13/g13-canyon-camp-mist-v2.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "AQUASEE AI concept poster showing geometric climbing and slide forms, a shaded rest area and visible mist beside a family.",
+    "caption": "Canyon Camp illustrates a possible relationship between active play, shaded rest and visible mist. It does not demonstrate school suitability, safe wet use or cooling performance.",
+    "disclosure": "AQUASEE AI concept · not a completed school project.",
+    "textEquivalent": "A geometric climbing and slide concept is paired with sheltered seating and a mist feature. Keep the dry-play baseline and assess mist operation, drift and water management separately.",
+    "sha256": "e1c1f167e5bebe4d22e5823a83e832d4bf24c26afd38e90fe610a1f0e1b280b9"
+  }
+}

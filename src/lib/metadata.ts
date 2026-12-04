@@ -1,3 +1,4 @@
+import { schoolGuide, isSchoolGuidePublished } from '@/content/seo/school-guide';
 import { hotelGuide, isHotelGuidePublished } from '@/content/seo/hotel-resort-guide';
 import { playgroundShadeGuide, isPlaygroundShadeGuidePublished } from '@/content/seo/playground-shade-guide';
 import { slideGuide, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
@@ -31,6 +32,7 @@ export const SITE_ORIGIN = 'https://www.aquasee.art';
  */
 export function pathExistsIn(dict: Dictionary, path: string): boolean {
   if (path === '/buying-guides') return dict.locale === 'en' && (buyingGuides.some(isBuyingGuidePublished) || isCostGuidePublished() || isSplashGuidePublished() || isShadeGuidePublished());
+  if (path === schoolGuide.path) return dict.locale === 'en' && isSchoolGuidePublished();
   if (path === hotelGuide.path) return dict.locale === 'en' && isHotelGuidePublished();
   if (path === playgroundShadeGuide.path) return dict.locale === 'en' && isPlaygroundShadeGuidePublished();
   if (path === slideGuide.path) return dict.locale === 'en' && isSlideGuidePublished();
@@ -91,6 +93,7 @@ export async function localeAvailability(): Promise<Record<string, string[]>> {
   // Preview routes also exist in English. Keep the switcher away from missing
   // translations while robots and sitemap still wait for publication approval.
   out['/buying-guides'] = ['en'];
+  out['/buying-guides/school-playground-design'] = ['en'];
   for (const article of buyingGuides) out[article.guide.path] = ['en'];
   out[costGuide.path] = ['en'];
   out[splashGuide.path] = ['en'];
@@ -132,6 +135,7 @@ export async function localeAvailability(): Promise<Record<string, string[]>> {
  */
 export async function languageAlternates(path: string): Promise<Record<string, string>> {
   if (path === '/buying-guides' || path.startsWith('/buying-guides/')) {
+    if (path === schoolGuide.path) return isSchoolGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === hotelGuide.path) return isHotelGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === playgroundShadeGuide.path) return isPlaygroundShadeGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === slideGuide.path) return isSlideGuidePublished() ? { en: path, 'x-default': path } : {};

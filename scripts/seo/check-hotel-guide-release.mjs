@@ -1,3 +1,4 @@
+import { stripSchoolHubAdditions } from './school-hub-release-transform.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -23,6 +24,6 @@ assert.equal(read('src/app/[locale]/buying-guides/hotel-resort-playground-planni
 const before=read(`${archive}/hub.before.tsx.txt`);assert.equal(hash(before),release.previousHubSha256);
 const hubImport="import { hotelGuide, hotelAssets, hotelRelease, isHotelGuidePublished } from '@/content/seo/hotel-resort-guide';\n";
 const hubItem="    ...(isHotelGuidePublished() ? [{ id: 'hotel-resort-guide', topic: 'Hotels & Resorts', kind: 'Project Planning Guide', guide: hotelGuide, cover: hotelAssets.cover! }] as const : []),\n";
-assert.equal(read('src/app/[locale]/buying-guides/page.tsx'),hubImport+before.replace('  const visibleGuides = [\n','  const visibleGuides = [\n'+hubItem).replace("const publishedAt = article.id === 'playground-shade-guide'","const publishedAt = article.id === 'hotel-resort-guide' ? hotelRelease.publishedAt : article.id === 'playground-shade-guide'").replace("['stainless-slide-guide', 'climbing-guide']","['hotel-resort-guide', 'stainless-slide-guide', 'climbing-guide']"),'Only the approved new guide import/card may alter the previous hub');
+assert.equal(stripSchoolHubAdditions(read('src/app/[locale]/buying-guides/page.tsx')),hubImport+before.replace('  const visibleGuides = [\n','  const visibleGuides = [\n'+hubItem).replace("const publishedAt = article.id === 'playground-shade-guide'","const publishedAt = article.id === 'hotel-resort-guide' ? hotelRelease.publishedAt : article.id === 'playground-shade-guide'").replace("['stainless-slide-guide', 'climbing-guide']","['hotel-resort-guide', 'stainless-slide-guide', 'climbing-guide']"),'Only the approved new guide import/card may alter the previous hub');
 assert.ok(read(release.decisionRef).includes(release.reviewPackageDigest));assert.ok(Number.isFinite(Date.parse(release.publishedAt)));
 console.log('G12 approved edition: exact reviewed body, metadata, selected images, release-state page changes and isolated new hub entry verified.');

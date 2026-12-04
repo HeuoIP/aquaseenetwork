@@ -1,3 +1,4 @@
+import { schoolGuide, schoolRelease, isSchoolGuidePublished } from '@/content/seo/school-guide';
 import { hotelGuide, hotelRelease, isHotelGuidePublished } from '@/content/seo/hotel-resort-guide';
 import { playgroundShadeGuide, playgroundShadeAssets, playgroundShadeRelease, isPlaygroundShadeGuidePublished } from '@/content/seo/playground-shade-guide';
 import { slideGuide, slideAssets, slideRelease, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
@@ -69,7 +70,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     const publishedGuides = buyingGuides.filter(isBuyingGuidePublished);
     if (publishedGuides.length || isCostGuidePublished() || isSplashGuidePublished() || isShadeGuidePublished()) {
-      const newest = [...(isHotelGuidePublished() ? [hotelRelease.publishedAt] : []), ...publishedGuides.map((article) => guidePublishedAt(article)!), ...(isCostGuidePublished() ? [costGuidePublishedAt()!] : []), ...(isSplashGuidePublished() ? [splashGuideRelease.publishedAt] : []), ...(isShadeGuidePublished() ? [shadeGuideRelease.publishedAt] : []), ...(isMistingGuidePublished() ? [mistingRelease.modifiedAt] : [])].sort().at(-1)!;
+      const newest = [...(isSchoolGuidePublished() ? [schoolRelease.publishedAt] : []), ...(isHotelGuidePublished() ? [hotelRelease.publishedAt] : []), ...publishedGuides.map((article) => guidePublishedAt(article)!), ...(isCostGuidePublished() ? [costGuidePublishedAt()!] : []), ...(isSplashGuidePublished() ? [splashGuideRelease.publishedAt] : []), ...(isShadeGuidePublished() ? [shadeGuideRelease.publishedAt] : []), ...(isMistingGuidePublished() ? [mistingRelease.modifiedAt] : [])].sort().at(-1)!;
       entries.push({ url: `${base}/buying-guides`, lastModified: new Date(newest), changeFrequency: 'monthly', priority: 0.7,
         alternates: { languages: toAbsolute(await languageAlternates('/buying-guides')) } });
       for (const article of publishedGuides) entries.push({
@@ -79,6 +80,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (isCostGuidePublished()) entries.push({
         url: `${base}${costGuide.path}`, lastModified: new Date(costGuidePublishedAt()!), changeFrequency: 'monthly', priority: 0.8,
         alternates: { languages: toAbsolute(await languageAlternates(costGuide.path)) },
+      });
+      if (isSchoolGuidePublished()) entries.push({
+        url: `${base}${schoolGuide.path}`, lastModified: new Date(schoolRelease.publishedAt), changeFrequency: 'monthly', priority: 0.8,
+        alternates: { languages: toAbsolute(await languageAlternates(schoolGuide.path)) },
       });
       if (isHotelGuidePublished()) entries.push({
         url: `${base}${hotelGuide.path}`, lastModified: new Date(hotelRelease.publishedAt), changeFrequency: 'monthly', priority: 0.8,
