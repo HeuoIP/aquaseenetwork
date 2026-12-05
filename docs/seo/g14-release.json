@@ -1,0 +1,18 @@
+{
+  "task": "AQ03-G14-20261205",
+  "version": "G14 V1",
+  "approvedBy": "Victor",
+  "authorizationText": "审核通过",
+  "approvalContext": "Approval in reply to complete G14 preview and explicit pending-publication review request; daily workflow authorizes same-version publication",
+  "approvalRecordedAt": "2026-12-05T09:44:42+08:00",
+  "publishedAt": "2026-12-05T09:44:42+08:00",
+  "sourceSha256": "ee193d15ed6f3400acf6437437a2f942aabfd48ad60f8b2ce825f5cac678e0c7",
+  "assetsSha256": "7c9e18fede1488703182986538242b4267624081e8a126a38c200880aa3e2892",
+  "reviewPackageDigest": "6834bdd17580b626849ed7cd9ca79a5f09688d875a94c7916b5e3cf82871d153",
+  "reviewPageSha256": "0b0e3f88c2013e07083f1d972c438e58b05555a48484b52237193e5a00eb3da1",
+  "previousHubSha256": "a842c536804a535622da341a070b84e6281f1ee1aca6b81a22353c29115f3360",
+  "archivePath": "docs/seo/content/g14-review-v1",
+  "decisionRef": "docs/seo/g14-release-decision.md",
+  "previousCommit": "ae14f17a3ac62f669a47646676c7c562ece9ff83",
+  "previousWorkerVersion": "dd56d11e-01f3-4ab1-a358-73d927fc1748"
+}

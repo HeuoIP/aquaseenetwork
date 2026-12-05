@@ -1,0 +1,22 @@
+{
+  "cover": {
+    "src": "/images/guides/g14/g14-tide-trail-cover.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "AQUASEE Tide Trail AI concept showing curved play forms, a slide, climbing net, shade sails and water-effect panels.",
+    "caption": "A concept direction for discussing play, shade and a separately assessed water option. This is not a completed campground, an engineered layout or an available product specification.",
+    "disclosure": "AQUASEE AI concept · not a completed campground project.",
+    "textEquivalent": "The concept combines sliding and climbing, triangular shade sails and visible water effects. The core play scope, structural shade and optional water system require separate project review.",
+    "sha256": "f547265ac6f7f7b555bb3fe7ff45bf3f2fce7f238093747d0f19e5c9f6475056"
+  },
+  "scene": {
+    "src": "/images/guides/g14/g14-tide-trail-scene.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "AQUASEE Tide Trail AI concept detail of a water-effect panel with shade sails and climbing play behind it.",
+    "caption": "Visible droplets illustrate an experience only; they do not establish fine-mist performance, hygiene controls, wet-use suitability or safe clearances.",
+    "disclosure": "AQUASEE AI concept · not a completed campground project.",
+    "textEquivalent": "The concept combines sliding and climbing, triangular shade sails and visible water effects. The core play scope, structural shade and optional water system require separate project review.",
+    "sha256": "9bbbadf34b1572d603b26b8ec0c68862afa64e5b14eabb4a69bbe931167f89d8"
+  }
+}
