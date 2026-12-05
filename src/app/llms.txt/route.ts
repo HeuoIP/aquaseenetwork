@@ -1,3 +1,4 @@
+import { campgroundGuide, isCampgroundGuidePublished } from '@/content/seo/campground-guide';
 import { schoolGuide, isSchoolGuidePublished } from '@/content/seo/school-guide';
 import { hotelGuide, isHotelGuidePublished } from '@/content/seo/hotel-resort-guide';
 import { playgroundShadeGuide, playgroundShadeAssets, playgroundShadeRelease, isPlaygroundShadeGuidePublished } from '@/content/seo/playground-shade-guide';
@@ -37,6 +38,7 @@ export async function GET() {
     ...(isPlaygroundShadeGuidePublished() ? [`- [${playgroundShadeGuide.title}](${root}${playgroundShadeGuide.path}) — Playground shade coverage, structure comparisons, optional misting and quotation scope. Original editorial concepts are not site-specific engineering or completed projects.`, ''] : []),
     ...(isHotelGuidePublished() ? [`- [${hotelGuide.title}](${root}${hotelGuide.path}) — A hotel/resort outdoor-play brief coordinating activities, shade, optional mist, access, operations and quotation responsibilities. Leo R&D concepts are illustrative.`, ''] : []),
     ...(isSchoolGuidePublished() ? [`- [${schoolGuide.title}](${root}${schoolGuide.path}) — A school procurement brief for pupil groups, inclusive participation, timetable, shade, optional mist, comparable proposals and holiday acceptance. AI concepts are illustrative.`, ''] : []),
+    ...(isCampgroundGuidePublished() ? [`- [${campgroundGuide.title}](${root}${campgroundGuide.path}) — Campground procurement planning for play, shade, optional mist, seasonal responsibilities, quotations and opening handover. AI concepts are illustrative.`, ''] : []),
     '## Concept Collection',
     '',
     `- [Concept Collection](${root}/concept-collection) — AI-assisted visual studies. Not manufactured, engineering verified, approved for safety, confirmed for supply or available to order.`,

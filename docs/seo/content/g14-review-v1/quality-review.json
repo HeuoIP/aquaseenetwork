@@ -1,0 +1,84 @@
+{
+  "task": "AQ03-G14-20261205",
+  "version": "G14 V1",
+  "reviewedAt": "2026-12-05T09:30:16+08:00",
+  "reviewer": "Nora self-review, with separate Aria source-visual review",
+  "score": 87,
+  "maximum": 100,
+  "scores": {
+    "strategy": {
+      "score": 9,
+      "weight": 10
+    },
+    "intent": {
+      "score": 8,
+      "weight": 10
+    },
+    "originalDepth": {
+      "score": 13,
+      "weight": 15
+    },
+    "facts": {
+      "score": 17,
+      "weight": 20
+    },
+    "buyerUsefulness": {
+      "score": 14,
+      "weight": 15
+    },
+    "SEO": {
+      "score": 9,
+      "weight": 10
+    },
+    "GEO": {
+      "score": 4,
+      "weight": 5
+    },
+    "English": {
+      "score": 9,
+      "weight": 10
+    },
+    "visuals": {
+      "score": 4,
+      "weight": 5
+    }
+  },
+  "vetoViolations": [],
+  "result": "PASS for Victor preview review, not publication approval",
+  "evidence": [
+    "captures/checks.json",
+    "build.log",
+    "geo-check.log",
+    "homepage-regression.log",
+    "claims-review.json",
+    "aria-acceptance.json"
+  ],
+  "issuesAndCorrections": [
+    {
+      "issue": "Draft links initially used non-existing proposed slugs",
+      "fix": "Replaced with actual existing guide paths; all six unique internal links GET200"
+    },
+    {
+      "issue": "AI concept water effects could be confused with verified fine-mist cooling",
+      "fix": "Visible HTML disclosure, alt/captions and article distinctions retained; Aria accepted"
+    },
+    {
+      "issue": "Legacy FAQ rich-result eligibility wording is obsolete",
+      "fix": "Checked current Google Search updates; no FAQPage markup or eligibility promise"
+    },
+    {
+      "issue": "Initial isolated build stopped on deterministic catalog source digest coverage",
+      "fix": "Original failed log preserved; refreshed using existing coverage generator without weakening gate; second full build passed"
+    },
+    {
+      "issue": "Mobile printed AI concept text can be small",
+      "fix": "Full-aspect image plus separate readable HTML concept disclosure retained"
+    }
+  ],
+  "limits": [
+    "No independent engineering/certification review",
+    "Source-derived editorial buyer questions, not customer interviews",
+    "No verified keyword volume/KD or actual growth measurements",
+    "Preview checks are not production acceptance; exact approved release integration and online checks remain"
+  ]
+}

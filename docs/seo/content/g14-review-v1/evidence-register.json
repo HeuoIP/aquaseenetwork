@@ -1,0 +1,71 @@
+{
+  "task": "AQ03-G14-20261205",
+  "sources": [
+    {
+      "id": "E1",
+      "url": "https://www.clarkcountywi.gov/blog/categories/bidpostings",
+      "supports": "Real campground design/furnishing buyer task",
+      "limits": "No active tender/deadline or qualification claim",
+      "accessedDate": "2026-12-05",
+      "type": "Primary source"
+    },
+    {
+      "id": "E2",
+      "url": "https://www.cpsc.gov/Playground-Handbook",
+      "version": "July2025 Publication325",
+      "supports": "Site planning, sun exposure, surfacing and supervision considerations",
+      "limits": "US guidance; no global applicability, layout certification or dimensions",
+      "accessedDate": "2026-12-05",
+      "type": "Primary source"
+    },
+    {
+      "id": "E3",
+      "url": "https://www.access-board.gov/ada/chapter/ch10/#1008-play-areas",
+      "supports": "Current play-area technical provisions where scoped",
+      "limits": "Site-specific applicability; no deemed compliance",
+      "accessedDate": "2026-12-05",
+      "type": "Primary source"
+    },
+    {
+      "id": "E4",
+      "url": "https://koa.com/campgrounds/san-diego/recreation/",
+      "supports": "Operator example of shaded playground",
+      "limits": "One operator; no AQUASEE case or measured outcome",
+      "accessedDate": "2026-12-05",
+      "type": "Primary source"
+    },
+    {
+      "id": "E5",
+      "url": "https://basc.pnnl.gov/resource-guides/evaporative-cooling-systems",
+      "supports": "Dry-climate principle of evaporation",
+      "limits": "Building-system figures not transferred to outdoors",
+      "accessedDate": "2026-12-05",
+      "type": "Primary source"
+    },
+    {
+      "id": "E6",
+      "url": "https://www.cdc.gov/control-legionella/php/toolkit/other-devices-module.html",
+      "version": "18February2026",
+      "supports": "Recreational-mister stagnation and reservoir-care considerations",
+      "limits": "No treatment dose, universal winterisation or hygiene guarantee",
+      "accessedDate": "2026-12-05",
+      "type": "Primary source"
+    },
+    {
+      "id": "E7",
+      "url": "https://kingswingscommercial.com/pages/playgrounds-for-campgrounds",
+      "supports": "Vendor campground page and project quotation intent",
+      "limits": "No prices, certification or service claims transferred to AQUASEE",
+      "accessedDate": "2026-12-05",
+      "type": "Primary source"
+    }
+  ],
+  "claims": "Original editorial scope/phasing/operation/quotation tools;9buyer questions editorial synthesis, not real client enquiries. No SKU/price/certification/cooling-result/installation claim.",
+  "schemaPolicyCheck": {
+    "article": "https://developers.google.com/search/docs/appearance/structured-data/article",
+    "faq": "https://developers.google.com/search/updates",
+    "observation": "FAQ rich-result documentation removed; official update says feature stopped7May2026. No FAQPage emitted.",
+    "date": "2026-12-05"
+  },
+  "searchSampling": "Prior public qualitative sample continued; targetUS English, not country-locked SERP or Semrush; Volume/KD unknown."
+}

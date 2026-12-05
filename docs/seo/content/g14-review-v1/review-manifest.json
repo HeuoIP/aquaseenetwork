@@ -1,0 +1,99 @@
+{
+  "task": "AQ03-G14-20261205",
+  "version": "G14 V1",
+  "createdAt": "2026-12-05T09:30:16+08:00",
+  "status": "Awaiting Victor approval",
+  "preview": "http://127.0.0.1:8830/buying-guides/campground-playground-planning",
+  "baseline": "ae14f17a3ac62f669a47646676c7c562ece9ff83",
+  "bodySHA256": "ee193d15ed6f3400acf6437437a2f942aabfd48ad60f8b2ce825f5cac678e0c7",
+  "qualityScore": 87,
+  "approval": null,
+  "releaseAuthorization": null,
+  "publishedURL": null,
+  "files": [
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\article.en.md",
+      "sha256": "ee193d15ed6f3400acf6437437a2f942aabfd48ad60f8b2ce825f5cac678e0c7"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\metadata.json",
+      "sha256": "57c9178aaf4b73ab55068d8766be60cfe006a0dca9c94fdf39a8d75d428de0d6"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\assets.json",
+      "sha256": "7c9e18fede1488703182986538242b4267624081e8a126a38c200880aa3e2892"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\evidence-register.json",
+      "sha256": "1a8ac256ca047f28f4add6f0aaea2b62b5374a9b1aaaba117e7b47c2fdf9984b"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\keyword-source-excel-extract.json",
+      "sha256": "c91cfd6c393dcb5c6d03424503eade03ed6cdc29af76569562f80cf1db7b3c57"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\selected-source-register.json",
+      "sha256": "aa3f83a58cb3613b22c90d8202073d43eabfb069fec1ef0024266e7dfdc9f390"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\claims-review.json",
+      "sha256": "0ef894129c26173d9249eec7d9c669c86dca283929a157fade33b2ea6ae11718"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\quality-review.json",
+      "sha256": "de383944af4f95de9a64a415a6d0bd652ccdc8bd93f37bc60442da1f46d7c4f4"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\aria-acceptance.json",
+      "sha256": "978c8a03088d3c0cd3b6208138c04876b674ed58eb6f5b429bae52cc5cf486eb"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\aria-evidence\\HANDOFF.md",
+      "sha256": "618a1c49b4f42705f6410e02cd5d0c98018fc58f26b60f21f626f8ed056d7ef0"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\aria-evidence\\VISUAL_REVIEW_V1.json",
+      "sha256": "83791806196e76855bbd00336796dd6384d3a601bd17564cdb5d10febc783237"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\captures\\checks.json",
+      "sha256": "a1edb7e5f4fe3ab1446f74880e0528a1ea037abee3759688cd411002d9ebab70"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\homepage-regression.log",
+      "sha256": "0708a01d5f26a9c03baf5029decd620b91c627c790795904ef5632722393942c"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\build.log",
+      "sha256": "16d95d79223fdf24a8db2a8d635c79e5047d1294e503ddb26f2f792348cb2824"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\geo-check.log",
+      "sha256": "b63f644eeaf55aca3f5a200a679fa6f95d5ad48287e14e59818e66711d23a993"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261205-G14\\notion-receipt.json",
+      "sha256": "5a6b3d0747066d6a8c90877d4b004a85c67035a41b7b0f645211ad7971248434"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g14\\src\\content\\seo\\campground-guide.ts",
+      "sha256": "bd852497265708ecf9578548005bd141d1d08ed4143e314e4a118886e26744fc"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g14\\src\\app\\[locale]\\buying-guides\\campground-playground-planning\\page.tsx",
+      "sha256": "0b0e3f88c2013e07083f1d972c438e58b05555a48484b52237193e5a00eb3da1"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g14\\src\\content\\catalog-source-digests.ts",
+      "sha256": "68b6416fac88b770fd468303c22aa1b0f8ebe8fb36ea334207c3638241baeade"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g14\\public\\images\\guides\\g14\\g14-tide-trail-cover.webp",
+      "sha256": "f547265ac6f7f7b555bb3fe7ff45bf3f2fce7f238093747d0f19e5c9f6475056"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g14\\public\\images\\guides\\g14\\g14-tide-trail-scene.webp",
+      "sha256": "9bbbadf34b1572d603b26b8ec0c68862afa64e5b14eabb4a69bbe931167f89d8"
+    }
+  ]
+}

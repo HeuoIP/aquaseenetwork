@@ -1,0 +1,81 @@
+{
+  "task": "AQ03-G14-20261205",
+  "stage": "English draft/visual integration",
+  "createdAt": "2026-12-04T20:21:28.228850+08:00",
+  "userAuthorization": "Resume daily SEO/GEO work after bounded fixture closure",
+  "existingTodayPage": "https://www.aquasee.art/buying-guides/school-playground-design",
+  "existingTodayReceipt": "PROJECTS/AQUASEE-2.1/CONTENT-20261204-G13/publication-receipt.json",
+  "dailyRule": "Today G13 already published; prepare next daily production, no duplicate page or extra deployment",
+  "primaryKeyword": {
+    "id": "SC-025",
+    "keyword": "campground playground equipment",
+    "sourceSheet": "Customer Scenarios",
+    "masterSHA256": "9b41fd797fe64f747eb3148521e5e92b7b3526f5bc686aaa382ea285a5ef02fc"
+  },
+  "supportingExistingIds": [
+    "SC-022",
+    "SC-023",
+    "SK-0079",
+    "SK-0094",
+    "SK-0118"
+  ],
+  "proposedCluster": "Campground operator playground procurement brief",
+  "proposedTitle": "Campground Playground Equipment: Plan Play, Shade and Optional Misting",
+  "proposedURL": "/buying-guides/campground-playground-planning",
+  "urlStatus": "Planning suggestion only; no URL/page/navigation change",
+  "targetAudience": "Campground/RV park owners, capital-project buyers and designers",
+  "targetMarket": "US English editorial research target, not a verified US Google or Semrush database sample",
+  "observedCountryDatabase": null,
+  "volume": null,
+  "kd": null,
+  "toolSearchIntent": null,
+  "editorialIntent": "Provisional commercial-investigation plus project-planning; drawn from supplier and buyer primary examples, not Semrush intent",
+  "priority": "Next candidate: independent operator brief with seasonal/operations scope; quantitative opportunity unmeasured",
+  "sources": [
+    {
+      "id": "E1",
+      "url": "https://www.clarkcountywi.gov/blog/categories/bidpostings",
+      "type": "Government procurement primary source",
+      "observation": "County notice describes design and furnishing of commercial playground equipment for Russell Memorial Campground & Park.",
+      "limit": "Evidence of a real procurement task; date/deadline and current bidding status not established; no active lead or search-volume claim."
+    },
+    {
+      "id": "E2",
+      "url": "https://kingswingscommercial.com/pages/playgrounds-for-campgrounds",
+      "type": "Supplier primary source",
+      "observation": "A commercial supplier has a campground-specific product/quote page.",
+      "limit": "Evidence of commercial page intent only. Its price, installation, material and certification claims do not transfer to AQUASEE."
+    },
+    {
+      "id": "E3",
+      "url": "https://koa.com/campgrounds/san-diego/recreation/",
+      "type": "Operator primary source",
+      "observation": "The operator describes a playground under a sun shade in campground recreation.",
+      "limit": "One operator example, no universal requirement or measured cooling claim; not an AQUASEE project."
+    }
+  ],
+  "searchQueries": [
+    "\"campground playground equipment\" commercial",
+    "site.koa.com campground playground shade splash pad",
+    "site.playworld.com campground playground equipment"
+  ],
+  "queryDate": "2026-12-04",
+  "limitations": [
+    "Live sitemap open failed in web tool; do not claim current live sitemap checked.",
+    "Local latest homepage worktree (HEAD84617b519539f9164c8e36a43cdc0737240eb994) contains no campground/RV article route or guide-content match; historical release receipts confirm hotel and school coverage.",
+    "Not part of approved45-word Semrush batch; no Semrush query or paid service.",
+    "Article/technical facts, author approval, image selection, metadata/schema and actual preview still pending."
+  ],
+  "nextDelivery": "Continue from this brief to English article,8–10 evidence-supported buyer FAQs, fresh library images and real application preview for Victor before publishing.",
+  "date": "2026-12-05",
+  "baseline": "ae14f17a3ac62f669a47646676c7c562ece9ff83",
+  "productionChanged": false,
+  "approval": null,
+  "dedup": {
+    "freshMain": "Remote main ls-remote ae14f17 verified; isolated clean worktree from same commit",
+    "existingPages": "10published guides incl hotel G12, school G13, equipment/shade/mist guides",
+    "campgroundRouteOrGuideMatch": "None in fresh main source; no new site URL created in production",
+    "scopeSeparation": "Campground seasonality/vehicle guest routes/phased quotations; equipment and system detail linked to existing guides",
+    "liveSitemap": "Web tool access failed in previous prep; new local/Worker checks pending, no live claim"
+  }
+}

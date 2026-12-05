@@ -2,3 +2,7 @@
 # Preserve the exact approved G11 manifest bytes used by the release receipt.
 docs/seo/content/g11-review-v1/assets.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 docs/seo/content/g11-review-v1/review-manifest.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve the exact reviewed G14 page bytes bound to approval.
+docs/seo/content/g14-review-v1/page.review.tsx.txt -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/seo/content/g14-review-v1/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
