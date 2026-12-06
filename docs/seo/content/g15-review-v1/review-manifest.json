@@ -1,0 +1,106 @@
+{
+  "task": "AQ03-G15-20261206",
+  "version": "G15 V1",
+  "createdAt": "2026-12-06T09:14:41+08:00",
+  "status": "Awaiting Victor concrete-version review",
+  "preview": "http://127.0.0.1:8832/buying-guides/misting-arches",
+  "baseline": "c3f9a939a9b55beaac1748e7d534c91422e9aa83",
+  "bodySHA256": "12039654c11c5335b81e8ecf35d0328246b0cc42f2f2efde0cd57ff78be1c7d1",
+  "qualityScore": 87,
+  "approval": null,
+  "publishedURL": null,
+  "files": [
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\article.en.md",
+      "sha256": "12039654c11c5335b81e8ecf35d0328246b0cc42f2f2efde0cd57ff78be1c7d1"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\metadata.json",
+      "sha256": "78e3c4a4e7d47198f5d964216c74ab93596d0ca57ae98fc16e4a1c6184350a94"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\assets.json",
+      "sha256": "779ea24d18d305401ef72fc7de4934608f63d5cd81906ac9748a7b5ad7fb924c"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\keyword-source-excel-extract.json",
+      "sha256": "3f6b1e537e703aee721f42d2c94d80d16777035dbc5dc82dbd2babbba41e934b"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\intake-and-evidence.json",
+      "sha256": "6780b42b8bfcdbeaae25a6805cf6806b10f283f06f28e50d8f344f30a8fcbf5c"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\outline.json",
+      "sha256": "db34b95fa37c8407182a6eafa162ead4e2fb15857caa54082a529571ddaa4220"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\overlap-headings.json",
+      "sha256": "2d6e4725fb379bfed83b74a04bad7dfe005596932d2bcc4e510cd9e00f8c52fb"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\selected-source-register.json",
+      "sha256": "65f2850a234669073e33fb1eb2b206256ccf321e2aa54a397649eed9994e82db"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\evidence-register.json",
+      "sha256": "9e318fca7dcb552315f7effa2216154612622896e060236007e6ec77dbf73874"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\claims-review.json",
+      "sha256": "3f3646a5b14f730a1f028d202d995de900035b8cee87a037250664b52482de67"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\quality-review.json",
+      "sha256": "a52be9f4071a5a24a4214a9a48ce8bd2a209157b0fbe09e4878ea9583a246dee"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\aria-acceptance.json",
+      "sha256": "5ba5ed70cf233ae1961bd3983f6b281c6bafc37525f92700223e3d9e401dee02"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\aria-evidence\\HANDOFF.md",
+      "sha256": "bf23bed7adc21598d372aa76a3e6722062f0620b198a016dce0706c6ff8d6e3a"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\aria-evidence\\VISUAL_REVIEW_V1.json",
+      "sha256": "51e5e6f80209e083f6e8efb3fcf44149025da19603d5339d4201f2f6886d7192"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\captures\\checks.json",
+      "sha256": "6ef81f3f4a3c48fd537ddeda93240f359d9f07b1d5ffbb07a9e693ec4323645f"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\homepage-check\\checks.json",
+      "sha256": "48bbbce2e42bbfd0e1d8fd8ef39532bca7c9c41c2d7dc5ea91a820ac5895c580"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\build.log",
+      "sha256": "42b8ebb581949f1cfde012a2ee467cb0f21540900ac1e7a1b244b497574a61f9"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\typecheck.log",
+      "sha256": "d44b852e92b9afc2b95564e89ffa6f19e8d33aea641866a1e59c693e073aa13d"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261206-G15\\geo-check.log",
+      "sha256": "305b956f141f617dae628d503c1bafeb6dc5650ff8ed292095f433e9bd4db07b"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\arch-guide.ts",
+      "sha256": "b4487dd1f6acbd945176095fbfbd42164ff50e87ba048d324d376fcea03eb2b4"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\app\\[locale]\\buying-guides\\misting-arches\\page.tsx",
+      "sha256": "f2c76322044f06b33ea6c5ab85f5add389a43211d15a7bd605a71b9454b8c5ed"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\catalog-source-digests.ts",
+      "sha256": "5e30cfd707e666decdf342c32638d70ca004216f53a786e8d92ebd7065839446"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\public\\images\\guides\\g15\\g15-arch-concept.webp",
+      "sha256": "024b99b03b9b4812ffa8ea5665bff4bf20c26e6e3eb9425fb7ae43948d48af21"
+    }
+  ]
+}

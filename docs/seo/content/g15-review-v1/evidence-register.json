@@ -1,0 +1,79 @@
+{
+  "task": "AQ03-G15-20261206",
+  "sources": [
+    {
+      "id": "E1",
+      "url": "https://www.palspartanburg.org/railyard",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Operator primary example of arches under trees",
+      "limits": "No AQUASEE case, universal specification, performance or price"
+    },
+    {
+      "id": "E2",
+      "url": "https://aquatix.playlsi.com/projects/featured-projects/neighborhood-park-on-carpenter-fire-station-road/nggallery/page/2",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Manufacturer primary project example of interactive arch sprays beside playground",
+      "limits": "No transfer of supplier flow, age suitability, certification or performance"
+    },
+    {
+      "id": "E3",
+      "url": "https://basc.pnnl.gov/resource-guides/evaporative-cooling-systems",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "General dry-climate evaporation principle",
+      "limits": "Building-system temperature/energy/cost figures not transferred outdoors"
+    },
+    {
+      "id": "E4",
+      "url": "https://www.cpsc.gov/Playground-Handbook",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "US playground site-planning guidance, July2025 handbook",
+      "limits": "No certified arch/layout or universal clearances"
+    },
+    {
+      "id": "E5",
+      "url": "https://www.access-board.gov/ada/chapter/ch10/#1008-play-areas",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Play-area accessibility provisions where scoped",
+      "limits": "No all-jurisdiction or drawing compliance"
+    },
+    {
+      "id": "E6",
+      "url": "https://www.cdc.gov/control-legionella/php/toolkit/other-devices-module.html",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Recreational misters and water management",
+      "limits": "No treatment recipe, maintenance interval or guarantee"
+    },
+    {
+      "id": "E7",
+      "url": "https://www.cdc.gov/healthy-swimming/safety/stay-healthy-at-splash-pads.html",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Once-through vs recirculation; water-play operations",
+      "limits": "Not automatic regulation of every misting arch"
+    },
+    {
+      "id": "E8",
+      "url": "https://www.epa.gov/system/files/documents/2021-12/ds-toolbox-fact-sheets_ccc.pdf",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Cross-connection/backflow protection purpose",
+      "limits": "No prescribed device or installation certification"
+    }
+  ],
+  "unusableSources": [
+    {
+      "url": "https://www.synergywaterslides.com/products/fun-arch-mist-fun-showers",
+      "reason": "Search snippet exists but full web extraction only iframe; not cited as technical evidence"
+    },
+    {
+      "url": "https://www.cdc.gov/healthy-swimming/about/about-splash-pads.html",
+      "reason": "Inaccessible; replaced with actual current CDC safety page"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "task": "AQ03-G15-20261206",
+  "version": "G15 V1",
+  "approvedBy": "Victor",
+  "authorizationText": "那就发布上线吧",
+  "approvalContext": "Approval in reply to complete G15 preview and explicit pending-publication review request; daily workflow authorizes same-version publication",
+  "approvalRecordedAt": "2026-12-06T09:19:15+08:00",
+  "publishedAt": "2026-12-06T09:19:15+08:00",
+  "sourceSha256": "12039654c11c5335b81e8ecf35d0328246b0cc42f2f2efde0cd57ff78be1c7d1",
+  "assetsSha256": "779ea24d18d305401ef72fc7de4934608f63d5cd81906ac9748a7b5ad7fb924c",
+  "reviewPackageDigest": "8b11fe9156a5c56748245d23327777dd100e3ff98ebd925bc38647b1693ddb83",
+  "reviewPageSha256": "f2c76322044f06b33ea6c5ab85f5add389a43211d15a7bd605a71b9454b8c5ed",
+  "previousHubSha256": "111c8f25b4188dfcaedc15f637967e3c0bc2413306596063e4059ee116ad6566",
+  "archivePath": "docs/seo/content/g15-review-v1",
+  "decisionRef": "docs/seo/g15-release-decision.md",
+  "previousCommit": "c3f9a939a9b55beaac1748e7d534c91422e9aa83",
+  "previousWorkerVersion": "12d376a9-cdb3-43ec-8cb7-a394fdf4160f"
+}

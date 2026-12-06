@@ -1,0 +1,149 @@
+{
+  "task": "AQ03-G15-20261206",
+  "reviewer": "Nora editorial self-review, not hydraulic/health/engineering certification",
+  "reviewedAt": "2026-12-06T09:07:44+08:00",
+  "sourceScopes": [
+    {
+      "id": "E1",
+      "url": "https://www.palspartanburg.org/railyard",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Operator primary example of arches under trees",
+      "limits": "No AQUASEE case, universal specification, performance or price"
+    },
+    {
+      "id": "E2",
+      "url": "https://aquatix.playlsi.com/projects/featured-projects/neighborhood-park-on-carpenter-fire-station-road/nggallery/page/2",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Manufacturer primary project example of interactive arch sprays beside playground",
+      "limits": "No transfer of supplier flow, age suitability, certification or performance"
+    },
+    {
+      "id": "E3",
+      "url": "https://basc.pnnl.gov/resource-guides/evaporative-cooling-systems",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "General dry-climate evaporation principle",
+      "limits": "Building-system temperature/energy/cost figures not transferred outdoors"
+    },
+    {
+      "id": "E4",
+      "url": "https://www.cpsc.gov/Playground-Handbook",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "US playground site-planning guidance, July2025 handbook",
+      "limits": "No certified arch/layout or universal clearances"
+    },
+    {
+      "id": "E5",
+      "url": "https://www.access-board.gov/ada/chapter/ch10/#1008-play-areas",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Play-area accessibility provisions where scoped",
+      "limits": "No all-jurisdiction or drawing compliance"
+    },
+    {
+      "id": "E6",
+      "url": "https://www.cdc.gov/control-legionella/php/toolkit/other-devices-module.html",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Recreational misters and water management",
+      "limits": "No treatment recipe, maintenance interval or guarantee"
+    },
+    {
+      "id": "E7",
+      "url": "https://www.cdc.gov/healthy-swimming/safety/stay-healthy-at-splash-pads.html",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Once-through vs recirculation; water-play operations",
+      "limits": "Not automatic regulation of every misting arch"
+    },
+    {
+      "id": "E8",
+      "url": "https://www.epa.gov/system/files/documents/2021-12/ds-toolbox-fact-sheets_ccc.pdf",
+      "accessedDate": "2026-12-06",
+      "type": "Primary source",
+      "supports": "Cross-connection/backflow protection purpose",
+      "limits": "No prescribed device or installation certification"
+    }
+  ],
+  "faqEvidence": [
+    {
+      "question": "Is every water-spraying arch a fine-mist cooling system?",
+      "answer": "No. The supplier's name and the arch shape do not establish droplet characteristics or cooling performance. Aquatix's project description shows that arches can serve an interactive spray experience. Ask for documents and a demonstration of the quoted configuration, rather than inferring a cooling specification from a photograph.",
+      "evidenceOrBasis": [
+        "E2"
+      ]
+    },
+    {
+      "question": "Does a higher stated pressure guarantee a better experience?",
+      "answer": "Not from that number alone. Ask where the stated pressure applies and which configuration it describes. The procurement comparison needs the intended effect and complete operating conditions; this guide provides no pressure-to-comfort formula or universal recommended setting.",
+      "evidenceOrBasis": [
+        "Editorial comparison framework: no prescribed hydraulic/comfort equation"
+      ]
+    },
+    {
+      "question": "Can we connect the feature to an existing water point?",
+      "answer": "Treat that as a design question, not a confirmed installation method. Establish the available supply and the proposed system's requirements, and have the appropriate reviewer assess the connection and backflow protection. EPA's guidance explains why protection of the drinking-water supply matters; a nearby tap does not resolve the design.",
+      "evidenceOrBasis": [
+        "E8"
+      ]
+    },
+    {
+      "question": "Does recirculating water remove the need for operating controls?",
+      "answer": "No. CDC describes recirculating splash-pad systems as arrangements that filter and disinfect water before reuse. That description does not approve a particular misting system or remove its operating responsibilities. Have the actual proposed arrangement and applicable local requirements reviewed.",
+      "evidenceOrBasis": [
+        "E7"
+      ]
+    },
+    {
+      "question": "Can the arch remain in place when the water is off?",
+      "answer": "Ask the designer to assess that specific arrangement and the operator to define its off-state use. Record circulation, access and any intended play restrictions. An image showing an open passage does not demonstrate safe or accessible operation in either mode.",
+      "evidenceOrBasis": [
+        "E4",
+        "E5",
+        "Editorial off-state acceptance recommendation"
+      ]
+    },
+    {
+      "question": "Can the nozzle package be changed after the arch is selected?",
+      "answer": "Ask the system supplier to review the proposed change before accepting it. Require updated configuration documents and confirmation of affected interfaces and acceptance tests. Do not assume that the frame, controls and system remain suitable because a replacement outlet physically fits.",
+      "evidenceOrBasis": [
+        "Editorial change-control recommendation; no factual universal compatibility claim"
+      ]
+    },
+    {
+      "question": "Is a water-effect video enough to compare two quotations?",
+      "answer": "No. Establish which configuration and conditions the video shows, then compare the documented scope, exclusions and responsibilities. A video of another supplier's installed project is useful context but cannot establish the performance or completeness of the package being offered to you.",
+      "evidenceOrBasis": [
+        "E2",
+        "Editorial quotation comparison"
+      ]
+    },
+    {
+      "question": "Can mist compensate for an inadequate shade plan?",
+      "answer": "Do not use that assumption in the brief. Assess shade coverage and the proposed mist experience separately, then review their interaction. PNNL's dry-climate principle concerns evaporation; it is not evidence that an outdoor arch provides indoor-equivalent cooling or replaces a canopy.",
+      "evidenceOrBasis": [
+        "E3"
+      ]
+    },
+    {
+      "question": "What information is needed to discuss a price?",
+      "answer": "Provide the required effect, proposed configuration, site and service information, package boundaries and handover expectations. Ask for separate allowances or exclusions where inputs are unknown. This guide gives no standard arch price, lead time or local installation commitment because no verified AQUASEE package has been established here.",
+      "evidenceOrBasis": [
+        "Editorial scope proposal; no price/lead-time claim"
+      ]
+    }
+  ],
+  "prohibitedClaimsAbsent": [
+    "Confirmed AQUASEE SKU/availability/manufacture",
+    "Fixed flow/pressure/nozzle size or spacing",
+    "Measured cooling, universal water saving or indoor-equivalent cooling",
+    "Certification, compliance or local installation promise",
+    "Third-party case as AQUASEE work",
+    "Real customer interviews or search-volume/KD/citation metrics"
+  ],
+  "visualBoundary": "One library concept depicts visible streams and wet paving; not verified fine-mist performance, built installation, safe clearance or accessible control",
+  "result": "Editorial factual scope PASS; independent project engineering remains outside this page"
+}
