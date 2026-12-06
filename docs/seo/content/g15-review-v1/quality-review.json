@@ -1,0 +1,239 @@
+{
+  "task": "AQ03-G15-20261206",
+  "version": "G15 V1",
+  "reviewedAt": "2026-12-06T09:07:44+08:00",
+  "reviewer": "Nora self-review; Aria independent visual receipt required separately",
+  "score": 87,
+  "maximum": 100,
+  "scores": {
+    "strategy": {
+      "score": 9,
+      "weight": 10
+    },
+    "intent": {
+      "score": 8,
+      "weight": 10
+    },
+    "originalDepth": {
+      "score": 13,
+      "weight": 15
+    },
+    "facts": {
+      "score": 17,
+      "weight": 20
+    },
+    "buyerUsefulness": {
+      "score": 14,
+      "weight": 15
+    },
+    "SEO": {
+      "score": 9,
+      "weight": 10
+    },
+    "GEO": {
+      "score": 4,
+      "weight": 5
+    },
+    "English": {
+      "score": 9,
+      "weight": 10
+    },
+    "visuals": {
+      "score": 4,
+      "weight": 5
+    }
+  },
+  "vetoViolations": [],
+  "status": "PASS for Victor concrete webpage review; no publication approval",
+  "observationsAndFixes": [
+    {
+      "issue": "Search term overlaps a short G8 distinction and general misting planning",
+      "resolution": "G15 owns feature/system interfaces and witnessed acceptance; prior pages remain broader planning owners, linked instead of duplicated"
+    },
+    {
+      "issue": "Photo-like arch could imply fine mist or a built AQUASEE installation",
+      "resolution": "Actual original viewed; visible jets explicitly disclosed, no manufacturer/Leo provenance invented; no cooling/safety claim"
+    },
+    {
+      "issue": "Figures from third-party installations or building cooling could migrate to AQUASEE",
+      "resolution": "No third-party flow/area/performance/energy/price figures copied; source scopes named"
+    },
+    {
+      "issue": "FAQ format could encourage obsolete rich-result promises",
+      "resolution": "Current Google updates checked; no FAQPage or result eligibility promise; no fabricated publication dates"
+    },
+    {
+      "issue": "Sparse keyword metrics",
+      "resolution": "Volume/KD/CPC/US Semrush database left null; public samples and editorial inference labelled"
+    }
+  ],
+  "tests": {
+    "typecheck": "PASS",
+    "OpenNextBuild": "PASS",
+    "GEO": "PASS",
+    "realWorkerPreview": {
+      "base": "http://127.0.0.1:8832",
+      "checkedAt": "2026-12-06T01:04:37.928Z",
+      "sourceBlocks": 104,
+      "viewports": [
+        {
+          "width": 1440,
+          "actualViewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        },
+        {
+          "width": 390,
+          "actualViewport": {
+            "width": 390,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        },
+        {
+          "width": 320,
+          "actualViewport": {
+            "width": 320,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        }
+      ],
+      "links": [
+        {
+          "path": "/buying-guides/misting-playground-planning",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/playground-shade-planning",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/playground-climbing-nets",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/stainless-steel-playground-slides",
+          "status": 200
+        },
+        {
+          "path": "/inquiry/business",
+          "status": 200
+        }
+      ],
+      "assets": [
+        {
+          "src": "/images/guides/g15/g15-arch-concept.webp",
+          "sha256": "024b99b03b9b4812ffa8ea5665bff4bf20c26e6e3eb9425fb7ae43948d48af21",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "badResponses": [],
+      "sitemap": "24 existing URLs; G15 draft excluded",
+      "hub": "Existing guide hub has no G15 draft link (language-availability data is not a link)",
+      "status": "PASS"
+    },
+    "homepageV51Regression": {
+      "base": "http://127.0.0.1:8832",
+      "checkedAt": "2026-12-06T01:05:20.320Z",
+      "viewports": [
+        {
+          "actualViewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "emitterCount": 2,
+          "waterParticles": 8326,
+          "mistParticles": 68,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        },
+        {
+          "actualViewport": {
+            "width": 390,
+            "height": 900
+          },
+          "emitterCount": 3,
+          "waterParticles": 8880,
+          "mistParticles": 84,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        },
+        {
+          "actualViewport": {
+            "width": 320,
+            "height": 900
+          },
+          "emitterCount": 3,
+          "waterParticles": 8943,
+          "mistParticles": 84,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        }
+      ],
+      "accessibility": [
+        "Reduced motion starts static with zero emitted particles; explicit Play opts in",
+        "/zh: localized control and no overflow",
+        "/ar: localized control and no overflow",
+        "/ru: localized control and no overflow"
+      ],
+      "fallback": [
+        "WebGL denied: poster decodes, canvas hidden, no unusable playback control",
+        "JavaScript disabled: server-rendered headline, links and static art remain"
+      ],
+      "errors": [],
+      "consoleErrors": [],
+      "badResponses": [],
+      "speculationRefusals": [],
+      "regression": "Published school/hotel guides and enquiry GET200; sitemap24 including approved G14",
+      "assets": [
+        {
+          "path": "/interactive/home-water-v5/index.html",
+          "status": 200,
+          "rawSHA256": "4d0b3b269bf6c6d83f490690d9328dffa16bdd40b36ccc6ee952d21826dcfe54",
+          "originEquivalentSHA256": "4d0b3b269bf6c6d83f490690d9328dffa16bdd40b36ccc6ee952d21826dcfe54",
+          "edgeInjection": null
+        },
+        {
+          "path": "/interactive/home-water-v5/engine.js",
+          "status": 200,
+          "sha256": "ae962f8ca9dc75b5729bed1fbfe1abaa1968590897e23baf12cc89e89da63b2b"
+        },
+        {
+          "path": "/interactive/home-water-v41/sunny-water-off-v41.webp",
+          "status": 200,
+          "sha256": "179b7a36b837d64b81190408eef6f0d6d73b9fd04608bfb084757d609e9c00a1"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "limits": [
+    "No quantitative keyword-tool evidence or actual index/ranking/enquiry data",
+    "Nine FAQs are evidence-based editorial synthesis, with procurement recommendations labelled; no interviews",
+    "No independent project engineering, hydraulic, health or accessibility validation",
+    "Google current guidance says llms.txt is not required for Search and has no positive/negative ranking impact; no special AI file/schema promise"
+  ],
+  "policySources": [
+    "https://developers.google.com/search/docs/appearance/structured-data/article",
+    "https://developers.google.com/search/updates"
+  ],
+  "publicationApproval": null,
+  "aria": "Accepted; actual source-visual handoff archived separately",
+  "closedAt": "2026-12-06T09:14:41+08:00"
+}

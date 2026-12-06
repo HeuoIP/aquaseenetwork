@@ -1,3 +1,4 @@
+import { stripArchHubAdditions } from './arch-hub-release-transform.mjs';
 import { stripCampgroundHubAdditions } from './campground-hub-release-transform.mjs';
 import { addSchoolHub } from './school-hub-release-transform.mjs';
 import assert from 'node:assert/strict';
@@ -23,6 +24,6 @@ const expected=draft
  .replace('<p className="mt-5 inline-block rounded border border-aqua/40 px-3 py-2 text-sm text-aqua" data-review-status>Review draft V2 · awaiting Victor’s webpage approval · not published</p>','<p className="mt-5 text-sm text-aqua"><time dateTime={schoolRelease.publishedAt}>Published {new Date(schoolRelease.publishedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Shanghai" })}</time></p>');
 assert.equal(read('src/app/[locale]/buying-guides/school-playground-design/page.tsx'),expected,'Only declared release-state changes may alter the reviewed page');
 const before=read(`${archive}/hub.before.tsx.txt`);assert.equal(hash(before),release.previousHubSha256);
-assert.equal(stripCampgroundHubAdditions(read('src/app/[locale]/buying-guides/page.tsx')),addSchoolHub(before),'Only the declared G13 import, card and publication-date case may alter the previous hub');
+assert.equal(stripCampgroundHubAdditions(stripArchHubAdditions(read('src/app/[locale]/buying-guides/page.tsx'))),addSchoolHub(before),'Only the declared G13 import, card and publication-date case may alter the previous hub');
 assert.ok(read(release.decisionRef).includes(release.reviewPackageDigest));assert.ok(Number.isFinite(Date.parse(release.publishedAt)));
 console.log('G13 V2 approved edition: exact reviewed body, two selected library image bytes, metadata, release-state page and isolated hub additions match.');

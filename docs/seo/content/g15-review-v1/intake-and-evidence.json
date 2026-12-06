@@ -1,0 +1,107 @@
+{
+  "task": "AQ03-G15-20261206",
+  "createdAt": "2026-12-06T09:01:32+08:00",
+  "authorization": "Daily actual webpage to preview; not new-page publication approval",
+  "primaryKeyword": {
+    "id": "SK-0105",
+    "keyword": "misting arches",
+    "source": "existing 209-seed master"
+  },
+  "supportingIds": [
+    "SK-0087",
+    "SK-0094",
+    "SK-0096",
+    "SK-0107",
+    "SK-0114"
+  ],
+  "target": "US-English B2B park/resort/leisure buyers; public web search not country-locked US Google",
+  "metrics": {
+    "volume": null,
+    "KD": null,
+    "CPC": null,
+    "SemrushCountryDatabase": null
+  },
+  "intent": "Provisional commercial investigation; public sample also includes operator/location and concept results",
+  "intentMap": [
+    {
+      "type": "Informational",
+      "question": "What distinguishes an arch-shaped spray feature from a cooling-focused mist system?",
+      "page": "This guide explanation within buyer scope"
+    },
+    {
+      "type": "Commercial",
+      "question": "Which complete arch package and evidence should a project buyer compare?",
+      "page": "/buying-guides/misting-arches"
+    },
+    {
+      "type": "Transactional",
+      "question": "What site information is needed for a scoped proposal?",
+      "page": "Existing /inquiry/business; no new checkout/product/SKU"
+    }
+  ],
+  "independentTask": "Feature-level system boundary schedule, configuration evidence and witnessed acceptance; not another whole-site planning article",
+  "overlapDecision": "Existing G8/misting guides briefly distinguish mist and spray arches. Their main task is full playground selection/planning. Keep them as broad owners; G15 owns equipment-interface procurement only. Do not clone a category or split supplier/manufacturer variants. Existing articles remain untouched until separately authorized release integration.",
+  "existingPageInventory": [
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\campground-guide.ts",
+      "path": "/buying-guides/campground-playground-planning",
+      "mentionsMistingArches": false
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\climbing-guide.ts",
+      "path": "/buying-guides/playground-climbing-nets",
+      "mentionsMistingArches": false
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\cost-guide-image-manifest.generated.ts",
+      "path": "public/images/guides/pool-slide-cost-hero.webp",
+      "mentionsMistingArches": false
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\hotel-resort-guide.ts",
+      "path": "/buying-guides/hotel-resort-playground-planning",
+      "mentionsMistingArches": false
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\misting-guide.ts",
+      "path": "/buying-guides/misting-playground-planning",
+      "mentionsMistingArches": true
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\playground-shade-guide.ts",
+      "path": "/buying-guides/playground-shade-planning",
+      "mentionsMistingArches": false
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\school-guide.ts",
+      "path": "/buying-guides/school-playground-design",
+      "mentionsMistingArches": false
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g15\\src\\content\\seo\\stainless-slide-guide.ts",
+      "path": "/buying-guides/stainless-steel-playground-slides",
+      "mentionsMistingArches": false
+    }
+  ],
+  "searchSample": [
+    {
+      "query": "misting arches playground",
+      "sources": [
+        "PAL Rail Yard operator",
+        "Aquatix Carpenter project",
+        "Municipal draft concept search result"
+      ],
+      "limitation": "No search volume/KD, no claimed rankings or locked US SERP"
+    },
+    {
+      "query": "misting arch water play manufacturer",
+      "sources": [
+        "Synergy snippet; unusable full extraction",
+        "Aquatix arch family"
+      ],
+      "limitation": "Evidence of terminology, not quantified demand"
+    }
+  ],
+  "priority": "Commercially relevant to approved Cool Playgrounds mist element; no confirmed SKU or superiority claim",
+  "productionChanged": false
+}
