@@ -1,0 +1,168 @@
+{
+  "task": "AQ03-G16-20261207",
+  "reviewer": "Nora editorial self-review, not legal, engineering or accessibility certification",
+  "reviewedAt": "2026-12-07T09:11:11+08:00",
+  "sourceScopes": [
+    {
+      "id": "E1",
+      "url": "https://www.srsmith.com/en-us/products/commercial-products/pool-slides/",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "Manufacturer category for commercial equipment",
+      "limits": "Evidence of supplier terminology/commercial category, not quantified demand or AQUASEE availability"
+    },
+    {
+      "id": "E2",
+      "url": "https://www.srsmith.com/en-us/products/pool-slides/vortex/",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "Specific manufacturer product described for commercial/high-end residential uses; resource types",
+      "limits": "No universal size, water, certification, suitability, specification or AQUASEE transfer"
+    },
+    {
+      "id": "E3",
+      "url": "https://www.srsmith.com/en-us/products/pool-slides/build-your-own-slide-2/",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "Current manufacturer residential-use feature statement",
+      "limits": "Do not copy older brochure residential/commercial claims as current approval"
+    },
+    {
+      "id": "E4",
+      "url": "https://www.srsmith.com/media/10mjw3xc/63865-1_sa_slides_vortex_8-5x11_orderform.pdf",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "Specific product placement information",
+      "limits": "Not a universal placement template or dimensional requirement"
+    },
+    {
+      "id": "E5",
+      "url": "https://www.srsmith.com/media/126955/06-199-vortex-instructions.pdf",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "Specific manufacturer installation documents",
+      "limits": "No dimensions, water flow or structure requirements transferred to another model"
+    },
+    {
+      "id": "E6",
+      "url": "https://www.cpsc.gov/FAQ/Swimming-Pool-Slides-Freestanding",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "CPSC freestanding swimming-pool-slide scope/reference",
+      "limits": "No product certification by Nora or global application; relevant qualified review required"
+    },
+    {
+      "id": "E7",
+      "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1207",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "Current US16CFR1207 scope, requirements and supplementary recommendations",
+      "limits": "Read current view dated12/03/2026; not local facility approval or legal certification"
+    },
+    {
+      "id": "E8",
+      "url": "https://www.cdc.gov/model-aquatic-health-code/php/about/",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "MAHC public-venue guidance and jurisdictional adoption",
+      "limits": "Not federal law or automatically binding worldwide; no universal operator staffing rule"
+    },
+    {
+      "id": "E9",
+      "url": "https://www.access-board.gov/ada/guides/chapter-10-swimming-pools-wading-pools-and-spas/",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "Pool accessibility and means of entry as separate built-environment issues",
+      "limits": "No rendering/access approval or universal dimension prescription"
+    },
+    {
+      "id": "E10",
+      "url": "https://www.srsmith.com/media/176784/06-197-21115-vortex-owners-manual.pdf",
+      "accessedDate": "2026-12-07",
+      "type": "Primary source",
+      "supports": "Product-specific owner use/maintenance document",
+      "limits": "No universal maintenance intervals or operating procedures"
+    }
+  ],
+  "faqEvidence": [
+    {
+      "question": "Can a privately owned hotel simply buy a residential slide?",
+      "answer": "Do not make that assumption. CDC includes hotels among the settings relevant to public aquatic-venue guidance, while manufacturers distinguish intended uses at product level. Confirm the proposed use with the supplier and the applicable facility reviewers. Private ownership alone does not settle the equipment-selection decision.",
+      "evidenceOrBasis": [
+        "E8",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "question": "Is “commercial pool slide” enough to identify the equipment?",
+      "answer": "No. Request the specific model and configuration. The Vortex example offers different access and flume arrangements, illustrating why a category label is not a complete specification. The proposal's documents should identify the arrangement being supplied.",
+      "evidenceOrBasis": [
+        "E2"
+      ]
+    },
+    {
+      "question": "Does a product compliance statement approve our pool layout?",
+      "answer": "No. Establish what the product statement covers, then separately resolve the installation and facility requirements. The CPSC and CDC sources address different layers of the review; neither turns an unreviewed concept image into a project approval.",
+      "evidenceOrBasis": [
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    {
+      "question": "Is there one pool depth suitable for every commercial slide?",
+      "answer": "This guide provides no universal depth. Obtain the proposed model's installation information and have the actual pool arrangement reviewed. The manufacturer's placement and installation documents demonstrate the need for configuration-specific coordination; their values should not be transferred to another design.",
+      "evidenceOrBasis": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "question": "Can we use the brochure footprint to approve the existing deck?",
+      "answer": "No. Give the relevant designer the proposed installation documents and the actual site information. Ask what structural and interface checks are needed. A drawing of the equipment footprint does not itself establish the capacity or suitability of the existing construction.",
+      "evidenceOrBasis": [
+        "E5",
+        "Editorial site-information request; no structural assessment"
+      ]
+    },
+    {
+      "question": "Does the finish photograph prove the material grade?",
+      "answer": "No. Request material identification and supporting product documentation for the relevant components. The shared-library close-up illustrates an appearance only. It is not a certificate, a production sample or evidence of corrosion resistance in a particular environment.",
+      "evidenceOrBasis": [
+        "Editorial evidence limitation: no material grade can be inferred from an image"
+      ]
+    },
+    {
+      "question": "Can an installer change the access arrangement to fit the site?",
+      "answer": "Ask the supplier and relevant designers to assess and document the proposed change before accepting it. Use the change record to identify affected drawings, instructions and reviews. Do not assume that the documents for one configuration cover a modified arrangement.",
+      "evidenceOrBasis": [
+        "Editorial change-control recommendation based on configuration-specific E4/E5"
+      ]
+    },
+    {
+      "question": "What should we request about inspection and replacement parts?",
+      "answer": "Request the actual product's care instructions, inspection information, parts identification and service arrangements, and allocate responsibilities to the operating team. The owner's-manual example shows the type of product-specific information to seek; it is not a maintenance schedule for every slide.",
+      "evidenceOrBasis": [
+        "E10"
+      ]
+    },
+    {
+      "question": "Should we choose the lowest slide-only quotation?",
+      "answer": "Compare the agreed project scope and exclusions first. Identify who provides the relevant site work, review, installation and handover evidence. A slide-only price can be one line in the comparison, but this guide has no verified AQUASEE price or complete-project cost to substitute for a scoped quotation.",
+      "evidenceOrBasis": [
+        "Editorial scope comparison; no AQUASEE price claim"
+      ]
+    }
+  ],
+  "prohibitedClaimsAbsent": [
+    "Confirmed AQUASEE model, commercial-use approval, manufacture or availability",
+    "Universal pool depth, dimensions, service flow, staffing or inspection interval",
+    "Certification or local installation promise",
+    "Third-party installation as an AQUASEE case",
+    "Verified material sample, grade or corrosion results",
+    "Customer interviews or measured search/AI citation data"
+  ],
+  "visualBoundary": "Poolside ladder slide and finish close-up are shared-library concepts only; no approved commercial installation or actual material sample",
+  "result": "Editorial factual scope PASS; project-specific review remains necessary"
+}
