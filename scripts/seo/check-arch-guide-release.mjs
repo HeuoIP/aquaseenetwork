@@ -1,3 +1,4 @@
+import { stripCommercialPoolHubAdditions } from './commercial-pool-hub-release-transform.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -26,7 +27,7 @@ assert.ok(expected.includes('robots: { index: isArchGuidePublished(), follow: tr
 assert.ok(expected.includes('datePublished: archRelease.publishedAt'));
 assert.ok(!expected.includes('data-review-status'));
 const before=read(`${archive}/hub.before.tsx.txt`);assert.equal(hash(before),release.previousHubSha256);
-assert.equal(read('src/app/[locale]/buying-guides/page.tsx'),addArchHub(before));
+assert.equal(stripCommercialPoolHubAdditions(read('src/app/[locale]/buying-guides/page.tsx')),addArchHub(before));
 assert.ok(read(release.decisionRef).includes(release.reviewPackageDigest));assert.ok(Number.isFinite(Date.parse(release.publishedAt)));
 assert.ok(source.includes('archRelease.sourceSha256 === archGuide.sourceSha256'));
 for(const path of ['src/app/sitemap.ts','src/lib/metadata.ts','src/app/llms.txt/route.ts','src/app/llms-full.txt/route.ts'])assert.ok(read(path).includes('isArchGuidePublished()'),path);

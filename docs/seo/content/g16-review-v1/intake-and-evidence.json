@@ -1,0 +1,113 @@
+{
+  "task": "AQ03-G16-20261207",
+  "createdAt": "2026-12-07T09:04:25+08:00",
+  "authorization": "Daily new webpage to actual preview; no new-page publication approval",
+  "primaryKeyword": {
+    "id": "SK-0036",
+    "keyword": "commercial pool slides",
+    "source": "Original209 seed master; Core45 V2 #10"
+  },
+  "supportingIds": [
+    "SK-0030",
+    "SK-0035"
+  ],
+  "target": "English B2B hotel/resort/club/aquatic facility buyers; US sources are scoped examples, not confirmed target geography",
+  "metrics": {
+    "volume": null,
+    "KD": null,
+    "CPC": null,
+    "SemrushCountryDatabase": null
+  },
+  "intent": "Provisional commercial investigation: product/category/manual pages in public sample, not country-locked US Google or quantified demand",
+  "selectionComparison": [
+    {
+      "candidate": "commercial pool slides",
+      "sourceId": "SK-0036",
+      "evidence": [
+        "Direct manufacturer commercial category",
+        "Current commercial-use product page with placement/installation/owner documents"
+      ],
+      "decision": "Selected: clear business purchase category and distinct facility-use decision; no claim of highest traffic/KD opportunity"
+    },
+    {
+      "candidate": "water cannons",
+      "sourceId": "SK-0088",
+      "evidence": [
+        "Public sample includes toy water guns alongside installed splash equipment"
+      ],
+      "decision": "Defer broad ambiguous seed; requires qualified phrase research"
+    },
+    {
+      "candidate": "climbing towers",
+      "sourceId": "SK-0045",
+      "evidence": [
+        "Public sample includes branded backyard/daycare toy and commercial play-tower suppliers"
+      ],
+      "decision": "Defer until market/product intent is separated; not rejected as a business direction"
+    }
+  ],
+  "intentMap": [
+    {
+      "type": "Informational",
+      "question": "Does residential product evidence cover a facility proposal?",
+      "page": "Explanation in commercial procurement guide"
+    },
+    {
+      "type": "Commercial",
+      "question": "What documentation, reviews and operating handover should a facility buyer compare?",
+      "page": "/buying-guides/commercial-pool-slides"
+    },
+    {
+      "type": "Transactional",
+      "question": "What facility inputs are needed for a scoped enquiry?",
+      "page": "Existing /inquiry/business; no new checkout/SKU"
+    }
+  ],
+  "independentTask": "Commercial-use procurement evidence, model/configuration register, jurisdictional review boundaries and operator handover/change control",
+  "overlapDecision": "Existing choose-a-pool-slide is explicitly residential/private-family selection. pool-slide-total-cost owns total cost; G16 links it rather than replicating cost data. Hotel playground guide owns land-play site brief. No new supplier/manufacturer near-synonym pages; no commercial product category or navigation migration.",
+  "existingPageInventory": [
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\arch-guide.ts",
+      "path": "/buying-guides/misting-arches"
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\campground-guide.ts",
+      "path": "/buying-guides/campground-playground-planning"
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\climbing-guide.ts",
+      "path": "/buying-guides/playground-climbing-nets"
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\cost-guide-image-manifest.generated.ts",
+      "path": "public/images/guides/pool-slide-cost-hero.webp"
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\hotel-resort-guide.ts",
+      "path": "/buying-guides/hotel-resort-playground-planning"
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\misting-guide.ts",
+      "path": "/buying-guides/misting-playground-planning"
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\playground-shade-guide.ts",
+      "path": "/buying-guides/playground-shade-planning"
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\school-guide.ts",
+      "path": "/buying-guides/school-playground-design"
+    },
+    {
+      "file": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\stainless-slide-guide.ts",
+      "path": "/buying-guides/stainless-steel-playground-slides"
+    }
+  ],
+  "searchQueries": [
+    "commercial pool slides manufacturer commercial use installation manual",
+    "water cannons splash manufacturer",
+    "climbing towers playground manufacturer"
+  ],
+  "knownLimit": "Actual industry category and source availability support an editorial candidate; they do not prove high search demand, profitable enquiries or a best-keyword ranking. Yesterday Victor questioned this gap; preserve it explicitly.",
+  "productionChanged": false
+}

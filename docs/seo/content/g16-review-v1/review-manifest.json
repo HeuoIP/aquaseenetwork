@@ -1,0 +1,114 @@
+{
+  "task": "AQ03-G16-20261207",
+  "version": "G16 V1",
+  "createdAt": "2026-12-07T09:21:07+08:00",
+  "status": "Awaiting Victor concrete-version review",
+  "preview": "http://127.0.0.1:8834/buying-guides/commercial-pool-slides",
+  "baseline": "6033265f5a6dbccb738ecdd06a195615ca699126",
+  "bodySHA256": "5fd28f456d1d77988768fdf602f9c81ce16bd96d0845f04199d030720690c511",
+  "qualityScore": 87,
+  "approval": null,
+  "publishedURL": null,
+  "files": [
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\article.en.md",
+      "sha256": "5fd28f456d1d77988768fdf602f9c81ce16bd96d0845f04199d030720690c511"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\metadata.json",
+      "sha256": "44ebfef0e03dd1f0ad4c72a7ad3d5c03c9bbb645a095bd55ec0af95592dd5950"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\assets.json",
+      "sha256": "fef591b23cf97cfd9f3055b2db484e72ebb452644fb62c61cea63f088fc7545a"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\keyword-source-excel-extract.json",
+      "sha256": "62e7a68f0ae247e11b876f1d64ac42979db7b52641e4447acd01b2354d5578ff"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\intake-and-evidence.json",
+      "sha256": "506d410df8bf1da812bc28cea5700c6c2d0b14134c8e89e324eecb34f5abf15a"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\outline.json",
+      "sha256": "91727d230e21836ceb739bf7963d52a8675ec4b69f51d9cc2058fb95af305f06"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\existing-selection-headings.json",
+      "sha256": "9ecb8b7112aca15306538173300445b1abfee7ba9f39ca572b5adfd0a7803a57"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\selected-source-register.json",
+      "sha256": "3b3f117544b6be331fea5909f5902f5d99c6102810f96f3e7307a22ca0a33139"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\evidence-register.json",
+      "sha256": "ec35977eae8fbbc650f2a44ce8a0a115e608819b8d7f30550f545566444e17ac"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\claims-review.json",
+      "sha256": "fa785d3a830c3c046980327d5aeba6ac2a3704bbfc424015d8189b26a558d9a0"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\quality-review.json",
+      "sha256": "1611a8fb7b35acca6e15eab59db4780b04e799cfb1cc3803e26a2204505e7091"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\aria-acceptance.json",
+      "sha256": "836a4cad18472b748dcf3fc441986e3b0debd809f58d5fac0cb21646e91f4338"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\aria-evidence\\HANDOFF.md",
+      "sha256": "e56922a3d40f7ebfabe76b0b8b56bf76ae30112c0fcb86bce6b9873478fe6a6a"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\aria-evidence\\VISUAL_REVIEW_V1.json",
+      "sha256": "df50fa45efe079654d65726cd30dbcb8684f6a146232c3e6895e9d0a3d98d990"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\captures\\checks.json",
+      "sha256": "f58dc23befca922c0a47ba20362e0ae4264c2c0343af3c213aa95c90cff45ca8"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\captures\\details.json",
+      "sha256": "cc90734ac8f216ba5e1b0a614468ced4c8e294f84f6aadf2bf688ff86393eb4a"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\homepage-check\\checks.json",
+      "sha256": "212907822e354bbb8acff93ed6dd9b4735d9766a83ce623e6255071f5f9acbc5"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\build-opennext.log",
+      "sha256": "17749fd37b66af7cc50b3bc7846ee0d66aef2c6dded51751c4ab740ad74d252a"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\typecheck.log",
+      "sha256": "03839973d3f6c309f469d1b3dece2dc8ea6849ec22cd0a5b3aec184f1c758dcb"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261207-G16\\geo-check.log",
+      "sha256": "f7573cb3133d859dfdcad06ac9bf3544b330b2acfcf2061b47459e08ca678e64"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\seo\\commercial-pool-guide.ts",
+      "sha256": "60a4a2df854e886714e3d309d0591037e69743ed546d5930f7f343c88ed44f72"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\app\\[locale]\\buying-guides\\commercial-pool-slides\\page.tsx",
+      "sha256": "44c540480b689fea5caa59e338a9f28449510d97210a76cfa06c22d15be3e07f"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\src\\content\\catalog-source-digests.ts",
+      "sha256": "8b198d924c94ac27dfe8db0be8b65e30991351561b71c12e9b169f36f728629d"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\public\\images\\guides\\g16\\g16-cover.webp",
+      "sha256": "802679559e4af812156ec132c6229184621af0c943d334dfe2c50491148dfb1a"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g16\\public\\images\\guides\\g16\\g16-scene.webp",
+      "sha256": "115204bb4f960191916eed2528430ba97ec667336ebccfdbfaa4c59bbb4466f1"
+    }
+  ]
+}

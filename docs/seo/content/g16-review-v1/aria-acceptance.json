@@ -1,0 +1,15 @@
+{
+  "task": "AQ03-G16-20261207",
+  "reviewer": "Nora",
+  "acceptedAt": "2026-12-07T09:21:07+08:00",
+  "result": "Aria source-visual handoff accepted for G16 V1 review preview only",
+  "bodySHA256": "5fd28f456d1d77988768fdf602f9c81ce16bd96d0845f04199d030720690c511",
+  "receivedFilesSHA256": {
+    "ACK.md": "58445e526190918a3cb1e16736a31611a376077ce0cf77443457034475789b06",
+    "HANDOFF.md": "e56922a3d40f7ebfabe76b0b8b56bf76ae30112c0fcb86bce6b9873478fe6a6a",
+    "SHA256SUMS.txt": "758b1f7960656b5420155939e18eb3090fae8d57e83f4931a46e4433df53dc4d",
+    "VISUAL_REVIEW_V1.json": "df50fa45efe079654d65726cd30dbcb8684f6a146232c3e6895e9d0a3d98d990"
+  },
+  "scope": "Aria source-original review separate from Nora exported WebP and actual Worker/viewport checks; no engineering or publication approval",
+  "publicationApproval": null
+}

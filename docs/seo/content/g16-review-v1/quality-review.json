@@ -1,0 +1,248 @@
+{
+  "task": "AQ03-G16-20261207",
+  "version": "G16 V1",
+  "reviewedAt": "2026-12-07T09:11:11+08:00",
+  "reviewer": "Nora self-review; Aria independent source-visual receipt separate",
+  "score": 87,
+  "maximum": 100,
+  "scores": {
+    "strategy": {
+      "score": 9,
+      "weight": 10
+    },
+    "intent": {
+      "score": 8,
+      "weight": 10
+    },
+    "originalDepth": {
+      "score": 13,
+      "weight": 15
+    },
+    "facts": {
+      "score": 17,
+      "weight": 20
+    },
+    "buyerUsefulness": {
+      "score": 14,
+      "weight": 15
+    },
+    "SEO": {
+      "score": 9,
+      "weight": 10
+    },
+    "GEO": {
+      "score": 4,
+      "weight": 5
+    },
+    "English": {
+      "score": 9,
+      "weight": 10
+    },
+    "visuals": {
+      "score": 4,
+      "weight": 5
+    }
+  },
+  "vetoViolations": [],
+  "status": "PASS for Victor concrete webpage review; no publication approval",
+  "observationsAndFixes": [
+    {
+      "issue": "Commercial topic could overlap residential selection and total-cost guides",
+      "resolution": "Actual residential headings checked; G16 owns facility intended-use/documents/handover, linking cost and residential owners instead of duplicating them"
+    },
+    {
+      "issue": "Commercial intent can be mistaken for quantified opportunity",
+      "resolution": "Three original seed candidates compared; supplier category evidence supports interpretation, not Volume/KD/US rank or priority certainty"
+    },
+    {
+      "issue": "Old reseller BYOS2 brochure conflicts with current manufacturer residential use",
+      "resolution": "Current manufacturer feature list used; no old commercial approval copied"
+    },
+    {
+      "issue": "US legal and public-venue guidance may be conflated",
+      "resolution": "CPSC/eCFR product scope, CDC optional adoption, and Access Board facility review separated; no compliance conclusions"
+    },
+    {
+      "issue": "Private pool concept and material close-up may imply commercially approved equipment or material quality",
+      "resolution": "Full-frame images and prominent concept disclosures retained; no SKU, material-grade or built-project claim"
+    },
+    {
+      "issue": "FAQ Schema may be added without policy support",
+      "resolution": "Current Google updates and Article guidance checked; no FAQPage/Product/Offer/Rating or fabricated dates"
+    }
+  ],
+  "tests": {
+    "typecheck": "PASS",
+    "OpenNextBuild": "PASS",
+    "GEO": "PASS",
+    "realWorkerPreview": {
+      "base": "http://127.0.0.1:8834",
+      "checkedAt": "2026-12-07T01:10:28.582Z",
+      "sourceBlocks": 101,
+      "viewports": [
+        {
+          "width": 1440,
+          "actualViewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        },
+        {
+          "width": 390,
+          "actualViewport": {
+            "width": 390,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        },
+        {
+          "width": 320,
+          "actualViewport": {
+            "width": 320,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        }
+      ],
+      "links": [
+        {
+          "path": "/buying-guides/choose-a-pool-slide",
+          "status": 200
+        },
+        {
+          "path": "/collections/pool-shade",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/hotel-resort-playground-planning",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/pool-slide-total-cost",
+          "status": 200
+        },
+        {
+          "path": "/inquiry/business",
+          "status": 200
+        }
+      ],
+      "assets": [
+        {
+          "src": "/images/guides/g16/g16-cover.webp",
+          "sha256": "802679559e4af812156ec132c6229184621af0c943d334dfe2c50491148dfb1a",
+          "status": 200
+        },
+        {
+          "src": "/images/guides/g16/g16-scene.webp",
+          "sha256": "115204bb4f960191916eed2528430ba97ec667336ebccfdbfaa4c59bbb4466f1",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "badResponses": [],
+      "sitemap": "25 existing URLs; G16 draft excluded",
+      "hub": "Existing guide hub has no G16 draft link (language-availability data is not a link)",
+      "status": "PASS"
+    },
+    "homepageV51Regression": {
+      "base": "http://127.0.0.1:8834",
+      "checkedAt": "2026-12-07T01:10:24.699Z",
+      "viewports": [
+        {
+          "actualViewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "emitterCount": 2,
+          "waterParticles": 10042,
+          "mistParticles": 82,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        },
+        {
+          "actualViewport": {
+            "width": 390,
+            "height": 900
+          },
+          "emitterCount": 3,
+          "waterParticles": 8823,
+          "mistParticles": 84,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        },
+        {
+          "actualViewport": {
+            "width": 320,
+            "height": 900
+          },
+          "emitterCount": 3,
+          "waterParticles": 9039,
+          "mistParticles": 84,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        }
+      ],
+      "accessibility": [
+        "Reduced motion starts static with zero emitted particles; explicit Play opts in",
+        "/zh: localized control and no overflow",
+        "/ar: localized control and no overflow",
+        "/ru: localized control and no overflow"
+      ],
+      "fallback": [
+        "WebGL denied: poster decodes, canvas hidden, no unusable playback control",
+        "JavaScript disabled: server-rendered headline, links and static art remain"
+      ],
+      "errors": [],
+      "consoleErrors": [],
+      "badResponses": [],
+      "speculationRefusals": [],
+      "regression": "Published school/hotel guides and enquiry GET200; sitemap25 including approved G15",
+      "assets": [
+        {
+          "path": "/interactive/home-water-v5/index.html",
+          "status": 200,
+          "rawSHA256": "4d0b3b269bf6c6d83f490690d9328dffa16bdd40b36ccc6ee952d21826dcfe54",
+          "originEquivalentSHA256": "4d0b3b269bf6c6d83f490690d9328dffa16bdd40b36ccc6ee952d21826dcfe54",
+          "edgeInjection": null
+        },
+        {
+          "path": "/interactive/home-water-v5/engine.js",
+          "status": 200,
+          "sha256": "ae962f8ca9dc75b5729bed1fbfe1abaa1968590897e23baf12cc89e89da63b2b"
+        },
+        {
+          "path": "/interactive/home-water-v41/sunny-water-off-v41.webp",
+          "status": 200,
+          "sha256": "179b7a36b837d64b81190408eef6f0d6d73b9fd04608bfb084757d609e9c00a1"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "limits": [
+    "Volume/KD/CPC/US Semrush database and actual market demand remain unverified; public samples are not US-locked SERP",
+    "Nine editorial FAQs are source-based synthesis plus labelled purchasing recommendations, not customer interviews",
+    "No independent engineering, legal, safety, accessibility or product validation",
+    "No actual index/ranking/traffic/enquiry/AI citation data; no rich result or citation promise"
+  ],
+  "policySources": [
+    "https://developers.google.com/search/docs/appearance/structured-data/article",
+    "https://developers.google.com/search/updates"
+  ],
+  "publicationApproval": null,
+  "aria": "Source-visual handoff accepted and archived",
+  "closedAt": "2026-12-07T09:21:07+08:00"
+}

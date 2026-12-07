@@ -1,0 +1,26 @@
+[
+  [
+    "commercialPoolAssets as assets }",
+    "commercialPoolAssets as assets, commercialPoolRelease, isCommercialPoolGuidePublished }"
+  ],
+  [
+    "languages: {}",
+    "languages: isCommercialPoolGuidePublished() ? { en: url, 'x-default': url } : {}"
+  ],
+  [
+    "robots: { index: false, follow: true }",
+    "robots: { index: isCommercialPoolGuidePublished(), follow: true }"
+  ],
+  [
+    "openGraph: { type: 'article', url,",
+    "openGraph: { type: 'article', publishedTime: commercialPoolRelease.publishedAt, url,"
+  ],
+  [
+    "citation: guide.citations }",
+    "citation: guide.citations, datePublished: commercialPoolRelease.publishedAt, dateModified: commercialPoolRelease.publishedAt }"
+  ],
+  [
+    "<p className=\"mt-5 inline-block rounded border border-aqua/40 px-3 py-2 text-sm text-aqua\" data-review-status>Review draft V1 · awaiting Victor’s webpage approval · not published</p>",
+    "<p className=\"mt-5 text-sm text-aqua\"><time dateTime={commercialPoolRelease.publishedAt}>Published {new Date(commercialPoolRelease.publishedAt).toLocaleDateString(\"en-GB\", { day: \"numeric\", month: \"long\", year: \"numeric\", timeZone: \"Asia/Shanghai\" })}</time></p>"
+  ]
+]

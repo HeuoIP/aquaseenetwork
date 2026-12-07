@@ -1,0 +1,18 @@
+{
+  "task": "AQ03-G16-20261207",
+  "version": "G16 V1",
+  "approvedBy": "Victor",
+  "authorizationText": "可以，上线",
+  "approvalContext": "Approval in reply to complete G16 preview and explicit pending-publication review request; daily workflow authorizes same-version publication",
+  "approvalRecordedAt": "2026-12-07T09:26:18+08:00",
+  "publishedAt": "2026-12-07T09:26:18+08:00",
+  "sourceSha256": "5fd28f456d1d77988768fdf602f9c81ce16bd96d0845f04199d030720690c511",
+  "assetsSha256": "fef591b23cf97cfd9f3055b2db484e72ebb452644fb62c61cea63f088fc7545a",
+  "reviewPackageDigest": "ca4a487170666cc82c2990862e4b90617a258305616ea01ad6b07d5ceb92c21a",
+  "reviewPageSha256": "44c540480b689fea5caa59e338a9f28449510d97210a76cfa06c22d15be3e07f",
+  "previousHubSha256": "cc3160792f4b9e0a658c8f18b58a0c3b567f0e3b89ba0179193768ff28bdccfb",
+  "archivePath": "docs/seo/content/g16-review-v1",
+  "decisionRef": "docs/seo/g16-release-decision.md",
+  "previousCommit": "6033265f5a6dbccb738ecdd06a195615ca699126",
+  "previousWorkerVersion": "7ab55e00-fc55-4c21-8480-901ef4adebfc"
+}

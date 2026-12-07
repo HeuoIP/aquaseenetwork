@@ -1,0 +1,22 @@
+{
+  "cover": {
+    "src": "/images/guides/g16/g16-cover.webp",
+    "width": 1456,
+    "height": 816,
+    "alt": "Shared-library concept of an unoccupied poolside slide with ladder access and a curved metallic-looking flume.",
+    "caption": "An appearance concept, not a verified commercial installation or available AQUASEE model. Intended use, pool depth, entry geometry, access, structure and material grade require actual product and project evidence.",
+    "disclosure": "AQUASEE shared-library concept · not an approved product or verified installation.",
+    "textEquivalent": "The concept shows the relationship between ladder access, a curved slide and poolside space. It provides no dimensions or verified installation information.",
+    "sha256": "802679559e4af812156ec132c6229184621af0c943d334dfe2c50491148dfb1a"
+  },
+  "scene": {
+    "src": "/images/guides/g16/g16-scene.webp",
+    "width": 1232,
+    "height": 928,
+    "alt": "Shared-library close-up concept of a brushed metallic-looking curved edge.",
+    "caption": "Surface appearance alone does not establish material grade, corrosion resistance, construction quality or a verified production sample.",
+    "disclosure": "AQUASEE shared-library concept · not an approved product or verified installation.",
+    "textEquivalent": "A brushed-looking finish and rounded edge are shown for visual discussion only, without a material certificate or test record.",
+    "sha256": "115204bb4f960191916eed2528430ba97ec667336ebccfdbfaa4c59bbb4466f1"
+  }
+}
