@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="700" viewBox="0 0 1500 700" role="img" aria-labelledby="title description">
+  <title id="title">One cycle, three kinds of information</title>
+  <desc id="description">The abstract cycle reads Fill, Release, Return, Repeat. Request supply while filling, water released in one event, and area affected during release as three separate fields. Use the proposed model’s documented conditions.</desc>
+  <rect width="1500" height="700" fill="#f4f8fa"/>
+  <rect width="1500" height="9" fill="#167b9d"/>
+  <g font-family="Arial, sans-serif" fill="#143b4c">
+    <text x="64" y="92" font-size="48" font-weight="700">One cycle, three kinds of information</text>
+    <text x="64" y="152" font-size="22" font-weight="700">Operating cycle</text>
+    <g stroke-width="2">
+      <rect x="64" y="174" width="298" height="144" rx="20" fill="#fff" stroke="#d3e4ed"/>
+      <rect x="422" y="174" width="298" height="144" rx="20" fill="#fff" stroke="#d3e4ed"/>
+      <rect x="780" y="174" width="298" height="144" rx="20" fill="#fff" stroke="#d3e4ed"/>
+      <rect x="1138" y="174" width="298" height="144" rx="20" fill="#e7f5ee" stroke="#cae5d7"/>
+    </g>
+    <g fill="#e7f3f8">
+      <circle cx="117" cy="246" r="30"/><circle cx="475" cy="246" r="30"/><circle cx="833" cy="246" r="30"/>
+    </g>
+    <circle cx="1191" cy="246" r="30" fill="#d2ece0"/>
+    <g fill="none" stroke="#157594" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M117 232v17m-6-6 6 6 6-6m-13 16h14"/>
+      <path d="M475 232v9m0 0-12 12m12-12v12m0-12 12 12"/>
+      <path d="M847 253a12 12 0 1 0-20-13m0 0v-7m0 7h7"/>
+      <path d="M382 246h22m-6-6 6 6-6 6m342-6h22m-6-6 6 6-6 6m342-6h22m-6-6 6 6-6 6"/>
+    </g>
+    <path d="M1203 242a13 13 0 0 0-24-5m24 5v-7m0 7h-7m-17 8a13 13 0 0 0 24 5m-24-5v7m0-7h7" fill="none" stroke="#266e56" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-size="30" font-weight="700">
+      <text x="166" y="256">Fill</text><text x="524" y="256">Release</text>
+      <text x="882" y="256">Return</text><text x="1240" y="256" fill="#215741">Repeat</text>
+    </g>
+    <text x="64" y="381" font-size="22" font-weight="700">Supplier data to request</text>
+    <g stroke-width="2">
+      <rect x="64" y="402" width="440" height="190" rx="20" fill="#e3f2f8" stroke="#cce4f0"/>
+      <rect x="530" y="402" width="440" height="190" rx="20" fill="#ebf0fa" stroke="#d6e0f3"/>
+      <rect x="996" y="402" width="440" height="190" rx="20" fill="#e6f4ec" stroke="#cde7d8"/>
+    </g>
+    <g font-size="27" font-weight="700">
+      <text x="92" y="456">Supply while filling</text>
+      <text x="558" y="456">Water released in one event</text>
+      <text x="1024" y="456">Area affected during release</text>
+    </g>
+    <g font-size="23" fill="#375564">
+      <text x="92" y="505">Ask for supply conditions and<tspan x="92" dy="32">how the inlet flow is reported.</tspan></text>
+      <text x="558" y="505">Ask how much water is released<tspan x="558" dy="32">per event and how it is directed.</tspan></text>
+      <text x="1024" y="505">Ask where the water lands and<tspan x="1024" dy="32">where it spreads on the deck.</tspan></text>
+    </g>
+    <path d="M64 623h1372" stroke="#cfdee4" stroke-width="2"/>
+    <text x="64" y="661" font-size="22" fill="#375564">Illustrative purchasing framework. Use the proposed model’s documented conditions.</text>
+  </g>
+</svg>

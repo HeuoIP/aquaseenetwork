@@ -1,0 +1,49 @@
+{
+  "task": "AQ03-G18-20261209",
+  "version": "G18 V1",
+  "createdAt": "2026-12-09T09:04:30+08:00",
+  "keyword": "tipping buckets",
+  "sourceId": "SK-0089",
+  "secondaryOriginalSeed": "SK-0090 dumping buckets",
+  "core45V2Item": 23,
+  "core45SHA256": "4e21a7c9362dca0dc60d5b1e81cc3fafe126f1a08a65188954e8afeb47aa9814",
+  "qualifiedPhrase": "splash pad tipping buckets",
+  "intent": "Provisional commercial comparison for installed splash play, with information and enquiry support",
+  "countryBasis": "English public web samples and scoped North American manufacturer/agency sources. No country-locked search results or target-country data.",
+  "metrics": {
+    "Volume": null,
+    "KD": null,
+    "CPC": null,
+    "SemrushDatabase": null
+  },
+  "candidateDecisions": [
+    {
+      "original": "SK-0089 tipping buckets with SK-0090 dumping buckets",
+      "decision": "Select one commercial page for overhead fill, release and return, cycle evidence and the receiving area. Tipping-bucket rain gauges are unrelated results."
+    },
+    {
+      "original": "SK-0088 water cannons",
+      "decision": "G17 draft already owns participant-controlled direction and activation. Keep that draft out of G18 links since it is not published."
+    },
+    {
+      "original": "SK-0051 playground tunnels with SK-0052 crawl tunnels and SK-0198 playground crawl tunnels",
+      "decision": "Commercial crawl-through procurement is a separate future candidate. Prioritize the substantiated bucket-cycle follow-up for this run."
+    }
+  ],
+  "queries": [
+    "splash pad tipping buckets dumping buckets manufacturer fill tip cycle commercial splash pad Vortex Aquatix Waterplay",
+    "splash pad water dumping bucket installation water flow fill cycle manufacturer aquatic play Rainbow Waterplay",
+    "playground crawl tunnels commercial park manufacturer ground level play tunnel"
+  ],
+  "findings": "Direct supplier category/model and model-specific manufacturer sheet support the purchase task. Public local authority bid also surfaces bucket fill and dump as a specified experience; no bid figures, terms or artwork used in article.",
+  "currentIntentOwners": {
+    "whole-pad selection": "/buying-guides/splash-pad-features-small-resorts",
+    "aimable equipment": "G17 draft E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261208-G17\\article.en.md",
+    "shade": "/buying-guides/playground-shade-planning",
+    "cycle and receiving area": "/buying-guides/splash-pad-tipping-buckets",
+    "business enquiry": "/inquiry/business"
+  },
+  "publishedBodiesReviewed": 13,
+  "g17BodySHA256": "8a83fc06f3ec07eff0ff6625b3ad54a30831f4abb178aced586930a5aab9ad9f",
+  "authority": "Daily website preview scope, no G18 release authorization"
+}

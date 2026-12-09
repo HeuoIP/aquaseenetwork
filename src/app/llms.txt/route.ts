@@ -1,3 +1,4 @@
+import { tippingBucketGuide, isTippingBucketGuidePublished } from '@/content/seo/tipping-bucket-guide';
 import { commercialPoolGuide, isCommercialPoolGuidePublished } from '@/content/seo/commercial-pool-guide';
 import { archGuide, isArchGuidePublished } from '@/content/seo/arch-guide';
 import { campgroundGuide, isCampgroundGuidePublished } from '@/content/seo/campground-guide';
@@ -43,6 +44,7 @@ export async function GET() {
     ...(isCampgroundGuidePublished() ? [`- [${campgroundGuide.title}](${root}${campgroundGuide.path}) — Campground procurement planning for play, shade, optional mist, seasonal responsibilities, quotations and opening handover. AI concepts are illustrative.`, ''] : []),
     ...(isArchGuidePublished() ? [`- [${archGuide.title}](${root}${archGuide.path}) — Feature-level misting-arch procurement: effect definitions, complete-system boundaries, configuration evidence and witnessed acceptance. Shared-library concept is illustrative.`, ''] : []),
     ...(isCommercialPoolGuidePublished() ? [`- [${commercialPoolGuide.title}](${root}${commercialPoolGuide.path}) — Commercial pool-slide procurement: intended-use evidence, model documents, site interfaces, facility review and operator handover. Shared-library concepts are illustrative.`, ''] : []),
+    ...(isTippingBucketGuidePublished() ? [`- [${tippingBucketGuide.title}](${root}${tippingBucketGuide.path}) — Compare filling supply, water released per event, the receiving area, and operator handover for splash pad tipping buckets.`, ''] : []),
     '## Concept Collection',
     '',
     `- [Concept Collection](${root}/concept-collection) — AI-assisted visual studies. Not manufactured, engineering verified, approved for safety, confirmed for supply or available to order.`,

@@ -1,0 +1,241 @@
+{
+  "task": "AQ03-G18-20261209",
+  "version": "G18 V1",
+  "status": "Ready for Victor version review",
+  "editorialSelfScore": 87,
+  "scores": {
+    "strategy": 9,
+    "intent": 8,
+    "depth": 13,
+    "facts": 17,
+    "usefulness": 14,
+    "seo": 9,
+    "geo": 4,
+    "english": 9,
+    "visual": 4
+  },
+  "vetoes": [],
+  "reviewDate": "2026-12-09T09:13:54+08:00",
+  "checks": {
+    "renderedPage": {
+      "base": "http://127.0.0.1:8838",
+      "checkedAt": "2026-12-09T01:13:19.050Z",
+      "sourceBlocks": 76,
+      "viewports": [
+        {
+          "width": 1440,
+          "actualViewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        },
+        {
+          "width": 390,
+          "actualViewport": {
+            "width": 390,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        },
+        {
+          "width": 320,
+          "actualViewport": {
+            "width": 320,
+            "height": 1000
+          },
+          "overflow": 0,
+          "faq": 9,
+          "status": "PASS"
+        }
+      ],
+      "links": [
+        {
+          "path": "/buying-guides/splash-pad-features-small-resorts",
+          "status": 200
+        },
+        {
+          "path": "/buying-guides/playground-shade-planning",
+          "status": 200
+        },
+        {
+          "path": "/inquiry/business",
+          "status": 200
+        }
+      ],
+      "assets": [
+        {
+          "src": "/images/guides/g18/g18-shaded-splash-context.webp",
+          "sha256": "ed75335155e800d15328b210c83e74230efa147b431f21c43f0ff0621be09751",
+          "status": 200
+        },
+        {
+          "src": "/images/guides/g18/g18-bucket-cycle.svg",
+          "sha256": "26653982826ac79ee499c8718b0f4cc17540315f38dfdf76883f7d187d4395c8",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "badResponses": [],
+      "sitemap": "26 existing URLs; G18 draft excluded",
+      "hub": "Existing guide hub has no G18 draft link (language-availability data is not a link)",
+      "status": "PASS"
+    },
+    "detail": {
+      "browser": "158.0.8127.108",
+      "checkedAt": "2026-12-09T01:13:19.299Z",
+      "viewports": [
+        {
+          "width": 1440,
+          "tables": 2,
+          "regions": [
+            {
+              "tabindex": 0,
+              "client": 766,
+              "scroll": 766,
+              "label": "Guide comparison table"
+            },
+            {
+              "tabindex": 0,
+              "client": 766,
+              "scroll": 766,
+              "label": "Guide comparison table"
+            }
+          ],
+          "diagramTextEquivalent": "PASS",
+          "fullSizeLink": "PASS"
+        },
+        {
+          "width": 390,
+          "tables": 2,
+          "regions": [
+            {
+              "tabindex": 0,
+              "client": 348,
+              "scroll": 672,
+              "label": "Guide comparison table"
+            },
+            {
+              "tabindex": 0,
+              "client": 348,
+              "scroll": 672,
+              "label": "Guide comparison table"
+            }
+          ],
+          "diagramTextEquivalent": "PASS",
+          "fullSizeLink": "PASS"
+        },
+        {
+          "width": 320,
+          "tables": 2,
+          "regions": [
+            {
+              "tabindex": 0,
+              "client": 278,
+              "scroll": 672,
+              "label": "Guide comparison table"
+            },
+            {
+              "tabindex": 0,
+              "client": 278,
+              "scroll": 672,
+              "label": "Guide comparison table"
+            }
+          ],
+          "diagramTextEquivalent": "PASS",
+          "fullSizeLink": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    "homepage": {
+      "base": "http://127.0.0.1:8838",
+      "checkedAt": "2026-12-09T01:13:18.776Z",
+      "viewports": [
+        {
+          "actualViewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "emitterCount": 2,
+          "waterParticles": 8238,
+          "mistParticles": 68,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        },
+        {
+          "actualViewport": {
+            "width": 390,
+            "height": 900
+          },
+          "emitterCount": 3,
+          "waterParticles": 8589,
+          "mistParticles": 81,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        },
+        {
+          "actualViewport": {
+            "width": 320,
+            "height": 900
+          },
+          "emitterCount": 3,
+          "waterParticles": 9150,
+          "mistParticles": 87,
+          "autoplayWithoutInput": "PASS",
+          "pauseAndKeyboardResume": "PASS",
+          "offscreenPauseAndResume": "PASS",
+          "overflow": 0
+        }
+      ],
+      "accessibility": [
+        "Reduced motion starts static with zero emitted particles; explicit Play opts in",
+        "/zh: localized control and no overflow",
+        "/ar: localized control and no overflow",
+        "/ru: localized control and no overflow"
+      ],
+      "fallback": [
+        "WebGL denied: poster decodes, canvas hidden, no unusable playback control",
+        "JavaScript disabled: server-rendered headline, links and static art remain"
+      ],
+      "errors": [],
+      "consoleErrors": [],
+      "badResponses": [],
+      "speculationRefusals": [],
+      "regression": "Published school/hotel guides and enquiry GET200; sitemap26 including approved G16",
+      "assets": [
+        {
+          "path": "/interactive/home-water-v5/index.html",
+          "status": 200,
+          "rawSHA256": "4d0b3b269bf6c6d83f490690d9328dffa16bdd40b36ccc6ee952d21826dcfe54",
+          "originEquivalentSHA256": "4d0b3b269bf6c6d83f490690d9328dffa16bdd40b36ccc6ee952d21826dcfe54",
+          "edgeInjection": null
+        },
+        {
+          "path": "/interactive/home-water-v5/engine.js",
+          "status": 200,
+          "sha256": "ae962f8ca9dc75b5729bed1fbfe1abaa1968590897e23baf12cc89e89da63b2b"
+        },
+        {
+          "path": "/interactive/home-water-v41/sunny-water-off-v41.webp",
+          "status": 200,
+          "sha256": "179b7a36b837d64b81190408eef6f0d6d73b9fd04608bfb084757d609e9c00a1"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "sourceScope": "Provisional commercial intent based on manufacturer documents. No keyword metrics or actual business outcomes.",
+  "limits": [
+    "Concept visual and editorial explanatory diagram only. Actual installation and operational acceptance require project review.",
+    "Browser viewports are desktop Chrome emulation. No actual inquiry or device performance measurement."
+  ]
+}

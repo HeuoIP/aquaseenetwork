@@ -1,0 +1,57 @@
+{
+  "task": "AQ03-G18-20261209",
+  "sources": [
+    {
+      "id": "E1",
+      "url": "https://www.vortex-intl.com/products/bucket-trio/",
+      "supports": "Manufacturer example of a three-bucket overhead event",
+      "limits": "No universal behaviour, safety or performance inference",
+      "checkedDate": "2026-12-09"
+    },
+    {
+      "id": "E2",
+      "url": "https://mysplashpad.net/water-play-features/bucket-dump/",
+      "supports": "Actual single, double and triple examples",
+      "limits": "No stated numerical or safety claims transferred",
+      "checkedDate": "2026-12-09"
+    },
+    {
+      "id": "E3",
+      "url": "https://www.waterplay.com/files/6416/4583/1689/FS_-_Big_Top_Soaker_-_0010-1760_MFS.pdf",
+      "supports": "Specific feature sheet distinguishes a release amount and refers to full specification",
+      "limits": "Model example only, no figures restated or drawing reused",
+      "checkedDate": "2026-12-09"
+    },
+    {
+      "id": "E4",
+      "url": "https://www.waterplay.com/en/news/press-releases/waterplay-solutions-corp-introduces-flow-booster/",
+      "supports": "Historical manufacturer example of operating frequency affected by a compatible accessory",
+      "limits": "Dated July 2012; current availability and behaviour unknown",
+      "checkedDate": "2026-12-09"
+    },
+    {
+      "id": "E5",
+      "url": "https://www.cdc.gov/healthy-swimming/toolkit/operating-public-pools-hot-tubs-and-splash-pads.html",
+      "supports": "US public splash pad operation, drainage, inspections and records",
+      "limits": "Venue-level guidance, no copied operating levels, legal conclusions or engineering values",
+      "checkedDate": "2026-12-09"
+    },
+    {
+      "id": "E6",
+      "url": "https://www.cdc.gov/model-aquatic-health-code/php/about/",
+      "supports": "CDC explanation of model guidance for public aquatic venues",
+      "limits": "Assess locally applicable requirements, no facility approval inferred",
+      "checkedDate": "2026-12-09"
+    },
+    {
+      "id": "E7",
+      "url": "https://aquatix.playlsi.com/products/",
+      "supports": "Manufacturer separately describes pouring and drenching splash-bucket categories",
+      "limits": "No universal size, intensity or audience claims",
+      "checkedDate": "2026-12-09"
+    }
+  ],
+  "policy": [
+    "https://developers.google.com/search/docs/appearance/structured-data/article"
+  ]
+}
