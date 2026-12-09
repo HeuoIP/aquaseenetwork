@@ -1,0 +1,22 @@
+{
+  "cover": {
+    "src": "/images/guides/g18/g18-shaded-splash-context.webp",
+    "width": 1672,
+    "height": 941,
+    "alt": "Shared-library concept of a splash pad with shade sails, spray arches, ground jets and surrounding paths.",
+    "caption": "The scene shows how shade, spray activities and surrounding paths can be considered together. The water features shown are arches and ground sprays. The proposed bucket and its receiving area require separate review.",
+    "disclosure": "AQUASEE shared-library concept illustration.",
+    "textEquivalent": "The cover depicts a shaded splash pad and surrounding paths. The original diagram in the guide illustrates the sequence and information to request for a tipping bucket.",
+    "sha256": "ed75335155e800d15328b210c83e74230efa147b431f21c43f0ff0621be09751"
+  },
+  "comparison": {
+    "src": "/images/guides/g18/g18-bucket-cycle.svg",
+    "width": 1500,
+    "height": 700,
+    "alt": "Fill, release, return and repeat, with separate supplier questions about the filling supply, water released per event and affected area.",
+    "caption": "Request the filling supply conditions, the water released per event and the area affected by the release as separate data fields.",
+    "disclosure": "Illustrative purchasing framework. Use the proposed model’s documented conditions.",
+    "textEquivalent": "The illustrated sequence is fill, release, return and repeat. Ask the supplier to document three distinct fields: the supply conditions and how inlet flow is reported during filling; how much water is released in one event and how it is directed; and where that water lands and spreads on the deck. Use the proposed model’s documented conditions.",
+    "sha256": "26653982826ac79ee499c8718b0f4cc17540315f38dfdf76883f7d187d4395c8"
+  }
+}

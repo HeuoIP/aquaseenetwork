@@ -1,0 +1,21 @@
+{
+  "task": "AQ03-G18-20261209",
+  "version": "G18 V1",
+  "status": "Accepted for local integration",
+  "acceptedAt": "2026-12-09T09:11:22+08:00",
+  "bodySHA256": "ab4cd4b437cc1260fad2b84be72ae8e85542a0fe1c4a3b53345d83d60bcd7b7a",
+  "diagramSource": "E:\\01_公司共享资源与知识库\\跨岗位协作\\任务交接\\AQ03-G18-20261209\\Aria\\tipping-bucket-cycle-v1.svg",
+  "diagramSHA256": "26653982826ac79ee499c8718b0f4cc17540315f38dfdf76883f7d187d4395c8",
+  "receivedFilesSHA256": {
+    "ACK.md": "e0903d968462651e626ea7cf02677c3f3989ec6f148b0f84a85eea5b10268d09",
+    "tipping-bucket-cycle-v1.svg": "26653982826ac79ee499c8718b0f4cc17540315f38dfdf76883f7d187d4395c8",
+    "tipping-bucket-cycle-v1-preview.png": "d40179da8e556c7c5cb5914cb7982137f14b0219ba0225edd2043c303639d07e",
+    "VISUAL_REVIEW_V1.json": "8882f4895d50984ebb4d6c69aa0c54436fa348e77d1842130f4d55a15717e752",
+    "HANDOFF.md": "acce5e558526ab7c47f712744904cce092233165b342cffa89d7a01eb3b1210b"
+  },
+  "sourcePhotoSHA256": "81922fda554a7494128959fe7a9aa1ade5badf44022a05ad8a8744a053e84161",
+  "reviewScope": "Aria source photo and diagram checked. Nora inspected raster render and exact SVG with no active/external content. Author unknown for shared concept. Real page QA recorded separately.",
+  "publicationApproval": null,
+  "workerCheckedAt": "2026-12-09T01:13:19.050Z",
+  "integration": "Reviewed actual page at 1440/390/320, both served file hashes, mobile text and full-size link."
+}
