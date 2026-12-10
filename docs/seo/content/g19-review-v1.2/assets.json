@@ -1,0 +1,26 @@
+{
+  "comparison": {
+    "src": "/images/guides/g19/tube-slide-context-v12.webp",
+    "width": 1600,
+    "height": 900,
+    "sha256": "2d90a9d837c1c333be826c35801074900f4884e7b5ca0d7fa4e1f2a57ef3c9b5",
+    "alt": "Outdoor concept rendering of an enclosed tube slide connecting a raised platform to a ground-level exit beside a park path.",
+    "disclosure": "AI-generated concept illustration.",
+    "caption": "The scene shows where to review an enclosure and its surroundings. The proposed model and site drawings establish the actual layout.",
+    "textEquivalent": "Entry platform: Review the deck-to-chute connection, access, and barriers on the proposed drawing. Enclosed run: Confirm what staff can see and how they inspect and access the enclosed section. Exit and surroundings: Review the exit, documented use zone and nearby routes together on the site plan.",
+    "checkpoints": [
+      {
+        "label": "Entry platform",
+        "detail": "Review the deck-to-chute connection, access, and barriers on the proposed drawing."
+      },
+      {
+        "label": "Enclosed run",
+        "detail": "Confirm what staff can see and how they inspect and access the enclosed section."
+      },
+      {
+        "label": "Exit and surroundings",
+        "detail": "Review the exit, documented use zone and nearby routes together on the site plan."
+      }
+    ]
+  }
+}

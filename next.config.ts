@@ -59,6 +59,7 @@ export default function config(phase: string): NextConfig {
     execFileSync(process.execPath, ['scripts/seo/check-arch-guide-release.mjs'], { cwd: process.cwd(), stdio: 'inherit' });
     execFileSync(process.execPath, ['scripts/seo/check-commercial-pool-guide-release.mjs'], { cwd: process.cwd(), stdio: 'inherit' });
     execFileSync(process.execPath, ['scripts/seo/check-tipping-bucket-guide-release.mjs'], { cwd: process.cwd(), stdio: 'inherit' });
+    execFileSync(process.execPath, ['scripts/seo/check-tube-slide-guide-release.mjs'], { cwd: process.cwd(), stdio: 'inherit' });
     execFileSync(process.execPath, ['scripts/catalog-source-coverage.mjs'], { cwd: process.cwd(), stdio: 'inherit' });
     execFileSync(process.execPath, ['scripts/product-catalog-check.mjs'], { cwd: process.cwd(), stdio: 'inherit' });
   }
