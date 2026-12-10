@@ -1,0 +1,18 @@
+{
+  "task": "AQ03-G19-20261210",
+  "version": "G19 V1.2",
+  "approvedBy": "Victor",
+  "authorizationText": "可以了，上线吧",
+  "approvalRecordedAt": "2026-12-10T09:27:31+08:00",
+  "publishedAt": "2026-12-10T09:27:31+08:00",
+  "approvalContext": "Direct reply in the current chat to the completed G18 V1 webpage preview.",
+  "sourceSha256": "277fa21d742789933b1c33a4b1a534762394b2fb4d4cb9b5b4cdbe4100636bf5",
+  "assetsSha256": "7be00e73068c0a07c966c8968f7ca0299b3330650fb2eae31ef92bd2eb488889",
+  "reviewPackageDigest": "0ccc39690670f979f8abb0b82e99c73d03161c617db78dceb0705ea4aaafeb37",
+  "reviewPageSha256": "3e0db980f0d0f28badd9c9aa5c70631cd49bccffeb1056bdc4e896739dda7e00",
+  "previousHubSha256": "edc205eb31232fb61cba85e082500c9545719001542e46a0c29d3f6e53c37d52",
+  "archivePath": "docs/seo/content/g19-review-v1.2",
+  "decisionRef": "docs/seo/g19-release-decision.md",
+  "previousCommit": "df9b0dd12658f4b7769d53b3606ea1598534163d",
+  "previousWorkerVersion": "144a6b02-acc3-43b1-8ae8-afdbeceaf551"
+}

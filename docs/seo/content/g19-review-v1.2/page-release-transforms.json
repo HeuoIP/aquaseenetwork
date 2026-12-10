@@ -1,0 +1,26 @@
+[
+  [
+    "tubeSlideAssets as assets, type TubeSlideAsset }",
+    "tubeSlideAssets as assets, tubeSlideRelease, isTubeSlideGuidePublished, type TubeSlideAsset }"
+  ],
+  [
+    "languages: {}",
+    "languages: isTubeSlideGuidePublished() ? { en: url, 'x-default': url } : {}"
+  ],
+  [
+    "robots: { index: false, follow: true }",
+    "robots: { index: isTubeSlideGuidePublished(), follow: true }"
+  ],
+  [
+    "openGraph: { type: 'article', url,",
+    "openGraph: { type: 'article', publishedTime: tubeSlideRelease.publishedAt, url,"
+  ],
+  [
+    "citation: guide.citations }",
+    "citation: guide.citations, datePublished: tubeSlideRelease.publishedAt, dateModified: tubeSlideRelease.publishedAt }"
+  ],
+  [
+    "<p className=\"mt-5 inline-block rounded border border-aqua/40 px-3 py-2 text-sm text-aqua\" data-review-status>Review draft V1.2 · awaiting Victor’s webpage approval · not published</p>",
+    "<p className=\"mt-5 text-sm text-aqua\"><time dateTime={tubeSlideRelease.publishedAt}>Published {new Date(tubeSlideRelease.publishedAt).toLocaleDateString(\"en-GB\", { day: \"numeric\", month: \"long\", year: \"numeric\", timeZone: \"Asia/Shanghai\" })}</time></p>"
+  ]
+]

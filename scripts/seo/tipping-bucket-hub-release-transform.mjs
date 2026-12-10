@@ -1,3 +1,4 @@
+import { stripTubeSlideHubAdditions } from './tube-slide-hub-release-transform.mjs';
 const guideImport = "import { tippingBucketGuide, tippingBucketAssets, tippingBucketRelease, isTippingBucketGuidePublished } from '@/content/seo/tipping-bucket-guide';\n";
 const guideItem = "    ...(isTippingBucketGuidePublished() ? [{ id: 'tipping-bucket-guide', topic: 'Splash Play', kind: 'Buying Guide', guide: tippingBucketGuide, cover: tippingBucketAssets.cover! }] as const : []),\n";
 const listStart = "  const visibleGuides = [\n";
@@ -9,5 +10,5 @@ export function addTippingBucketHub(text) {
 }
 
 export function stripTippingBucketHubAdditions(text) {
-  return text.replace(guideImport, '').replace(guideItem, '').replace(nextDate, previousDate);
+  return stripTubeSlideHubAdditions(text).replace(guideImport, '').replace(guideItem, '').replace(nextDate, previousDate);
 }

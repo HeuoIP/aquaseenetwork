@@ -1,3 +1,4 @@
+import { tubeSlideGuide, isTubeSlideGuidePublished } from '@/content/seo/tube-slide-guide';
 import { tippingBucketGuide, isTippingBucketGuidePublished } from '@/content/seo/tipping-bucket-guide';
 import { commercialPoolGuide, isCommercialPoolGuidePublished } from '@/content/seo/commercial-pool-guide';
 import { archGuide, isArchGuidePublished } from '@/content/seo/arch-guide';
@@ -45,6 +46,7 @@ export async function GET() {
     ...(isArchGuidePublished() ? [`- [${archGuide.title}](${root}${archGuide.path}) — Feature-level misting-arch procurement: effect definitions, complete-system boundaries, configuration evidence and witnessed acceptance. Shared-library concept is illustrative.`, ''] : []),
     ...(isCommercialPoolGuidePublished() ? [`- [${commercialPoolGuide.title}](${root}${commercialPoolGuide.path}) — Commercial pool-slide procurement: intended-use evidence, model documents, site interfaces, facility review and operator handover. Shared-library concepts are illustrative.`, ''] : []),
     ...(isTippingBucketGuidePublished() ? [`- [${tippingBucketGuide.title}](${root}${tippingBucketGuide.path}) — Compare filling supply, water released per event, the receiving area, and operator handover for splash pad tipping buckets.`, ''] : []),
+    ...(isTubeSlideGuidePublished() ? [`- [${tubeSlideGuide.title}](${root}${tubeSlideGuide.path}) — Compare the entry platform, enclosure inspection and exit layout of an outdoor playground tube slide.`, ''] : []),
     '## Concept Collection',
     '',
     `- [Concept Collection](${root}/concept-collection) — AI-assisted visual studies. Not manufactured, engineering verified, approved for safety, confirmed for supply or available to order.`,
