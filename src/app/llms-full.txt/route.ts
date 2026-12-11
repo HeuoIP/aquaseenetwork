@@ -23,7 +23,7 @@ export async function GET() {
   const lines = [
     '# AQUASEE — current commercial site',
     '',
-    'AQUASEE is building a focused, design-led range for pools and compact leisure spaces. Pool Slides and Outdoor Shade are the initial focus. Compact Water Parks and Splash Play Facilities are developing categories.',
+    'AQUASEE is building a focused, design-led range for pools and compact leisure spaces. Pool Slides and Outdoor Shade are the initial focus. Themed Adventure Playgrounds and Splash Play Facilities are developing categories.',
     '',
     'This content describes product categories and inquiry routes. It does not confirm any individual model for sale.',
     '',

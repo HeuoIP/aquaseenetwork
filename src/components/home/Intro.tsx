@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { PlaygroundWatermark } from '@/components/themed/PlaygroundWatermark';
 import { ImageDisclosure } from '@/components/ui/ImageDisclosure';
 import { Reveal } from '@/components/ui/Reveal';
 import type { HomeContent } from '@/content/types';
@@ -56,9 +57,10 @@ export function Intro({
                     sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover"
                   />
+                  {item.playgroundWatermark && <PlaygroundWatermark />}
                   {item.kind === 'illustration' ? (
                     <ImageDisclosure className="absolute bottom-2.5 left-2.5">
-                      {illustrationLabel}
+                      {item.disclosure ?? illustrationLabel}
                     </ImageDisclosure>
                   ) : null}
                 </li>

@@ -1,3 +1,4 @@
+import { themeHomeDetail } from '@/content/themed-playgrounds';
 import type { HomeContent } from '@/content/types';
 
 export const home: HomeContent = {
@@ -23,7 +24,7 @@ export const home: HomeContent = {
     title: 'The right scale of water play for your site.',
     paragraphs: [
       'A resort, community venue or family home does not need a giant water park to create a memorable experience. It needs a clear fit between the site, the people using it, the available space and the operating budget.',
-      'We are building a focused collection around those constraints: sculptural metal pool slides, fabric shade over children’s play, and themed splash pieces. Micro water parks bring these elements together in one coherent scene.',
+      'We are building a focused collection around those constraints: sculptural metal pool slides, fabric shade over children’s play, and themed splash pieces. Themed playgrounds bring climbing routes, slides and shade together around a story.',
       'Every product page will say what is known, what needs checking and what to prepare before asking for a quote.',
     ],
     audiences: [
@@ -36,7 +37,7 @@ export const home: HomeContent = {
       { src: '/images/concepts/pool-slides-v2.webp', alt: 'AI concept of a child using a sculptural metal pool slide.', kind: 'illustration' },
       { src: '/images/concepts/pool-shade-v2.webp', alt: 'AI concept of children playing beneath tensile fabric sails.', kind: 'illustration' },
       { src: '/images/concepts/splash-cloud-rain-v1.webp', alt: 'AI concept of a child exploring a cloud-shaped water curtain.', kind: 'illustration' },
-      { src: '/images/concepts/compact-water-parks-layout-v1.webp', alt: 'AI concept of a compact coordinated water-play structure and spray arches.', kind: 'illustration' },
+      { src: themeHomeDetail.src, alt: themeHomeDetail.altEn, kind: 'illustration', disclosure: themeHomeDetail.disclosure, playgroundWatermark: true },
     ],
   },
   process: {

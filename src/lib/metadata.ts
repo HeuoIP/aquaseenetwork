@@ -37,6 +37,7 @@ export const SITE_ORIGIN = 'https://www.aquasee.art';
  * about which language publishes which path.
  */
 export function pathExistsIn(dict: Dictionary, path: string): boolean {
+  if (path === '/collections/compact-water-parks/articles' || path.startsWith('/collections/compact-water-parks/articles/')) return dict.locale === 'en';
   if (path === '/buying-guides') return dict.locale === 'en' && (buyingGuides.some(isBuyingGuidePublished) || isCostGuidePublished() || isSplashGuidePublished() || isShadeGuidePublished());
   if (path === ropeBridgeGuide.path) return dict.locale === 'en' && isRopeBridgeGuidePublished();
   if (path === tubeSlideGuide.path) return dict.locale === 'en' && isTubeSlideGuidePublished();

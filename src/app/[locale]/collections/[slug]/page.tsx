@@ -6,6 +6,8 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { ThemedPlaygroundSection } from '@/components/themed/ThemedPlaygroundSection';
+import { themeHero, themeSlug } from '@/content/themed-playgrounds';
 import { collectionFor, collectionSlugs } from '@/content/commercial-collections';
 import { pageMetadata, SITE_ORIGIN } from '@/lib/metadata';
 import { ImageDisclosure } from '@/components/ui/ImageDisclosure';
@@ -19,6 +21,15 @@ export function generateStaticParams() {
 }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
+  if (slug === themeSlug && locale === 'en') {
+    const path = '/collections/' + slug;
+    const title = 'Themed Adventure Playgrounds | AQUASEE';
+    const description = 'Outdoor themed playgrounds with climbing, rope crossings, slides and shade. Explore visual references and project planning with AQUASEE.';
+    const meta = await pageMetadata({ locale, path, title, description });
+    return { ...meta, title: { absolute: title },
+      openGraph: { ...meta.openGraph, images: [{ url: SITE_ORIGIN + themeHero.src, width: themeHero.width, height: themeHero.height, alt: themeHero.altEn }] },
+    };
+  }
   const item = locale === 'en' ? collectionFor(slug) : null;
   if (!item) return { robots: { index: false } };
   return pageMetadata({
@@ -29,6 +40,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 export default async function CollectionPage({ params }: Props) {
   const { locale, slug } = await params;
+  if (slug === themeSlug && locale === 'en') {
+    return <ThemedPlaygroundSection />;
+  }
   const item = locale === 'en' ? collectionFor(slug) : null;
   if (!item) notFound();
   const path = `/collections/${slug}`;

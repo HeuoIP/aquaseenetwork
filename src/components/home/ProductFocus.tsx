@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import { PlaygroundWatermark } from '@/components/themed/PlaygroundWatermark';
+import { themeCard, themeSlug } from '@/content/themed-playgrounds';
 import Link from 'next/link';
 import { ImageDisclosure } from '@/components/ui/ImageDisclosure';
 import { Reveal } from '@/components/ui/Reveal';
@@ -26,7 +28,7 @@ export function ProductFocus({
         </Reveal>
 
         <div className="mt-14 grid gap-5 md:grid-cols-2">
-          {categories.map((category, index) => (
+          {categories.map(themeCard).map((category, index) => (
             <Reveal key={category.slug} delay={index * 80}>
               <Link
                 href={localePath(locale, `/collections/${category.slug}`)}
@@ -40,9 +42,10 @@ export function ProductFocus({
                     sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-cover transition-transform duration-[1.4s] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
                   />
-                  <ImageDisclosure className="absolute bottom-3 left-3">AI concept visualisation</ImageDisclosure>
+                  {category.slug === themeSlug && <PlaygroundWatermark />}
+                  <ImageDisclosure className="absolute bottom-3 left-3">{category.slug === themeSlug ? 'Playground design reference' : 'AI concept visualisation'}</ImageDisclosure>
                   <span className="absolute left-5 top-5 rounded-full border border-white/20 bg-ink/70 px-3 py-1 font-mono text-[0.5625rem] uppercase tracking-[0.16em] text-on-dark backdrop-blur-sm">
-                    {category.slug === 'splash-play-facilities' ? 'Core design focus' : category.role === 'first-release' ? 'First release focus' : 'Coming next'}
+                    {category.slug === 'splash-play-facilities' ? 'Core design focus' : category.slug === themeSlug ? 'Outdoor play' : category.role === 'first-release' ? 'First release focus' : 'Coming next'}
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-7 lg:p-8">
