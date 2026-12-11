@@ -9,7 +9,7 @@ export const home: HomeContent = {
     titleBottom: 'with a point of',
     titleAccent: 'view.',
     lede:
-      'Sculptural Pool Slides, Outdoor Shade and themed water-play concepts for private pools, boutique hospitality and leisure spaces.',
+      'Explore themed playgrounds, pool slides, outdoor shade and splash play for private pools, parks, resorts and family leisure spaces.',
     ctaPrimary: 'Explore Pool Slides',
     ctaSecondary: 'Explore Outdoor Shade',
     summary: [

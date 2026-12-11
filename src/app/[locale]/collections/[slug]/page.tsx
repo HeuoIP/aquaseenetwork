@@ -7,7 +7,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ThemedPlaygroundSection } from '@/components/themed/ThemedPlaygroundSection';
-import { themeHero, themeSlug } from '@/content/themed-playgrounds';
+import { themeDescription, themeHero, themeSeoTitle, themeSlug } from '@/content/themed-playgrounds';
 import { collectionFor, collectionSlugs } from '@/content/commercial-collections';
 import { pageMetadata, SITE_ORIGIN } from '@/lib/metadata';
 import { ImageDisclosure } from '@/components/ui/ImageDisclosure';
@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   if (slug === themeSlug && locale === 'en') {
     const path = '/collections/' + slug;
-    const title = 'Themed Adventure Playgrounds | AQUASEE';
-    const description = 'Outdoor themed playgrounds with climbing, rope crossings, slides and shade. Explore visual references and project planning with AQUASEE.';
+    const title = themeSeoTitle;
+    const description = themeDescription;
     const meta = await pageMetadata({ locale, path, title, description });
     return { ...meta, title: { absolute: title },
       openGraph: { ...meta.openGraph, images: [{ url: SITE_ORIGIN + themeHero.src, width: themeHero.width, height: themeHero.height, alt: themeHero.altEn }] },
