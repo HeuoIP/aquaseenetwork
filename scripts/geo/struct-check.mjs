@@ -340,7 +340,8 @@ for (const page of pages) {
   for (const [, raw] of blocks) {
     try {
       const parsed = JSON.parse(raw);
-      types.push(parsed['@type']);
+      const entities = Array.isArray(parsed['@graph']) ? parsed['@graph'] : [parsed];
+      types.push(...entities.flatMap((entity) => entity?.['@type'] ?? []));
       if (!parsed['@context']) fail(page.url, 'JSON-LD block without @context');
       if (parsed['@type'] === 'Organization') {
         if (!rules.commercialMarkers.test(JSON.stringify(parsed))) {
@@ -358,7 +359,11 @@ for (const page of pages) {
     for (const type of ['Organization', 'WebSite']) {
       if (!types.includes(type)) fail(page.url, `missing ${type} JSON-LD (found: ${types.join(', ')})`);
     }
-    if (page.sub.startsWith('/collections/') && !types.includes('CollectionPage')) {
+    if (/^\/collections\/compact-water-parks\/articles\/\d+$/.test(page.sub)) {
+      for (const type of ['Article', 'BreadcrumbList']) {
+        if (!types.includes(type)) fail(page.url, 'archived article without ' + type + ' JSON-LD');
+      }
+    } else if (page.sub.startsWith('/collections/') && !types.includes('CollectionPage')) {
       fail(page.url, 'category guide without CollectionPage JSON-LD');
     }
   }

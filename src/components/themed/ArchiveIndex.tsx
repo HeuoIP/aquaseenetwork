@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { type ReactNode } from 'react';
+import { JsonLd } from '@/components/site/JsonLd';
+import { SITE_ORIGIN } from '@/lib/metadata';
 import { archiveArticlePath, archiveArticles, archivePageCount, archivePagePath, archivePageSize } from '@/content/themed-playground-archive';
 import { archivePath, themePath } from '@/content/themed-playgrounds';
 
@@ -24,6 +26,13 @@ export function ArchiveFrame({ heading, intro, children }: { heading: string; in
 export function ArchiveIndex({ page }: { page: number }) {
   const rows = archiveArticles.slice((page - 1) * archivePageSize, page * archivePageSize);
   return <ArchiveFrame heading="Playground Article Archive" intro={'Browse '+archiveArticles.length+' translated archive entries on outdoor play, equipment and site planning.'}>
+    <JsonLd data={{
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: page === 1 ? 'Playground Article Archive' : 'Playground Article Archive, Page ' + page,
+      url: SITE_ORIGIN + archivePagePath(page),
+      inLanguage: 'en',
+    }} />
     <nav aria-label="Archive pages" className="mb-6 flex flex-wrap gap-2">
       {Array.from({ length: archivePageCount }, (_, i) => i + 1).map(n => (
         <Link href={archivePagePath(n)} key={n} aria-current={page === n ? 'page' : undefined} aria-label={'Page '+n}

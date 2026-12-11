@@ -258,7 +258,7 @@ export const catalogSourceDigests: Readonly<Record<string, string>> = {
   "src/components/site/JsonLd.tsx": "5b89ff5f781154cb3fa2544c0975f8e96f27fdff062589f563ea7c878944fab6",
   "src/components/site/LanguageSwitcher.tsx": "bd6bfbc32ac966a4ce8fdad05ca912c531f155bddd78b33be21695afe29122ab",
   "src/components/site/SocialIcon.tsx": "0a014eaff09e902e6a441d6f6b001f55d8c925a0a8e7af6fcb8da1561064b8bf",
-  "src/components/themed/ArchiveIndex.tsx": "ee17aab9ed98a075fb3a461db17b554ef5024ecf6ad381416b518c4220a096d0",
+  "src/components/themed/ArchiveIndex.tsx": "37a3338f4efbb8947f5616a91132b8628e2b14af89312e1c1ff38792e2f97189",
   "src/components/themed/PlaygroundWatermark.tsx": "7985370fce27db252232805d57b21d54939b18cdacbb99f68a84c834f39ce854",
   "src/components/themed/ThemedPlaygroundSection.tsx": "41627ca0186b9e572deb0578f89f3dd19b2ab91e6fa0e8d5624816b01aa5e554",
   "src/components/ui/Action.tsx": "7e6bd8b25baab8e4ea1e0cd646765596758258bea71b46fc0d0bc0ccae943fa4",
