@@ -1,3 +1,4 @@
+import { ropeBridgeGuide, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
 import { tubeSlideGuide, isTubeSlideGuidePublished } from '@/content/seo/tube-slide-guide';
 import { tippingBucketGuide, isTippingBucketGuidePublished } from '@/content/seo/tipping-bucket-guide';
 import { commercialPoolGuide, isCommercialPoolGuidePublished } from '@/content/seo/commercial-pool-guide';
@@ -47,6 +48,7 @@ export async function GET() {
     ...(isCommercialPoolGuidePublished() ? [`- [${commercialPoolGuide.title}](${root}${commercialPoolGuide.path}) — Commercial pool-slide procurement: intended-use evidence, model documents, site interfaces, facility review and operator handover. Shared-library concepts are illustrative.`, ''] : []),
     ...(isTippingBucketGuidePublished() ? [`- [${tippingBucketGuide.title}](${root}${tippingBucketGuide.path}) — Compare filling supply, water released per event, the receiving area, and operator handover for splash pad tipping buckets.`, ''] : []),
     ...(isTubeSlideGuidePublished() ? [`- [${tubeSlideGuide.title}](${root}${tubeSlideGuide.path}) — Compare the entry platform, enclosure inspection and exit layout of an outdoor playground tube slide.`, ''] : []),
+    ...(isRopeBridgeGuidePublished() ? [`- [${ropeBridgeGuide.title}](${root}${ropeBridgeGuide.path}) — Compare a rope crossing’s platform connections, span, movement and space below.`, ''] : []),
     '## Concept Collection',
     '',
     `- [Concept Collection](${root}/concept-collection) — AI-assisted visual studies. Not manufactured, engineering verified, approved for safety, confirmed for supply or available to order.`,

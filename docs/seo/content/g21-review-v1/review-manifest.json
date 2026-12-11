@@ -1,0 +1,78 @@
+{
+  "task": "AQ03-G21-20261211",
+  "version": "V1",
+  "status": "Awaiting Victor approval",
+  "replacesReview": "AQ03-G20-20261211",
+  "preview": "http://127.0.0.1:8848/buying-guides/playground-rope-bridges",
+  "canonical": "https://www.aquasee.art/buying-guides/playground-rope-bridges",
+  "base": "d6b46c360c03e8701c1f11e05bfde6a762181f0e",
+  "bodySHA256": "f759b94a055c31a348f89dc87ad37a02650820e249c009e667c0ad2e7e9a7c53",
+  "selfScore": 92,
+  "score": {
+    "strategy": 10,
+    "intent": 9,
+    "professionalDepth": 13,
+    "facts": 18,
+    "buyerUse": 14,
+    "seo": 10,
+    "geo": 5,
+    "english": 9,
+    "visual": 4
+  },
+  "decision": null,
+  "vetoes": [],
+  "artifacts": [
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\article.en.md",
+      "sha256": "f759b94a055c31a348f89dc87ad37a02650820e249c009e667c0ad2e7e9a7c53"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\assets.json",
+      "sha256": "a5d320f7fc2cd114951f0dcaab67727b24f7c81881598ac80b08f4df77647370"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\metadata.json",
+      "sha256": "dc47540fac4ff27b39a3f6536fb7896a391e4ed654f966dc6d76eee46ed5a3b4"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\research-and-outline.md",
+      "sha256": "2d3a7af4c10c3276e7be34f493cfc6a6c66b3a0ea793c76929942966790a60ac"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\Aria_asset_register.json",
+      "sha256": "3ea33421da334d057bdd7a42d7efb839086d0cae6401bfedc503c4d45c5fb3ac"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\live-intent-overlap.json",
+      "sha256": "2699197c044d0761f45db07bf3a50ec3985010f787e2ff6ed3fa82fa02ae4bed"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\visual-duplicate-check.json",
+      "sha256": "5520428391aa869c4a3caf0b230102df5248d66b29a9971108d605e0721d9116"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\captures\\checks.json",
+      "sha256": "4f5cc4a4d93b66d6fb3c4291ccf03b893cafff8012e97c2b1cf562d232132165"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\PROJECTS\\AQUASEE-2.1\\CONTENT-20261211-G21\\build-final.log",
+      "sha256": "96b960aefcff25fa07fba4064ede0d2f0315016757a1f88b75bc1c57e69fcb47"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g21-rope-bridges\\public\\images\\guides\\g21\\rope-bridge.webp",
+      "sha256": "2e98652360e374c3826fd2cc4e7128c6eea5b821540f04454fc6e6039b1db4dd"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g21-rope-bridges\\src\\app\\[locale]\\buying-guides\\playground-rope-bridges\\page.tsx",
+      "sha256": "fe0db67a4c7906c3b1efd745aaadd73d73701481b52f639a8abee719ab5c8cc9"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g21-rope-bridges\\src\\content\\seo\\rope-bridge-guide.ts",
+      "sha256": "e5cc49a3a9867acc1a5352efb8f519ee9815696dbc50ed766b678b806a2f10bd"
+    },
+    {
+      "path": "E:\\02_AQUASEE事业部\\AQ03_Nora_官网与SEO_GEO\\WORKTREES\\g21-rope-bridges\\src\\content\\catalog-source-digests.ts",
+      "sha256": "bf673c325356b6a3b0b1474c9095dced6b0c7261b087cbc5d11351d89231a257"
+    }
+  ]
+}

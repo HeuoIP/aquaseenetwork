@@ -1,0 +1,13 @@
+const guideImport = "import { ropeBridgeGuide, ropeBridgeAssets, ropeBridgeRelease, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';\n";
+const guideItem = "    ...(isRopeBridgeGuidePublished() ? [{ id: 'rope-bridge-guide', topic: 'Cool Playgrounds', kind: 'Buying Guide', guide: ropeBridgeGuide, cover: ropeBridgeAssets.comparison! }] as const : []),\n";
+const listStart = "  const visibleGuides = [\n";
+const previousDate = "const publishedAt = article.id === 'tube-slide-guide'";
+const nextDate = "const publishedAt = article.id === 'rope-bridge-guide' ? ropeBridgeRelease.publishedAt : article.id === 'tube-slide-guide'";
+
+export function addRopeBridgeHub(text) {
+  return guideImport + text.replace(listStart, listStart + guideItem).replace(previousDate, nextDate);
+}
+
+export function stripRopeBridgeHubAdditions(text) {
+  return text.replace(guideImport, '').replace(guideItem, '').replace(nextDate, previousDate);
+}
