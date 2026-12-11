@@ -3,6 +3,8 @@ import images from '@/content/themed-playground-images.json';
 
 export const themePath = '/collections/compact-water-parks';
 export const themeSlug = 'compact-water-parks';
+export const themeSeoTitle = 'Themed Playgrounds for Parks & Resorts | AQUASEE';
+export const themeDescription = 'Explore themed playground concepts for parks and resorts. Compare climbing routes, rope bridges and slides, and use buying guides to plan your project.';
 export const archivePath = themePath + '/articles';
 export const themeHero = images['bamboo-tower-playground'];
 export const themeHomeDetail = images['forest-climbing-court'];

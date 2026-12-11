@@ -2,6 +2,7 @@
 
 import { HeroShell } from '@/components/site/HeroShell';
 import { ActionLink } from '@/components/ui/Action';
+import Link from 'next/link';
 import type { HomeContent, UiStrings } from '@/content/types';
 import type { Locale } from '@/lib/locale';
 
@@ -47,6 +48,14 @@ export function Hero({ copy, ui, locale }: { copy: HomeContent['hero']; ui: UiSt
               {copy.ctaSecondary}
             </ActionLink>
           </div>
+          {locale === 'en' && (
+            <Link
+              href="/collections/compact-water-parks"
+              className="mt-5 inline-block text-sm font-medium text-on-dark-strong underline decoration-aqua underline-offset-4 hover:text-aqua"
+            >
+              Explore Themed Playgrounds →
+            </Link>
+          )}
         </div>
       </div>
 

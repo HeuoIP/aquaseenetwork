@@ -7,12 +7,13 @@ import { archivePath, themeGallery, themeHero, themePath } from '@/content/theme
 import { slideGuide, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
 import { climbingGuide, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
 import { mistingGuide, isMistingGuidePublished } from '@/content/seo/misting-guide';
+import { ropeBridgeGuide, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
 import { SITE_ORIGIN } from '@/lib/metadata';
 
 const copy = {
   en: {
-    title: 'Themed Adventure Playgrounds',
-    intro: 'Build an outdoor playground around a story children can explore. Climb a tower, cross a rope bridge, slide back to the ground or discover a quieter route through the landscape.',
+    title: 'Custom Outdoor Themed Playgrounds',
+    intro: 'Explore outdoor playground concepts built around a story, with climbing routes, rope bridges and slides. Use our concept gallery and buying guides to shape a brief for your park, resort or family venue.',
     gallery: 'Playground themes',
     planning: 'What to agree before designing',
     points: ['The story, intended ages and the places children can enter, cross and leave.',
@@ -30,10 +31,34 @@ export function ThemedPlaygroundSection() {
   const hero = themeHero;
   const url = SITE_ORIGIN + themePath;
   const guides = [
+    { visible: isRopeBridgeGuidePublished(), href: ropeBridgeGuide.path, label: 'Commercial playground rope bridges' },
     { visible: isSlideGuidePublished(), href: slideGuide.path, label: 'Stainless steel playground slides' },
     { visible: isClimbingGuidePublished(), href: climbingGuide.path, label: 'Playground climbing nets' },
     { visible: isMistingGuidePublished(), href: mistingGuide.path, label: 'Misting playground planning' },
   ].filter(guide => guide.visible);
+  const planningExamples = [
+    {
+      title: 'Bamboo Tower with a rope crossing',
+      brief: 'For a park or resort with a central tower, mark both landing platforms and the route children can take if they skip the suspended crossing.',
+      href: ropeBridgeGuide.path,
+      label: 'Compare deck-to-deck rope bridges',
+      visible: isRopeBridgeGuidePublished(),
+    },
+    {
+      title: 'Timber Ship with a climbing and slide route',
+      brief: 'For a waterfront or family venue, map the route from the climbing entry to the slide runout and check where waiting children and caregivers will stand.',
+      href: slideGuide.path,
+      label: 'Review outdoor slide interfaces',
+      visible: isSlideGuidePublished(),
+    },
+    {
+      title: 'Forest Climbing Court',
+      brief: 'For a landscaped park, show how the rope approach and low play elements fit the ground levels, trees and caregiver sightlines.',
+      href: climbingGuide.path,
+      label: 'Plan playground climbing nets',
+      visible: isClimbingGuidePublished(),
+    },
+  ];
   return <>
     <JsonLd data={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: t.title, description: t.intro, url, inLanguage: 'en' }} />
     <section className="bg-ink pt-[4.5rem] text-paper">
@@ -106,6 +131,15 @@ export function ThemedPlaygroundSection() {
           <ol className="mt-5 list-decimal space-y-3 pl-5 leading-relaxed text-body">
             {t.points.map(point => <li key={point}>{point}</li>)}
           </ol>
+          <ul className="mt-8 divide-y divide-line border-y border-line" aria-label="Planning examples from the concept gallery">
+            {planningExamples.map(example => (
+              <li className="space-y-2 py-4 text-sm leading-relaxed text-body" key={example.title}>
+                <h3 className="font-semibold text-ink">{example.title}</h3>
+                <p>{example.brief}</p>
+                {example.visible && <Link className="font-medium text-accent underline underline-offset-4" href={example.href}>{example.label} →</Link>}
+              </li>
+            ))}
+          </ul>
         </div>
         <div className="border-l-2 border-accent bg-paper p-6">
           <h2 className="text-2xl text-ink">{t.library}</h2>
