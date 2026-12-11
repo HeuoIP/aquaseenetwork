@@ -1,0 +1,26 @@
+[
+  [
+    "ropeBridgeAssets as assets, type RopeBridgeAsset }",
+    "ropeBridgeAssets as assets, ropeBridgeRelease, isRopeBridgeGuidePublished, type RopeBridgeAsset }"
+  ],
+  [
+    "languages: {}",
+    "languages: isRopeBridgeGuidePublished() ? { en: url, 'x-default': url } : {}"
+  ],
+  [
+    "robots: { index: false, follow: true }",
+    "robots: { index: isRopeBridgeGuidePublished(), follow: true }"
+  ],
+  [
+    "openGraph: { type: 'article', url,",
+    "openGraph: { type: 'article', publishedTime: ropeBridgeRelease.publishedAt, url,"
+  ],
+  [
+    "citation: guide.citations }",
+    "citation: guide.citations, datePublished: ropeBridgeRelease.publishedAt, dateModified: ropeBridgeRelease.publishedAt }"
+  ],
+  [
+    "<p className=\"mt-5 text-sm text-aqua\" data-review-status>Review draft V1</p>",
+    "<p className=\"mt-5 text-sm text-aqua\"><time dateTime={ropeBridgeRelease.publishedAt}>Published {new Date(ropeBridgeRelease.publishedAt).toLocaleDateString(\"en-GB\", { day: \"numeric\", month: \"long\", year: \"numeric\", timeZone: \"Asia/Shanghai\" })}</time></p>"
+  ]
+]

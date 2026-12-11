@@ -1,3 +1,4 @@
+import { stripRopeBridgeHubAdditions } from './rope-bridge-hub-release-transform.mjs';
 const guideImport = "import { tubeSlideGuide, tubeSlideAssets, tubeSlideRelease, isTubeSlideGuidePublished } from '@/content/seo/tube-slide-guide';\n";
 const guideItem = "    ...(isTubeSlideGuidePublished() ? [{ id: 'tube-slide-guide', topic: 'Cool Playgrounds', kind: 'Buying Guide', guide: tubeSlideGuide, cover: tubeSlideAssets.comparison! }] as const : []),\n";
 const listStart = "  const visibleGuides = [\n";
@@ -9,5 +10,5 @@ export function addTubeSlideHub(text) {
 }
 
 export function stripTubeSlideHubAdditions(text) {
-  return text.replace(guideImport, '').replace(guideItem, '').replace(nextDate, previousDate);
+  return stripRopeBridgeHubAdditions(text).replace(guideImport, '').replace(guideItem, '').replace(nextDate, previousDate);
 }

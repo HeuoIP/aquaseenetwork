@@ -1,0 +1,18 @@
+{
+  "task": "AQ03-G21-20261211",
+  "version": "V1",
+  "approvedBy": "Victor",
+  "authorizationText": "好，发布",
+  "approvalRecordedAt": "2026-12-11T09:25:18+08:00",
+  "publishedAt": "2026-12-11T09:25:18+08:00",
+  "approvalContext": "Victor directly approved the completed G21 V1 playground rope bridge preview in the same chat.",
+  "sourceSha256": "f759b94a055c31a348f89dc87ad37a02650820e249c009e667c0ad2e7e9a7c53",
+  "assetsSha256": "a5d320f7fc2cd114951f0dcaab67727b24f7c81881598ac80b08f4df77647370",
+  "reviewPackageDigest": "a340d0d6f4bd9d086676fd6c925e55507f40af754a718e3e979429f3439a7bb8",
+  "reviewPageSha256": "fe0db67a4c7906c3b1efd745aaadd73d73701481b52f639a8abee719ab5c8cc9",
+  "previousHubSha256": "c130d9dc09341c9578a23b96e9c1c26e9217621bbd785e41c5840df7e9785c52",
+  "archivePath": "docs/seo/content/g21-review-v1",
+  "decisionRef": "docs/seo/g21-release-decision.md",
+  "previousCommit": "d6b46c360c03e8701c1f11e05bfde6a762181f0e",
+  "previousWorkerVersion": "afa24f75-9f30-402c-a4be-5103239fba25"
+}

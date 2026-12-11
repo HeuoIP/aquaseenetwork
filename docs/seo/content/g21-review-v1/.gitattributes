@@ -1,0 +1,6 @@
+# Keep audit files byte-for-byte identical to the approved review.
+article.en.md -text -diff
+page.review.tsx.txt -text -diff
+review-manifest.json -text -diff
+assets.json -text -diff
+metadata.json -text -diff

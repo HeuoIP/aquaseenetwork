@@ -1,3 +1,4 @@
+import { ropeBridgeGuide, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
 import { tubeSlideGuide, isTubeSlideGuidePublished } from '@/content/seo/tube-slide-guide';
 import { tippingBucketGuide, isTippingBucketGuidePublished } from '@/content/seo/tipping-bucket-guide';
 import { commercialPoolGuide, isCommercialPoolGuidePublished } from '@/content/seo/commercial-pool-guide';
@@ -37,6 +38,7 @@ export const SITE_ORIGIN = 'https://www.aquasee.art';
  */
 export function pathExistsIn(dict: Dictionary, path: string): boolean {
   if (path === '/buying-guides') return dict.locale === 'en' && (buyingGuides.some(isBuyingGuidePublished) || isCostGuidePublished() || isSplashGuidePublished() || isShadeGuidePublished());
+  if (path === ropeBridgeGuide.path) return dict.locale === 'en' && isRopeBridgeGuidePublished();
   if (path === tubeSlideGuide.path) return dict.locale === 'en' && isTubeSlideGuidePublished();
   if (path === tippingBucketGuide.path) return dict.locale === 'en' && isTippingBucketGuidePublished();
   if (path === commercialPoolGuide.path) return dict.locale === 'en' && isCommercialPoolGuidePublished();
@@ -145,6 +147,7 @@ export async function localeAvailability(): Promise<Record<string, string[]>> {
  */
 export async function languageAlternates(path: string): Promise<Record<string, string>> {
   if (path === '/buying-guides' || path.startsWith('/buying-guides/')) {
+    if (path === ropeBridgeGuide.path) return isRopeBridgeGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === tubeSlideGuide.path) return isTubeSlideGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === tippingBucketGuide.path) return isTippingBucketGuidePublished() ? { en: path, 'x-default': path } : {};
     if (path === commercialPoolGuide.path) return isCommercialPoolGuidePublished() ? { en: path, 'x-default': path } : {};

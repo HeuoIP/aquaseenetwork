@@ -1,0 +1,26 @@
+{
+  "comparison": {
+    "src": "/images/guides/g21/rope-bridge.webp",
+    "width": 1672,
+    "height": 941,
+    "alt": "Concept view of a woven rope bridge linking two raised timber play decks, with side nets and hand ropes.",
+    "caption": "A suspended rope crossing joins two raised platforms. Review both connection details, bridge movement and space below on the project drawings.",
+    "disclosure": "AI-generated concept rendering.",
+    "textEquivalent": "Show both platform levels and attachment positions on one drawing. Distinguish the walking net, side protection and handholds in the offer. Review movement, end connections and space below for the actual assembly.",
+    "sha256": "2e98652360e374c3826fd2cc4e7128c6eea5b821540f04454fc6e6039b1db4dd",
+    "checkpoints": [
+      {
+        "label": "Both platform connections",
+        "detail": "Show both platform levels and attachment positions on one drawing."
+      },
+      {
+        "label": "The crossing",
+        "detail": "Distinguish the walking net, side protection and handholds in the offer."
+      },
+      {
+        "label": "Space below",
+        "detail": "Review movement, end connections and space below for the actual assembly."
+      }
+    ]
+  }
+}
