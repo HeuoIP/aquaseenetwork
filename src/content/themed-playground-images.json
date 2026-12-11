@@ -1,0 +1,383 @@
+{
+  "bamboo-tower-playground": {
+    "src": "/images/themed-playgrounds/bamboo-tower-playground.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Bamboo Tower",
+    "altEn": "Woven bamboo-style play tower and elevated bridge in a garden.",
+    "captionEn": "An elevated bridge connects a woven tower to smaller climbing structures.",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "timber-ship-playground": {
+    "src": "/images/themed-playgrounds/timber-ship-playground.webp",
+    "width": 1280,
+    "height": 720,
+    "title": "Timber Ship",
+    "altEn": "Timber ship playground with three climbing masts, an elevated deck and slides.",
+    "captionEn": "A ship-shaped playground with rope routes, raised decks and slides.",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "conch-shell-playground": {
+    "src": "/images/themed-playgrounds/conch-shell-playground.webp",
+    "width": 1280,
+    "height": 723,
+    "title": "Conch Shell",
+    "altEn": "Shell-shaped play tower with orange tube slides above a blue courtyard.",
+    "captionEn": "A sculptural conch anchors the play area, with bright slides and a circular floor pattern.",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "forest-climbing-court": {
+    "src": "/images/themed-playgrounds/forest-climbing-court.webp",
+    "width": 1280,
+    "height": 720,
+    "title": "Forest Climbing Court",
+    "altEn": "Angular climbing structure, rope approach and insect-shaped play mounds in a landscaped court.",
+    "captionEn": "A rope approach leads to an elevated deck beside low play features.",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "crescent-garden-playground": {
+    "src": "/images/themed-playgrounds/crescent-garden-playground.webp",
+    "width": 1280,
+    "height": 720,
+    "title": "Crescent Garden",
+    "altEn": "A crescent-moon playground at the center of circular blue play zones and flowering trees.",
+    "captionEn": "A crescent form gives the garden a focal point and ties the separate play zones together.",
+    "disclosure": "Catalogue archive · design visualization",
+    "trimTopInGallery": true
+  },
+  "lantern-grove-playground": {
+    "src": "/images/themed-playgrounds/lantern-grove-playground.webp",
+    "width": 1280,
+    "height": 720,
+    "title": "Lantern Grove",
+    "altEn": "Timber play pavilion with a shaded roof, slide and misting area to one side.",
+    "captionEn": "Misting sits beside the shaded timber play route.",
+    "disclosure": "AQUASEE catalogue · AI-assisted concept design"
+  },
+  "canyon-commons-playground": {
+    "src": "/images/themed-playgrounds/canyon-commons-playground.webp",
+    "width": 1280,
+    "height": 720,
+    "title": "Canyon Commons",
+    "altEn": "Terracotta canyon-inspired climbing structures with a slide and shade sails nearby.",
+    "captionEn": "Rock-inspired forms create several short climbing routes and a shaded rest area.",
+    "disclosure": "AQUASEE catalogue · AI-assisted concept design"
+  },
+  "heuo-17-559": {
+    "src": "/images/themed-playgrounds/heuo-17-559.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Garden climbing and swinging area",
+    "altEn": "Garden climbing and swinging area",
+    "captionEn": "Garden climbing and swinging area",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-17-560": {
+    "src": "/images/themed-playgrounds/heuo-17-560.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Timber balance and climbing route",
+    "altEn": "Timber balance and climbing route",
+    "captionEn": "Timber balance and climbing route",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-19-578": {
+    "src": "/images/themed-playgrounds/heuo-19-578.webp",
+    "width": 1024,
+    "height": 574,
+    "title": "Shell-shaped playground concept",
+    "altEn": "Shell-shaped playground concept",
+    "captionEn": "Shell-shaped playground concept",
+    "disclosure": "Catalogue archive · concept drawing"
+  },
+  "heuo-19-580": {
+    "src": "/images/themed-playgrounds/heuo-19-580.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Low green play mounds and shell structure",
+    "altEn": "Low green play mounds and shell structure",
+    "captionEn": "Low green play mounds and shell structure",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-19-581": {
+    "src": "/images/themed-playgrounds/heuo-19-581.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Woven shell climbing dome",
+    "altEn": "Woven shell climbing dome",
+    "captionEn": "Woven shell climbing dome",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-19-582": {
+    "src": "/images/themed-playgrounds/heuo-19-582.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Shell canopy with short slides",
+    "altEn": "Shell canopy with short slides",
+    "captionEn": "Shell canopy with short slides",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-19-583": {
+    "src": "/images/themed-playgrounds/heuo-19-583.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Inside the woven climbing structure",
+    "altEn": "Inside the woven climbing structure",
+    "captionEn": "Inside the woven climbing structure",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-21-477": {
+    "src": "/images/themed-playgrounds/heuo-21-477.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Cloud and rabbit play zone",
+    "altEn": "Cloud and rabbit play zone",
+    "captionEn": "Cloud and rabbit play zone",
+    "disclosure": "Catalogue archive · design visualization",
+    "trimTopInGallery": true
+  },
+  "heuo-21-481": {
+    "src": "/images/themed-playgrounds/heuo-21-481.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Aerial view of both garden play zones",
+    "altEn": "Aerial view of both garden play zones",
+    "captionEn": "Aerial view of both garden play zones",
+    "disclosure": "Catalogue archive · design visualization",
+    "trimTopInGallery": true
+  },
+  "heuo-23-503": {
+    "src": "/images/themed-playgrounds/heuo-23-503.webp",
+    "width": 1024,
+    "height": 506,
+    "title": "Cloud-themed waterfront buildings",
+    "altEn": "Cloud-themed waterfront buildings",
+    "captionEn": "Cloud-themed waterfront buildings",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-23-504": {
+    "src": "/images/themed-playgrounds/heuo-23-504.webp",
+    "width": 1024,
+    "height": 516,
+    "title": "Colourful playhouse facades",
+    "altEn": "Colourful playhouse facades",
+    "captionEn": "Colourful playhouse facades",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-23-505": {
+    "src": "/images/themed-playgrounds/heuo-23-505.webp",
+    "width": 1024,
+    "height": 574,
+    "title": "Seaside play forms and walking route",
+    "altEn": "Seaside play forms and walking route",
+    "captionEn": "Seaside play forms and walking route",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-23-506": {
+    "src": "/images/themed-playgrounds/heuo-23-506.webp",
+    "width": 1024,
+    "height": 573,
+    "title": "Cloud swings overlooking the shore",
+    "altEn": "Cloud swings overlooking the shore",
+    "captionEn": "Cloud swings overlooking the shore",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-23-508": {
+    "src": "/images/themed-playgrounds/heuo-23-508.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Cloud canopies and water curtains",
+    "altEn": "Cloud canopies and water curtains",
+    "captionEn": "Cloud canopies and water curtains",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-23-509": {
+    "src": "/images/themed-playgrounds/heuo-23-509.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Waterfront park from the walking route",
+    "altEn": "Waterfront park from the walking route",
+    "captionEn": "Waterfront park from the walking route",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-23-510": {
+    "src": "/images/themed-playgrounds/heuo-23-510.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Cloud canopy and play lawn",
+    "altEn": "Cloud canopy and play lawn",
+    "captionEn": "Cloud canopy and play lawn",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-24-515": {
+    "src": "/images/themed-playgrounds/heuo-24-515.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Aerial view of timber play structures",
+    "altEn": "Aerial view of timber play structures",
+    "captionEn": "Aerial view of timber play structures",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-24-516": {
+    "src": "/images/themed-playgrounds/heuo-24-516.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Timber climbing courtyard approach",
+    "altEn": "Timber climbing courtyard approach",
+    "captionEn": "Timber climbing courtyard approach",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-24-517": {
+    "src": "/images/themed-playgrounds/heuo-24-517.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Landscape mounds and ground-level route",
+    "altEn": "Landscape mounds and ground-level route",
+    "captionEn": "Landscape mounds and ground-level route",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-24-518": {
+    "src": "/images/themed-playgrounds/heuo-24-518.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Shaded sand play clearing",
+    "altEn": "Shaded sand play clearing",
+    "captionEn": "Shaded sand play clearing",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-24-519": {
+    "src": "/images/themed-playgrounds/heuo-24-519.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Tube slide among timber posts",
+    "altEn": "Tube slide among timber posts",
+    "captionEn": "Tube slide among timber posts",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-24-520": {
+    "src": "/images/themed-playgrounds/heuo-24-520.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Timber stepping and climbing features",
+    "altEn": "Timber stepping and climbing features",
+    "captionEn": "Timber stepping and climbing features",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-24-522": {
+    "src": "/images/themed-playgrounds/heuo-24-522.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Full play area beside the path",
+    "altEn": "Full play area beside the path",
+    "captionEn": "Full play area beside the path",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-24-523": {
+    "src": "/images/themed-playgrounds/heuo-24-523.webp",
+    "width": 1024,
+    "height": 577,
+    "title": "Timber playground layout sketch",
+    "altEn": "Timber playground layout sketch",
+    "captionEn": "Timber playground layout sketch",
+    "disclosure": "Catalogue archive · concept drawing"
+  },
+  "heuo-26-413": {
+    "src": "/images/themed-playgrounds/heuo-26-413.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Climbing nets and garden swings",
+    "altEn": "Climbing nets and garden swings",
+    "captionEn": "Climbing nets and garden swings",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-26-414": {
+    "src": "/images/themed-playgrounds/heuo-26-414.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Open lawn and play structures",
+    "altEn": "Open lawn and play structures",
+    "captionEn": "Open lawn and play structures",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-26-415": {
+    "src": "/images/themed-playgrounds/heuo-26-415.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Farm-themed play village and tractor",
+    "altEn": "Farm-themed play village and tractor",
+    "captionEn": "Farm-themed play village and tractor",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-26-416": {
+    "src": "/images/themed-playgrounds/heuo-26-416.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Inside the timber play structure",
+    "altEn": "Inside the timber play structure",
+    "captionEn": "Inside the timber play structure",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-26-417": {
+    "src": "/images/themed-playgrounds/heuo-26-417.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Oversized clock landmark",
+    "altEn": "Oversized clock landmark",
+    "captionEn": "Oversized clock landmark",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-26-419": {
+    "src": "/images/themed-playgrounds/heuo-26-419.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Farm-themed playground concept sketch",
+    "altEn": "Farm-themed playground concept sketch",
+    "captionEn": "Farm-themed playground concept sketch",
+    "disclosure": "Catalogue archive · concept drawing"
+  },
+  "heuo-27-423": {
+    "src": "/images/themed-playgrounds/heuo-27-423.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Connected timber towers, concept drawing",
+    "altEn": "Connected timber towers, concept drawing",
+    "captionEn": "Connected timber towers, concept drawing",
+    "disclosure": "Catalogue archive · concept drawing"
+  },
+  "heuo-27-424": {
+    "src": "/images/themed-playgrounds/heuo-27-424.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Elevated towers among trees",
+    "altEn": "Elevated towers among trees",
+    "captionEn": "Elevated towers among trees",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-27-425": {
+    "src": "/images/themed-playgrounds/heuo-27-425.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Suspended bridge between towers",
+    "altEn": "Suspended bridge between towers",
+    "captionEn": "Suspended bridge between towers",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-27-426": {
+    "src": "/images/themed-playgrounds/heuo-27-426.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Climbing nets beneath the decks",
+    "altEn": "Climbing nets beneath the decks",
+    "captionEn": "Climbing nets beneath the decks",
+    "disclosure": "Catalogue archive · design visualization"
+  },
+  "heuo-27-430": {
+    "src": "/images/themed-playgrounds/heuo-27-430.webp",
+    "width": 1024,
+    "height": 576,
+    "title": "Aerial view of the tea garden play route",
+    "altEn": "Aerial view of the tea garden play route",
+    "captionEn": "Aerial view of the tea garden play route",
+    "disclosure": "Catalogue archive · design visualization"
+  }
+}

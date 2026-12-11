@@ -34,6 +34,7 @@ export function localesForPath(
   // subset of languages (currently the English-first product catalogue and
   // the localized insight library). Standing pages remain available in all
   // published locales.
+  if (path === '/collections/compact-water-parks/articles' || path.startsWith('/collections/compact-water-parks/articles/')) return ['en'];
   if (!(path in availability)) {
     // A product path absent from the server map is unpublished, never a
     // standing page with four language editions.

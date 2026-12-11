@@ -396,7 +396,7 @@ export type HomeContent = {
     /**
      * A short sequence of pictures of the work, in the order it happens.
      */
-    strip?: { src: string; alt: string; kind: 'work' | 'illustration' }[];
+    strip?: { src: string; alt: string; kind: 'work' | 'illustration'; disclosure?: string; playgroundWatermark?: boolean }[];
   };
   process: { eyebrow: string; title: string; lede: string; note: string };
   collaboration: { eyebrow: string; title: string; lede: string; audiencesLabel: string };
@@ -437,7 +437,8 @@ export type UiStrings = {
     capabilities: string;
     contact: string;
     contactPage: string;
-    weWorkWith: string;    rights: string;
+    weWorkWith: string;
+    rights: string;
     imageryNote: string;
     machineSummary: string;
     startProject: string;

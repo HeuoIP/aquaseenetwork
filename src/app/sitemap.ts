@@ -10,6 +10,7 @@ import { playgroundShadeGuide, playgroundShadeAssets, playgroundShadeRelease, is
 import { slideGuide, slideAssets, slideRelease, isSlideGuidePublished } from '@/content/seo/stainless-slide-guide';
 import { climbingGuide, climbingAssets, climbingRelease, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
 import { mistingGuide, mistingRelease, isMistingGuidePublished } from '@/content/seo/misting-guide';
+import { archiveArticlePath, archiveArticles, archivePageCount, archivePagePath, englishArchiveAlternates, originalArchiveEntry } from '@/content/themed-playground-archive';
 import type { MetadataRoute } from 'next';
 import { getDictionary } from '@/lib/dictionary';
 import { PUBLISHED_LOCALES, localePath, type Locale } from '@/lib/locale';
@@ -184,6 +185,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       }
     }
 
+  }
+
+  const archiveRoutes = [
+    ...Array.from({ length: archivePageCount }, (_, index) => archivePagePath(index + 1)),
+    ...archiveArticles.filter(article => !originalArchiveEntry(article.id)).map(article => archiveArticlePath(article.id)),
+  ];
+  for (const path of archiveRoutes) {
+    const url = base + path;
+    entries.push({ url, alternates: { languages: englishArchiveAlternates(url) } });
   }
 
   return entries;

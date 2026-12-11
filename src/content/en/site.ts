@@ -37,7 +37,7 @@ export const site: SiteConfig = {
   nav: [
     { href: '/collections/pool-slides', label: 'Pool Slides' },
     { href: '/collections/pool-shade', label: 'Outdoor Shade' },
-    { href: '/collections/compact-water-parks', label: 'Water Parks' },
+    { href: '/collections/compact-water-parks', label: 'Themed Playgrounds' },
     { href: '/collections/splash-play-facilities', label: 'Splash Play' },
     { href: '/concept-collection', label: 'Concepts' },
     { href: '/about', label: 'About' },
