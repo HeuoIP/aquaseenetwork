@@ -1,7 +1,10 @@
 import records from '@/content/heuo-archives.json';
+import { brandedPlaygroundBrief } from '@/content/branded-playground-brief';
 import { archivePath } from '@/content/themed-playgrounds';
 
-export const archiveArticles = records;
+export const archiveArticles = records.map(record => record.id === brandedPlaygroundBrief.id
+  ? { ...record, title: brandedPlaygroundBrief.title }
+  : record);
 export const archivePageSize = 40;
 export const archivePageCount = Math.ceil(archiveArticles.length / archivePageSize);
 
