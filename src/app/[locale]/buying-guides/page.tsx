@@ -1,3 +1,4 @@
+import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';
 import { ropeBridgeGuide, ropeBridgeAssets, ropeBridgeRelease, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
 import { tubeSlideGuide, tubeSlideAssets, tubeSlideRelease, isTubeSlideGuidePublished } from '@/content/seo/tube-slide-guide';
 import { tippingBucketGuide, tippingBucketAssets, tippingBucketRelease, isTippingBucketGuidePublished } from '@/content/seo/tipping-bucket-guide';
@@ -110,6 +111,9 @@ export default async function BuyingGuidesPage({ params }: PageProps<'/[locale]/
         <div><p className="font-mono text-xs uppercase tracking-[0.2em] text-accent">{topic}</p><h2 className="mt-3 text-title">Buying Guides</h2></div>
         {!anyPublished && <p className="max-w-md text-sm leading-relaxed text-body">This guide is in editorial review. More topics will appear only after their content is approved.</p>}
       </div>
+      {topic === 'Cool Playgrounds' && (
+      <p className="mb-6"><Link className="text-accent underline underline-offset-4" href={climbingWallRoute}>Playground Climbing Walls: Buyer’s Guide</Link></p>
+      )}
       <div className="grid max-w-4xl gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         {visibleGuides.filter((article) => article.topic === topic).map((article) => {
           const publishedAt = article.id === 'rope-bridge-guide' ? ropeBridgeRelease.publishedAt : article.id === 'tube-slide-guide' ? tubeSlideRelease.publishedAt : article.id === 'tipping-bucket-guide' ? tippingBucketRelease.publishedAt : article.id === 'commercial-pool-guide' ? commercialPoolRelease.publishedAt : article.id === 'arch-guide' ? archRelease.publishedAt : article.id === 'campground-guide' ? campgroundRelease.publishedAt : article.id === 'school-guide' ? schoolRelease.publishedAt : article.id === 'hotel-resort-guide' ? hotelRelease.publishedAt : article.id === 'playground-shade-guide' ? playgroundShadeRelease.publishedAt : article.id === 'stainless-slide-guide' ? slideRelease.publishedAt : article.id === 'climbing-guide' ? climbingRelease.publishedAt : article.id === 'misting-guide' ? mistingRelease.publishedAt : article.id === 'pool-slide-cost-v21' ? costGuidePublishedAt() : article.id === 'splash-guide' ? splashGuideRelease.publishedAt : article.id === 'shade-guide' ? shadeGuideRelease.publishedAt : guidePublishedAt(article);

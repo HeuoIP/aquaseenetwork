@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {addRopeBridgeHub} from './rope-bridge-hub-release-transform.mjs';
+import {addRopeBridgeHub,stripClimbingWallHubAddition} from './rope-bridge-hub-release-transform.mjs';
 const read=p=>readFileSync(p,'utf8'), hash=b=>createHash('sha256').update(b).digest('hex');
 const source=read('src/content/seo/rope-bridge-guide.ts');
 const extract=n=>JSON.parse(source.match(new RegExp(`export const ${n} = (\\{[\\s\\S]*?\\}) as const;`))[1]);
@@ -26,7 +26,7 @@ assert.ok(expected.includes('robots: { index: isRopeBridgeGuidePublished(), foll
 assert.ok(expected.includes('datePublished: ropeBridgeRelease.publishedAt'));
 assert.ok(!expected.includes('data-review-status'));
 const before=read(`${archive}/hub.before.tsx.txt`);assert.equal(hash(before),release.previousHubSha256);
-assert.equal(read('src/app/[locale]/buying-guides/page.tsx'),addRopeBridgeHub(before));
+assert.equal(stripClimbingWallHubAddition(read('src/app/[locale]/buying-guides/page.tsx')),addRopeBridgeHub(before));
 assert.ok(read(release.decisionRef).includes(release.reviewPackageDigest));assert.ok(Number.isFinite(Date.parse(release.publishedAt)));
 assert.ok(source.includes('ropeBridgeRelease.sourceSha256 === ropeBridgeGuide.sourceSha256'));
 for(const path of ['src/app/sitemap.ts','src/lib/metadata.ts','src/app/llms.txt/route.ts','src/app/llms-full.txt/route.ts'])assert.ok(read(path).includes('isRopeBridgeGuidePublished()'),path);
