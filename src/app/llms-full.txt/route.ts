@@ -1,3 +1,4 @@
+import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';
 import { ropeBridgeGuide, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
 import { tubeSlideGuide, isTubeSlideGuidePublished } from '@/content/seo/tube-slide-guide';
 import { tippingBucketGuide, isTippingBucketGuidePublished } from '@/content/seo/tipping-bucket-guide';
@@ -57,6 +58,7 @@ export async function GET() {
   if (isCommercialPoolGuidePublished()) lines.push('## Buying guide: commercial pool slides', '', `URL: ${root}${commercialPoolGuide.path}`, '', 'Review intended use and the exact model documents before accepting a commercial pool-slide proposal. Allocate site, facility, accessibility and operator handover reviews separately; compare a common quotation scope and record configuration changes. Poolside and finish concepts do not establish a commercially approved product, installation, material grade or available AQUASEE SKU.', '');
   if (isTippingBucketGuidePublished()) lines.push('## Buying guide: splash pad tipping buckets', '', `URL: ${root}${tippingBucketGuide.path}`, '', 'Request the filling supply conditions, the water released per event, and the receiving area as separate data fields for the exact model. Review cycle and site coordination evidence, maintenance access, and spare parts before approving the proposal.', '');
   if (isTubeSlideGuidePublished()) lines.push('## Buying guide: outdoor playground tube slides', '', `URL: ${root}${tubeSlideGuide.path}`, '', 'Request the exact configuration and coordinated layout for the platform connection, enclosed route, and exit. Review how staff supervise and inspect the enclosed run, and coordinate exit and circulation requirements.', '');
+  lines.push('## Buying guide: playground climbing walls', '', `URL: ${root}${climbingWallRoute}`, '', 'Compare low traverse and deck-access routes, drawing interfaces and handover scope.', '');
   if (isRopeBridgeGuidePublished()) lines.push('## Buying guide: commercial playground rope bridges', '', `URL: ${root}${ropeBridgeGuide.path}`, '', 'Request one coordinated plan and section for both platforms, the connection details, bridge movement and space below. Confirm the scope and handover checks for the quoted assembly.', '');
   lines.push('## Concept Collection', '',
     `URL: ${root}/concept-collection`, '',

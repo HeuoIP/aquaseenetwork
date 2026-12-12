@@ -9,5 +9,9 @@ export function addRopeBridgeHub(text) {
 }
 
 export function stripRopeBridgeHubAdditions(text) {
-  return text.replace(guideImport, '').replace(guideItem, '').replace(nextDate, previousDate);
+  return stripClimbingWallHubAddition(text).replace(guideImport, '').replace(guideItem, '').replace(nextDate, previousDate);
+}
+
+export function stripClimbingWallHubAddition(text) {
+  return text.replace("import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';\n", '').replace("      {topic === 'Cool Playgrounds' && (\n      <p className=\"mb-6\"><Link className=\"text-accent underline underline-offset-4\" href={climbingWallRoute}>Playground Climbing Walls: Buyer’s Guide</Link></p>\n      )}\n", '');
 }
