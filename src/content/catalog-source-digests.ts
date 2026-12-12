@@ -191,7 +191,7 @@ export const catalogSourceDigests: Readonly<Record<string, string>> = {
   "src/app/[locale]/buying-guides/misting-playground-planning/page.tsx": "aed13c31490c47da2dd5402dbe9e8167b03ae4062a283c104687f2d1a8e4a903",
   "src/app/[locale]/buying-guides/page.tsx": "1901ad088a39c26016bcfcc62be7dc10d3824fcdc164b11dc8298fb8efade8e5",
   "src/app/[locale]/buying-guides/playground-climbing-nets/page.tsx": "ec96ec2fd81be0a2ca16366c1e7913c3ac30dc46248bcd7c417f58774f802fe6",
-  "src/app/[locale]/buying-guides/playground-climbing-walls/page.tsx": "819ff8eb64e523433eb4734729b45e58fbfda961685e29fb44bf85dfb5eb74df",
+  "src/app/[locale]/buying-guides/playground-climbing-walls/page.tsx": "e70aa192698faee286707ceee67f9546a91c32c95e1251cc4f6e6c018c3a8232",
   "src/app/[locale]/buying-guides/playground-rope-bridges/layout.tsx": "41f9e0d2b2d8fb924c2722cb6e74aac3b3814eb42d2ef2fdf1fdf1b51915fd54",
   "src/app/[locale]/buying-guides/playground-rope-bridges/page.tsx": "8ebaf982b73587bac818d7642107e7aae3aefb3091bdbfc659c04c855ec9e3d1",
   "src/app/[locale]/buying-guides/playground-shade-planning/page.tsx": "f7d4a258c011e740dc20c02ef8b19218de3d089161989509caf349b6629505cf",

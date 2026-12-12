@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical: url, languages: { en: url, 'x-default': url } },
   robots: { index: true, follow: true },
-  openGraph: { type: 'article', url, title, description, publishedTime: climbingWallPublishedAt, images: [images[0]] },
+  openGraph: { type: 'article', url, title, description, publishedTime: climbingWallPublishedAt, images: [{ url: images[0].src, width: images[0].width, height: images[0].height, alt: images[0].alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [images[0].src] },
 };
 
