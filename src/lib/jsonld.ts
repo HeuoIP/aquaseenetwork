@@ -189,7 +189,7 @@ export function breadcrumbLd(items: { name: string; url: string }[]): Json {
       '@type': 'ListItem',
       position: i + 1,
       name: item.name,
-      url: item.url,
+      item: item.url,
     })),
   };
 }

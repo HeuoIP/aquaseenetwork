@@ -8,6 +8,9 @@ import { slideGuide, isSlideGuidePublished } from '@/content/seo/stainless-slide
 import { climbingGuide, isClimbingGuidePublished } from '@/content/seo/climbing-guide';
 import { mistingGuide, isMistingGuidePublished } from '@/content/seo/misting-guide';
 import { ropeBridgeGuide, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
+import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';
+import { archiveArticlePath } from '@/content/themed-playground-archive';
+import { brandedPlaygroundBrief } from '@/content/branded-playground-brief';
 import { SITE_ORIGIN } from '@/lib/metadata';
 
 const copy = {
@@ -32,6 +35,7 @@ export function ThemedPlaygroundSection() {
   const url = SITE_ORIGIN + themePath;
   const guides = [
     { visible: isRopeBridgeGuidePublished(), href: ropeBridgeGuide.path, label: 'Commercial playground rope bridges' },
+    { visible: true, href: climbingWallRoute, label: 'Outdoor playground climbing walls' },
     { visible: isSlideGuidePublished(), href: slideGuide.path, label: 'Stainless steel playground slides' },
     { visible: isClimbingGuidePublished(), href: climbingGuide.path, label: 'Playground climbing nets' },
     { visible: isMistingGuidePublished(), href: mistingGuide.path, label: 'Misting playground planning' },
@@ -144,6 +148,11 @@ export function ThemedPlaygroundSection() {
         <div className="border-l-2 border-accent bg-paper p-6">
           <h2 className="text-2xl text-ink">{t.library}</h2>
           <p className="mt-3 leading-relaxed text-body">{t.libraryIntro}</p>
+          <p className="mt-4">
+            <Link className="font-medium text-accent underline underline-offset-4" href={archiveArticlePath(brandedPlaygroundBrief.id)}>
+              Read the branded playground project brief guide →
+            </Link>
+          </p>
           <Link className="mt-5 inline-block text-accent underline underline-offset-4" href={archivePath}>{t.libraryAction} →</Link>
         </div>
       </div>

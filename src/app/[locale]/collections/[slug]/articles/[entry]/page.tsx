@@ -5,6 +5,7 @@ import { ArchiveFrame, ArchiveIndex, libraryUrl } from '@/components/themed/Arch
 import { archiveArticlePath, archiveArticles, archivePageCount, archivePagePath, archivePageSize, englishArchiveAlternates, originalArchiveEntry } from '@/content/themed-playground-archive';
 import { JsonLd } from '@/components/site/JsonLd';
 import archiveSeo from '@/content/heuo-archive-seo.json';
+import { brandedPlaygroundBrief } from '@/content/branded-playground-brief';
 import { themePath, themeSlug } from '@/content/themed-playgrounds';
 import { SITE_ORIGIN } from '@/lib/metadata';
 
@@ -13,6 +14,10 @@ export const dynamicParams = false;
 type Props = PageProps<'/[locale]/collections/[slug]/articles/[entry]'>;
 const seoById: Record<string, { title: string; description: string }> = archiveSeo;
 const rowsById = new Map(archiveArticles.map(article => [article.id, article]));
+
+function articleFields(id: string) {
+  return id === brandedPlaygroundBrief.id ? brandedPlaygroundBrief : seoById[id];
+}
 
 export function generateStaticParams() {
   const pages = Array.from({ length: archivePageCount - 1 }, (_, index) => 'page-' + (index + 2));
@@ -33,7 +38,7 @@ function showEntry(locale: string, slug: string, entry: string) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug, entry } = await params;
   const current = showEntry(locale, slug, entry);
-  const fields = current.kind === 'article' ? seoById[current.article.id] : {
+  const fields = current.kind === 'article' ? articleFields(current.article.id) : {
     title: 'Playground Article Archive, Page ' + current.page,
     description: 'Browse page ' + current.page + ' of the translated AQUASEE playground archive.',
   };
@@ -75,6 +80,7 @@ export default async function ArchiveEntry({ params }: Props) {
   const item = showEntry(locale, slug, entry);
   if (item.kind === 'index') return <ArchiveIndex page={item.page} />;
   const { article } = item;
+  const revisedBrief = article.id === brandedPlaygroundBrief.id;
   const canonical = SITE_ORIGIN + libraryUrl + '/' + article.id;
   const breadcrumbs = [
     { name: 'Themed Adventure Playgrounds', item: SITE_ORIGIN + themePath },
@@ -83,14 +89,17 @@ export default async function ArchiveEntry({ params }: Props) {
   ];
   const linkIndex = Math.floor(archiveArticles.findIndex(x => x.id === entry) / archivePageSize) + 1;
   const originalId = originalArchiveEntry(article.id);
-  return <ArchiveFrame heading={article.title} intro={article.date ? 'Archive translation · ' + article.date.slice(0, 10) : 'Archive translation'}>
+  const originalDate = article.date.slice(0, 10);
+  const note = revisedBrief ? `Adapted from a HEUO archive article published ${originalDate}`
+    : article.date ? 'Archive translation · ' + originalDate : 'Archive translation';
+  return <ArchiveFrame heading={article.title} intro={note}>
     <JsonLd data={{
       '@context': 'https://schema.org',
       '@graph': [
         {
           '@type': 'Article',
           headline: article.title,
-          description: seoById[article.id].description,
+          description: articleFields(article.id).description,
           inLanguage: 'en',
           mainEntityOfPage: canonical,
         },
@@ -106,7 +115,22 @@ export default async function ArchiveEntry({ params }: Props) {
     }} />
     <article className="max-w-3xl">
       {originalId && <p className="mb-6 text-body">This is a duplicate in the historical archive. <Link className="text-accent underline underline-offset-4" href={archiveArticlePath(originalId)}>Read the primary entry</Link>.</p>}
-      {article.paragraphs.map((text, index) => <p className="mb-5 whitespace-pre-wrap break-words leading-loose text-body" key={index}>{text}</p>)}
+      {revisedBrief ? (
+        <>
+          <p className="mb-7 leading-loose text-body">{brandedPlaygroundBrief.introduction}</p>
+          {brandedPlaygroundBrief.questions.map(({ title, answer }) => (
+            <section key={title} className="mb-7">
+              <h2 className="font-display text-2xl text-ink">{title}</h2>
+              <p className="mt-2 leading-loose text-body">{answer}</p>
+            </section>
+          ))}
+          <p className="mb-7 leading-loose text-body">
+            <Link className="text-accent underline underline-offset-4" href={themePath}>See the themed playground concepts</Link>
+            {' or '}
+            <Link className="text-accent underline underline-offset-4" href="/inquiry/business">share your project brief</Link>.
+          </p>
+        </>
+      ) : article.paragraphs.map((text, index) => <p className="mb-5 whitespace-pre-wrap break-words leading-loose text-body" key={index}>{text}</p>)}
       {article.id === '46' && <p className="mb-5 text-body"><a className="text-accent underline underline-offset-4" href="https://www.sport.gov.cn/n315/n20001395/c24894661/content.html">Official plan and source notice</a></p>}
       {article.tags.length > 0 && <section aria-label="Translated archive keywords" className="mt-12 border-t border-line pt-5">
         <h2 className="text-sm font-semibold text-ink">Translated archive keywords</h2>
@@ -114,7 +138,7 @@ export default async function ArchiveEntry({ params }: Props) {
           {article.tags.map(tag => <li className="max-w-full break-words rounded-sm bg-sand px-2 py-1 text-sm text-body" key={tag}>{tag}</li>)}
         </ul>
       </section>}
-      <p className="mt-8 max-w-prose text-sm leading-relaxed text-muted">This English translation reflects the original publication period. Confirm specifications, prices, project scope and applicable requirements for your current project.</p>
+      {!revisedBrief && <p className="mt-8 max-w-prose text-sm leading-relaxed text-muted">This English translation reflects the original publication period. Confirm specifications, prices, project scope and applicable requirements for your current project.</p>}
       <Link className="mt-6 inline-block text-accent underline underline-offset-4" href={archivePagePath(linkIndex)}>Back to the article archive</Link>
     </article>
   </ArchiveFrame>;

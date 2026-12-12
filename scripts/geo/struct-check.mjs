@@ -218,8 +218,39 @@ function crawlSurfaceProblems(pages, publishedUrls, indexableUrls, sitemapUrls) 
  * has to report nothing. The pages are fixtures: no business data is edited
  * to make a test pass.
  */
+function breadcrumbProblems(entity) {
+  const items = entity.itemListElement;
+  if (!Array.isArray(items) || items.length < 2) return ['BreadcrumbList needs at least two ListItems'];
+  const problems = [];
+  items.forEach((entry, index) => {
+    const position = index + 1;
+    if (entry?.['@type'] !== 'ListItem' || entry.position !== position || typeof entry.name !== 'string' || !entry.name.trim()) {
+      problems.push(`BreadcrumbList item ${position} needs a ListItem, its ordered position, and a name`);
+    }
+    const item = typeof entry?.item === 'object' ? entry.item?.['@id'] : entry?.item;
+    if (index < items.length - 1 || item !== undefined) {
+      if (typeof item !== 'string' || !URL.canParse(item) || new URL(item).protocol !== 'https:') {
+        problems.push(`BreadcrumbList item ${position} needs an absolute HTTPS item URL`);
+      }
+    }
+  });
+  return problems;
+}
+
 function selfTest() {
   const failures = [];
+  const invalidTrail = { itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', url: ORIGIN },
+    { '@type': 'ListItem', position: 2, name: 'Buying Guides' },
+  ] };
+  if (!breadcrumbProblems(invalidTrail).some(problem => problem.includes('item 1 needs an absolute HTTPS item URL'))) {
+    failures.push('the self-test accepted url instead of item on a parent breadcrumb');
+  }
+  const validTrail = { itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: ORIGIN },
+    invalidTrail.itemListElement[1],
+  ] };
+  if (breadcrumbProblems(validTrail).length) failures.push('the self-test rejected an allowed final breadcrumb without item');
   const cleanPage = {
     url: '/about',
     html:
@@ -342,6 +373,11 @@ for (const page of pages) {
       const parsed = JSON.parse(raw);
       const entities = Array.isArray(parsed['@graph']) ? parsed['@graph'] : [parsed];
       types.push(...entities.flatMap((entity) => entity?.['@type'] ?? []));
+      for (const entity of entities) {
+        if (entity?.['@type'] === 'BreadcrumbList') {
+          for (const problem of breadcrumbProblems(entity)) fail(page.url, problem);
+        }
+      }
       if (!parsed['@context']) fail(page.url, 'JSON-LD block without @context');
       if (parsed['@type'] === 'Organization') {
         if (!rules.commercialMarkers.test(JSON.stringify(parsed))) {
