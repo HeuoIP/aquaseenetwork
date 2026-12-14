@@ -1,3 +1,4 @@
+import { groundSprayRoute, groundSprayPublishedAt } from '@/content/seo/ground-spray-guide';
 import { climbingWallRoute, climbingWallPublishedAt } from '@/content/seo/climbing-wall-guide';
 import { ropeBridgeGuide, ropeBridgeRelease, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
 import { tubeSlideGuide, tubeSlideRelease, isTubeSlideGuidePublished } from '@/content/seo/tube-slide-guide';
@@ -78,7 +79,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     const publishedGuides = buyingGuides.filter(isBuyingGuidePublished);
     if (publishedGuides.length || isCostGuidePublished() || isSplashGuidePublished() || isShadeGuidePublished()) {
-      const newest = [climbingWallPublishedAt, ...(isRopeBridgeGuidePublished() ? [ropeBridgeRelease.publishedAt] : []), ...(isTubeSlideGuidePublished() ? [tubeSlideRelease.publishedAt] : []), ...(isTippingBucketGuidePublished() ? [tippingBucketRelease.publishedAt] : []), ...(isCommercialPoolGuidePublished() ? [commercialPoolRelease.publishedAt] : []), ...(isArchGuidePublished() ? [archRelease.publishedAt] : []), ...(isCampgroundGuidePublished() ? [campgroundRelease.publishedAt] : []), ...(isSchoolGuidePublished() ? [schoolRelease.publishedAt] : []), ...(isHotelGuidePublished() ? [hotelRelease.publishedAt] : []), ...publishedGuides.map((article) => guidePublishedAt(article)!), ...(isCostGuidePublished() ? [costGuidePublishedAt()!] : []), ...(isSplashGuidePublished() ? [splashGuideRelease.publishedAt] : []), ...(isShadeGuidePublished() ? [shadeGuideRelease.publishedAt] : []), ...(isMistingGuidePublished() ? [mistingRelease.modifiedAt] : [])].sort().at(-1)!;
+      const newest = [groundSprayPublishedAt, climbingWallPublishedAt, ...(isRopeBridgeGuidePublished() ? [ropeBridgeRelease.publishedAt] : []), ...(isTubeSlideGuidePublished() ? [tubeSlideRelease.publishedAt] : []), ...(isTippingBucketGuidePublished() ? [tippingBucketRelease.publishedAt] : []), ...(isCommercialPoolGuidePublished() ? [commercialPoolRelease.publishedAt] : []), ...(isArchGuidePublished() ? [archRelease.publishedAt] : []), ...(isCampgroundGuidePublished() ? [campgroundRelease.publishedAt] : []), ...(isSchoolGuidePublished() ? [schoolRelease.publishedAt] : []), ...(isHotelGuidePublished() ? [hotelRelease.publishedAt] : []), ...publishedGuides.map((article) => guidePublishedAt(article)!), ...(isCostGuidePublished() ? [costGuidePublishedAt()!] : []), ...(isSplashGuidePublished() ? [splashGuideRelease.publishedAt] : []), ...(isShadeGuidePublished() ? [shadeGuideRelease.publishedAt] : []), ...(isMistingGuidePublished() ? [mistingRelease.modifiedAt] : [])].sort().at(-1)!;
       entries.push({ url: `${base}/buying-guides`, lastModified: new Date(newest), changeFrequency: 'monthly', priority: 0.7,
         alternates: { languages: toAbsolute(await languageAlternates('/buying-guides')) } });
       for (const article of publishedGuides) entries.push({
@@ -92,6 +93,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       entries.push({
         url: `${base}${climbingWallRoute}`, lastModified: new Date(climbingWallPublishedAt), changeFrequency: 'monthly', priority: 0.8,
         alternates: { languages: toAbsolute(await languageAlternates(climbingWallRoute)) },
+      });
+      entries.push({
+        url: `${base}${groundSprayRoute}`, lastModified: new Date(groundSprayPublishedAt), changeFrequency: 'monthly', priority: 0.8,
+        alternates: { languages: toAbsolute(await languageAlternates(groundSprayRoute)) },
       });
       if (isRopeBridgeGuidePublished()) entries.push({
         url: `${base}${ropeBridgeGuide.path}`, lastModified: new Date(ropeBridgeRelease.publishedAt), changeFrequency: 'monthly', priority: 0.8,
