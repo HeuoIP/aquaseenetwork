@@ -1,3 +1,4 @@
+import { groundSprayRoute } from '@/content/seo/ground-spray-guide';
 import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';
 import { ropeBridgeGuide, ropeBridgeAssets, ropeBridgeRelease, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
 import { tubeSlideGuide, tubeSlideAssets, tubeSlideRelease, isTubeSlideGuidePublished } from '@/content/seo/tube-slide-guide';
@@ -69,6 +70,7 @@ export default async function BuyingGuidesPage({ params }: PageProps<'/[locale]/
   const pathways = [
     { id: 'water-and-mist', question: 'Do you need direct water play or a misting system?', answer: 'Define the intended activity first. Direct splash play and optional misting need separate water, site and operating briefs.', links: [
       { label: 'Choose splash-pad features', href: splashGuide.path, ready: isSplashGuidePublished() },
+      { label: 'Compare splash pad ground sprays', href: groundSprayRoute, ready: true },
       { label: 'Plan a misting playground', href: mistingGuide.path, ready: isMistingGuidePublished() },
     ] },
     { id: 'shade-coverage', question: 'Which occupied areas need shade?', answer: 'Check coverage at actual operating times, including play, waiting and rest areas. Assess optional misting as a separate part of the brief.', links: [

@@ -13,5 +13,9 @@ export function stripRopeBridgeHubAdditions(text) {
 }
 
 export function stripClimbingWallHubAddition(text) {
-  return text.replace("import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';\n", '').replace("      {topic === 'Cool Playgrounds' && (\n      <p className=\"mb-6\"><Link className=\"text-accent underline underline-offset-4\" href={climbingWallRoute}>Playground Climbing Walls: Buyer’s Guide</Link></p>\n      )}\n", '');
+  return stripGroundSprayHubAddition(text).replace("import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';\n", '').replace("      {topic === 'Cool Playgrounds' && (\n      <p className=\"mb-6\"><Link className=\"text-accent underline underline-offset-4\" href={climbingWallRoute}>Playground Climbing Walls: Buyer’s Guide</Link></p>\n      )}\n", '');
+}
+
+function stripGroundSprayHubAddition(text) {
+  return text.replace("import { groundSprayRoute } from '@/content/seo/ground-spray-guide';\n", '').replace("      { label: 'Compare splash pad ground sprays', href: groundSprayRoute, ready: true },\n", '');
 }
