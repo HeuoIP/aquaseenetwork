@@ -17,5 +17,9 @@ export function stripClimbingWallHubAddition(text) {
 }
 
 function stripGroundSprayHubAddition(text) {
-  return text.replace("import { groundSprayRoute } from '@/content/seo/ground-spray-guide';\n", '').replace("      { label: 'Compare splash pad ground sprays', href: groundSprayRoute, ready: true },\n", '');
+  return stripBalanceEquipmentHubAddition(text).replace("import { groundSprayRoute } from '@/content/seo/ground-spray-guide';\n", '').replace("      { label: 'Compare splash pad ground sprays', href: groundSprayRoute, ready: true },\n", '');
+}
+
+function stripBalanceEquipmentHubAddition(text) {
+  return text.replace("import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';\n", '').replace("      { label: 'Compare balance beams and stepping pods', href: balanceEquipmentRoute, ready: true },\n", '');
 }
