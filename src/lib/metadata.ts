@@ -1,3 +1,4 @@
+import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';
 import { groundSprayRoute } from '@/content/seo/ground-spray-guide';
 import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';
 import { ropeBridgeGuide, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
@@ -41,6 +42,7 @@ export const SITE_ORIGIN = 'https://www.aquasee.art';
 export function pathExistsIn(dict: Dictionary, path: string): boolean {
   if (path === '/collections/compact-water-parks/articles' || path.startsWith('/collections/compact-water-parks/articles/')) return dict.locale === 'en';
   if (path === '/buying-guides') return dict.locale === 'en' && (buyingGuides.some(isBuyingGuidePublished) || isCostGuidePublished() || isSplashGuidePublished() || isShadeGuidePublished());
+  if (path === balanceEquipmentRoute) return dict.locale === 'en';
   if (path === groundSprayRoute) return dict.locale === 'en';
   if (path === climbingWallRoute) return dict.locale === 'en';
   if (path === ropeBridgeGuide.path) return dict.locale === 'en' && isRopeBridgeGuidePublished();
@@ -110,6 +112,7 @@ export async function localeAvailability(): Promise<Record<string, string[]>> {
   // Preview routes also exist in English. Keep the switcher away from missing
   // translations while robots and sitemap still wait for publication approval.
   out['/buying-guides'] = ['en'];
+  out[balanceEquipmentRoute] = ['en'];
   out[groundSprayRoute] = ['en'];
   out[climbingWallRoute] = ['en'];
   out['/buying-guides/school-playground-design'] = ['en'];
@@ -154,6 +157,7 @@ export async function localeAvailability(): Promise<Record<string, string[]>> {
  */
 export async function languageAlternates(path: string): Promise<Record<string, string>> {
   if (path === '/buying-guides' || path.startsWith('/buying-guides/')) {
+    if (path === balanceEquipmentRoute) return { en: path, 'x-default': path };
     if (path === groundSprayRoute) return { en: path, 'x-default': path };
     if (path === climbingWallRoute) return { en: path, 'x-default': path };
     if (path === ropeBridgeGuide.path) return isRopeBridgeGuidePublished() ? { en: path, 'x-default': path } : {};

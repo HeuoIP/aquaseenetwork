@@ -1,3 +1,4 @@
+import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';
 import { groundSprayRoute } from '@/content/seo/ground-spray-guide';
 import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';
 import { ropeBridgeGuide, ropeBridgeAssets, ropeBridgeRelease, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
@@ -80,6 +81,7 @@ export default async function BuyingGuidesPage({ params }: PageProps<'/[locale]/
     { id: 'play-equipment', question: 'What should your climbing or slide specification cover?', answer: 'Identify the complete play assembly and its site interfaces. Compare documented components, intended use and maintenance responsibilities.', links: [
       { label: 'Specify climbing and rope play', href: climbingGuide.path, ready: isClimbingGuidePublished() },
       { label: 'Compare land playground slide options', href: slideGuide.path, ready: isSlideGuidePublished() },
+      { label: 'Compare balance beams and stepping pods', href: balanceEquipmentRoute, ready: true },
     ] },
     { id: 'quotation-scope', question: 'What belongs in a comparable project quotation?', answer: 'Separate equipment, site works and long-term ownership. Start with the relevant guide, then share your site information for a scoped discussion.', links: [
       { label: 'Understand pool-slide cost scope', href: costGuide.path, ready: isCostGuidePublished() },

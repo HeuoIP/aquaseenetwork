@@ -1,3 +1,4 @@
+import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';
 import { groundSprayRoute } from '@/content/seo/ground-spray-guide';
 import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';
 import { ropeBridgeGuide, isRopeBridgeGuidePublished } from '@/content/seo/rope-bridge-guide';
@@ -51,6 +52,7 @@ export async function GET() {
     ...(isTippingBucketGuidePublished() ? [`- [${tippingBucketGuide.title}](${root}${tippingBucketGuide.path}) — Compare filling supply, water released per event, the receiving area, and operator handover for splash pad tipping buckets.`, ''] : []),
     ...(isTubeSlideGuidePublished() ? [`- [${tubeSlideGuide.title}](${root}${tubeSlideGuide.path}) — Compare the entry platform, enclosure inspection and exit layout of an outdoor playground tube slide.`, ''] : []),
     `- [Playground Climbing Walls: Buyer’s Guide](${root}${climbingWallRoute}) — Compare low traverse and deck-access climbing walls before requesting quotes.`,
+    `- [Playground Balance Beams and Stepping Pods](${root}${balanceEquipmentRoute}) — Compare low play routes, mounting, surfacing and bid drawings.`,
     `- [Splash Pad Ground Sprays: Buyer’s Guide](${root}${groundSprayRoute}) — Compare nozzle patterns, pressure, flow and deck interfaces.`,
     ...(isRopeBridgeGuidePublished() ? [`- [${ropeBridgeGuide.title}](${root}${ropeBridgeGuide.path}) — Compare a rope crossing’s platform connections, span, movement and space below.`, ''] : []),
     '## Concept Collection',
