@@ -1,3 +1,4 @@
+import { activatorRoute } from '@/content/seo/activator-guide';
 import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';
 import { groundSprayRoute } from '@/content/seo/ground-spray-guide';
 import { climbingWallRoute } from '@/content/seo/climbing-wall-guide';
@@ -61,6 +62,7 @@ export async function GET() {
   if (isTippingBucketGuidePublished()) lines.push('## Buying guide: splash pad tipping buckets', '', `URL: ${root}${tippingBucketGuide.path}`, '', 'Request the filling supply conditions, the water released per event, and the receiving area as separate data fields for the exact model. Review cycle and site coordination evidence, maintenance access, and spare parts before approving the proposal.', '');
   if (isTubeSlideGuidePublished()) lines.push('## Buying guide: outdoor playground tube slides', '', `URL: ${root}${tubeSlideGuide.path}`, '', 'Request the exact configuration and coordinated layout for the platform connection, enclosed route, and exit. Review how staff supervise and inspect the enclosed run, and coordinate exit and circulation requirements.', '');
   lines.push('## Buying guide: playground climbing walls', '', `URL: ${root}${climbingWallRoute}`, '', 'Compare low traverse and deck-access routes, drawing interfaces and handover scope.', '');
+  lines.push('## Buying guide: splash pad activators', '', `URL: ${root}${activatorRoute}`, '', 'Compare replacement quotes and check how two activators interact with existing controls.', '');
   lines.push('## Buying guide: playground balance beams and stepping pods', '', `URL: ${root}${balanceEquipmentRoute}`, '', 'Compare play sequence, site circulation, mounting, surfacing and bid drawings for low-level balance equipment.', '');
   lines.push('## Buying guide: splash pad ground sprays', '', `URL: ${root}${groundSprayRoute}`, '', 'Compare nozzle patterns, active groups, deck interfaces and maintenance requirements before requesting quotes.', '');
   if (isRopeBridgeGuidePublished()) lines.push('## Buying guide: commercial playground rope bridges', '', `URL: ${root}${ropeBridgeGuide.path}`, '', 'Request one coordinated plan and section for both platforms, the connection details, bridge movement and space below. Confirm the scope and handover checks for the quoted assembly.', '');

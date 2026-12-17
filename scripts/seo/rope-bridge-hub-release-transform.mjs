@@ -21,5 +21,9 @@ function stripGroundSprayHubAddition(text) {
 }
 
 function stripBalanceEquipmentHubAddition(text) {
-  return text.replace("import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';\n", '').replace("      { label: 'Compare balance beams and stepping pods', href: balanceEquipmentRoute, ready: true },\n", '');
+  return stripActivatorHubAddition(text).replace("import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';\n", '').replace("      { label: 'Compare balance beams and stepping pods', href: balanceEquipmentRoute, ready: true },\n", '');
+}
+
+function stripActivatorHubAddition(text) {
+  return text.replace("import { activatorRoute } from '@/content/seo/activator-guide';\n", '').replace("      { label: 'Check splash pad activator compatibility', href: activatorRoute, ready: true },\n", '');
 }
