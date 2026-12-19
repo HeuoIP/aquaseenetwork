@@ -1,3 +1,4 @@
+import { rainCoverRoute } from '@/content/seo/rainCover-guide';
 import { activatorRoute } from '@/content/seo/activator-guide';
 import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';
 import { groundSprayRoute } from '@/content/seo/ground-spray-guide';
@@ -79,6 +80,7 @@ export default async function BuyingGuidesPage({ params }: PageProps<'/[locale]/
     { id: 'shade-coverage', question: 'Which occupied areas need shade?', answer: 'Check coverage at actual operating times, including play, waiting and rest areas. Assess optional misting as a separate part of the brief.', links: [
       { label: 'Plan playground shade coverage', href: playgroundShadeGuide.path, ready: isPlaygroundShadeGuidePublished() },
       { label: 'Review pool-shade installation inputs', href: shadeGuide.path, ready: isShadeGuidePublished() },
+      { label: 'Are shade sails waterproof?', href: rainCoverRoute, ready: true },
     ] },
     { id: 'play-equipment', question: 'What should your climbing or slide specification cover?', answer: 'Identify the complete play assembly and its site interfaces. Compare documented components, intended use and maintenance responsibilities.', links: [
       { label: 'Specify climbing and rope play', href: climbingGuide.path, ready: isClimbingGuidePublished() },

@@ -1,3 +1,4 @@
+import { rainCoverRoute } from '@/content/seo/rainCover-guide';
 import { activatorRoute } from '@/content/seo/activator-guide';
 import { balanceEquipmentRoute } from '@/content/seo/balance-equipment-guide';
 import { groundSprayRoute } from '@/content/seo/ground-spray-guide';
@@ -53,6 +54,7 @@ export async function GET() {
     ...(isTippingBucketGuidePublished() ? [`- [${tippingBucketGuide.title}](${root}${tippingBucketGuide.path}) — Compare filling supply, water released per event, the receiving area, and operator handover for splash pad tipping buckets.`, ''] : []),
     ...(isTubeSlideGuidePublished() ? [`- [${tubeSlideGuide.title}](${root}${tubeSlideGuide.path}) — Compare the entry platform, enclosure inspection and exit layout of an outdoor playground tube slide.`, ''] : []),
     `- [Playground Climbing Walls: Buyer’s Guide](${root}${climbingWallRoute}) — Compare low traverse and deck-access climbing walls before requesting quotes.`,
+    `- [Are Shade Sails Waterproof?](${root}${rainCoverRoute}) — Compare shade cloth and waterproof sails for pool seating, including seams and runoff.`,
     `- [Splash Pad Activators](${root}${activatorRoute}) — Check controller compatibility, compare bids and test two spray zones.`,
     `- [Playground Balance Beams and Stepping Pods](${root}${balanceEquipmentRoute}) — Compare low play routes, mounting, surfacing and bid drawings.`,
     `- [Splash Pad Ground Sprays: Buyer’s Guide](${root}${groundSprayRoute}) — Compare nozzle patterns, pressure, flow and deck interfaces.`,

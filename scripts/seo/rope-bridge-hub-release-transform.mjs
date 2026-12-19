@@ -25,5 +25,9 @@ function stripBalanceEquipmentHubAddition(text) {
 }
 
 function stripActivatorHubAddition(text) {
-  return text.replace("import { activatorRoute } from '@/content/seo/activator-guide';\n", '').replace("      { label: 'Check splash pad activator compatibility', href: activatorRoute, ready: true },\n", '');
+  return stripRainCoverHubAddition(text).replace("import { activatorRoute } from '@/content/seo/activator-guide';\n", '').replace("      { label: 'Check splash pad activator compatibility', href: activatorRoute, ready: true },\n", '');
+}
+
+function stripRainCoverHubAddition(text) {
+  return text.replace("import { rainCoverRoute } from '@/content/seo/rainCover-guide';\n", '').replace("      { label: 'Are shade sails waterproof?', href: rainCoverRoute, ready: true },\n", '');
 }
